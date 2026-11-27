@@ -1,0 +1,818 @@
+{
+  "id": "c11",
+  "tier": "core",
+  "review_criterion": "Check unknown, null, invalid and ignored fields and canonical omitted/alias model echoes.",
+  "status": "PASS",
+  "pass_rate": 1.0,
+  "duration_s": 6.246818499988876,
+  "runs": [
+    {
+      "status": "PASS",
+      "notes": [],
+      "attempts": [
+        {
+          "http_status": 400,
+          "headers": {
+            "content-length": "165",
+            "content-type": "application/json",
+            "date": "Fri, 27 Nov 2026 18:51:47 GMT",
+            "server": "uvicorn",
+            "vary": "Origin",
+            "via": "1.1 Caddy, 1.1 google",
+            "x-moss-request-id": "b69702136822491dbfcd412780462248",
+            "alt-svc": "clear"
+          },
+          "response": {
+            "error": {
+              "message": "max_tool_calls is not supported",
+              "type": "invalid_request_error",
+              "code": "unsupported_parameter",
+              "request_id": "b69702136822491dbfcd412780462248"
+            }
+          },
+          "start": 751186.631372083,
+          "started_utc": "2026-11-27T18:51:48.162218+00:00",
+          "ttft_ms": null,
+          "connection_ms": 30.996458022855222,
+          "end": 751186.711567416,
+          "elapsed_ms": 80.19533299375325,
+          "name": "unknown_field",
+          "attempt_reason": "initial",
+          "model": "openai/gpt-6-luna",
+          "request": {
+            "method": "POST",
+            "headers": {
+              "Content-Type": "application/json",
+              "X-Moss-System-Prompt": "off",
+              "X-Moss-Retrieve": "off",
+              "X-Moss-Cache": "off",
+              "Authorization": "[REDACTED]"
+            },
+            "body": {
+              "model": "openai/gpt-6-luna",
+              "instructions": "Reply with exactly: PONG",
+              "input": "hello",
+              "max_output_tokens": 256,
+              "max_tool_calls": 1
+            },
+            "wire": "json",
+            "path": "/v1/responses"
+          },
+          "credential_echo": "[REDACTED]",
+          "usage": null,
+          "raw_text": "",
+          "reply_cache_hit": false,
+          "retrievals": 0,
+          "retrieval_cost_usd": 0.0,
+          "computed_cost_usd": 0.0,
+          "request_id_ok": true,
+          "overlap_error": false
+        },
+        {
+          "http_status": 200,
+          "headers": {
+            "content-length": "838",
+            "content-type": "application/json",
+            "date": "Fri, 27 Nov 2026 18:51:48 GMT",
+            "server": "uvicorn",
+            "vary": "Origin, Origin",
+            "via": "1.1 Caddy,1.1 Caddy,1.1 Caddy, 1.1 google",
+            "x-envoy-upstream-service-time": "282",
+            "x-moss-box": "gh014",
+            "x-moss-request-id": "058781f537864a96b1d61991414648e8",
+            "x-moss-retrieve-ms": "0.0",
+            "x-ratelimit-limit-requests": "120",
+            "x-ratelimit-limit-tokens": "600000",
+            "x-ratelimit-remaining-requests": "9",
+            "x-ratelimit-remaining-tokens": "599888",
+            "x-ratelimit-reset-requests": "1s",
+            "x-ratelimit-reset-tokens": "1s",
+            "alt-svc": "clear"
+          },
+          "response": {
+            "id": "resp_058781f537864a96b1d61991414648e8",
+            "object": "response",
+            "created_at": 1795805509,
+            "status": "completed",
+            "error": null,
+            "incomplete_details": null,
+            "model": "moss/fastlane-1",
+            "instructions": "Reply with exactly: PONG",
+            "max_output_tokens": null,
+            "metadata": {},
+            "parallel_tool_calls": true,
+            "previous_response_id": null,
+            "reasoning": {
+              "effort": null,
+              "summary": null
+            },
+            "store": false,
+            "temperature": 0,
+            "text": {
+              "format": {
+                "type": "text"
+              }
+            },
+            "tool_choice": "auto",
+            "tools": [],
+            "top_p": null,
+            "truncation": "disabled",
+            "user": null,
+            "output": [
+              {
+                "id": "msg_058781f537864a96b1d61991414648e8_0",
+                "type": "message",
+                "status": "completed",
+                "role": "assistant",
+                "content": [
+                  {
+                    "type": "output_text",
+                    "text": "PONG",
+                    "annotations": []
+                  }
+                ]
+              }
+            ],
+            "usage": {
+              "total_tokens": 121,
+              "input_tokens": 118,
+              "input_tokens_details": {
+                "cached_tokens": 0
+              },
+              "output_tokens": 3,
+              "output_tokens_details": {
+                "reasoning_tokens": 0
+              }
+            }
+          },
+          "start": 751187.298821291,
+          "started_utc": "2026-11-27T18:51:48.829665+00:00",
+          "ttft_ms": null,
+          "connection_ms": 39.58495904225856,
+          "end": 751187.668717333,
+          "elapsed_ms": 369.8960420442745,
+          "name": "null_cap",
+          "attempt_reason": "initial",
+          "model": "moss/fastlane-1",
+          "request": {
+            "method": "POST",
+            "headers": {
+              "Content-Type": "application/json",
+              "X-Moss-System-Prompt": "off",
+              "X-Moss-Retrieve": "off",
+              "X-Moss-Cache": "off",
+              "Authorization": "[REDACTED]"
+            },
+            "body": {
+              "model": "moss/fastlane-1",
+              "instructions": "Reply with exactly: PONG",
+              "input": "hello",
+              "max_output_tokens": null,
+              "temperature": 0
+            },
+            "wire": "json",
+            "path": "/v1/responses"
+          },
+          "credential_echo": "[REDACTED]",
+          "usage": {
+            "total_tokens": 121,
+            "input_tokens": 118,
+            "input_tokens_details": {
+              "cached_tokens": 0
+            },
+            "output_tokens": 3,
+            "output_tokens_details": {
+              "reasoning_tokens": 0
+            }
+          },
+          "raw_text": "PONG",
+          "reply_cache_hit": false,
+          "retrievals": 0,
+          "retrieval_cost_usd": 0.0,
+          "computed_cost_usd": 3.475e-05,
+          "request_id_ok": true,
+          "overlap_error": false
+        },
+        {
+          "http_status": 400,
+          "headers": {
+            "content-length": "163",
+            "content-type": "application/json",
+            "date": "Fri, 27 Nov 2026 18:51:48 GMT",
+            "server": "uvicorn",
+            "vary": "Origin",
+            "via": "1.1 Caddy, 1.1 google",
+            "x-moss-request-id": "e5c1f0fcee824325ba64e2900cf8b90f",
+            "alt-svc": "clear"
+          },
+          "response": {
+            "error": {
+              "message": "instructions must be a string",
+              "type": "invalid_request_error",
+              "code": "invalid_request_error",
+              "request_id": "e5c1f0fcee824325ba64e2900cf8b90f"
+            }
+          },
+          "start": 751187.970549916,
+          "started_utc": "2026-11-27T18:51:49.501387+00:00",
+          "ttft_ms": null,
+          "connection_ms": 42.72516700439155,
+          "end": 751188.104934333,
+          "elapsed_ms": 134.38441697508097,
+          "name": "list_instructions",
+          "attempt_reason": "initial",
+          "model": "openai/gpt-6-luna",
+          "request": {
+            "method": "POST",
+            "headers": {
+              "Content-Type": "application/json",
+              "X-Moss-System-Prompt": "off",
+              "X-Moss-Retrieve": "off",
+              "X-Moss-Cache": "off",
+              "Authorization": "[REDACTED]"
+            },
+            "body": {
+              "model": "openai/gpt-6-luna",
+              "instructions": [
+                "PONG"
+              ],
+              "input": "hello",
+              "max_output_tokens": 256
+            },
+            "wire": "json",
+            "path": "/v1/responses"
+          },
+          "credential_echo": "[REDACTED]",
+          "usage": null,
+          "raw_text": "",
+          "reply_cache_hit": false,
+          "retrievals": 0,
+          "retrieval_cost_usd": 0.0,
+          "computed_cost_usd": 0.0,
+          "request_id_ok": true,
+          "overlap_error": false
+        },
+        {
+          "http_status": 200,
+          "headers": {
+            "content-length": "842",
+            "content-type": "application/json",
+            "date": "Fri, 27 Nov 2026 18:51:49 GMT",
+            "server": "uvicorn",
+            "vary": "Origin",
+            "via": "1.1 Caddy, 1.1 google",
+            "x-moss-request-id": "06dafeb2f72142e5b4e71def887c3aca",
+            "x-moss-retrieve-ms": "0.0",
+            "x-ratelimit-limit-requests": "300",
+            "x-ratelimit-limit-tokens": "1000000",
+            "x-ratelimit-remaining-requests": "49",
+            "x-ratelimit-remaining-tokens": "999969",
+            "x-ratelimit-reset-requests": "1s",
+            "x-ratelimit-reset-tokens": "1s",
+            "alt-svc": "clear"
+          },
+          "response": {
+            "id": "resp_06dafeb2f72142e5b4e71def887c3aca",
+            "object": "response",
+            "created_at": 1795805511,
+            "status": "completed",
+            "error": null,
+            "incomplete_details": null,
+            "model": "openai/gpt-6-luna",
+            "instructions": "Reply with exactly: PONG",
+            "max_output_tokens": 256,
+            "metadata": {},
+            "parallel_tool_calls": true,
+            "previous_response_id": null,
+            "reasoning": {
+              "effort": null,
+              "summary": null
+            },
+            "store": false,
+            "temperature": null,
+            "text": {
+              "format": {
+                "type": "text"
+              }
+            },
+            "tool_choice": "auto",
+            "tools": [],
+            "top_p": null,
+            "truncation": "disabled",
+            "user": null,
+            "output": [
+              {
+                "id": "msg_06dafeb2f72142e5b4e71def887c3aca_0",
+                "type": "message",
+                "status": "completed",
+                "role": "assistant",
+                "content": [
+                  {
+                    "type": "output_text",
+                    "text": "PONG",
+                    "annotations": []
+                  }
+                ]
+              }
+            ],
+            "usage": {
+              "total_tokens": 50,
+              "input_tokens": 31,
+              "input_tokens_details": {
+                "cached_tokens": 0
+              },
+              "output_tokens": 19,
+              "output_tokens_details": {
+                "reasoning_tokens": 11
+              }
+            }
+          },
+          "start": 751188.642274375,
+          "started_utc": "2026-11-27T18:51:50.173105+00:00",
+          "ttft_ms": null,
+          "connection_ms": 62.06341600045562,
+          "end": 751189.434725583,
+          "elapsed_ms": 792.4512079916894,
+          "name": "store",
+          "attempt_reason": "initial",
+          "model": "openai/gpt-6-luna",
+          "request": {
+            "method": "POST",
+            "headers": {
+              "Content-Type": "application/json",
+              "X-Moss-System-Prompt": "off",
+              "X-Moss-Retrieve": "off",
+              "X-Moss-Cache": "off",
+              "Authorization": "[REDACTED]"
+            },
+            "body": {
+              "model": "openai/gpt-6-luna",
+              "instructions": "Reply with exactly: PONG",
+              "input": "hello",
+              "max_output_tokens": 256,
+              "store": true
+            },
+            "wire": "json",
+            "path": "/v1/responses"
+          },
+          "credential_echo": "[REDACTED]",
+          "usage": {
+            "total_tokens": 50,
+            "input_tokens": 31,
+            "input_tokens_details": {
+              "cached_tokens": 0
+            },
+            "output_tokens": 19,
+            "output_tokens_details": {
+              "reasoning_tokens": 11
+            }
+          },
+          "raw_text": "PONG",
+          "reply_cache_hit": false,
+          "retrievals": 0,
+          "retrieval_cost_usd": 0.0,
+          "computed_cost_usd": 1.26e-05,
+          "request_id_ok": true,
+          "overlap_error": false
+        },
+        {
+          "http_status": 200,
+          "headers": {
+            "content-length": "842",
+            "content-type": "application/json",
+            "date": "Fri, 27 Nov 2026 18:51:50 GMT",
+            "server": "uvicorn",
+            "vary": "Origin",
+            "via": "1.1 Caddy, 1.1 google",
+            "x-moss-request-id": "e20873d4f6be4f55b4d38ff31d4d2aa7",
+            "x-moss-retrieve-ms": "0.0",
+            "x-ratelimit-limit-requests": "300",
+            "x-ratelimit-limit-tokens": "1000000",
+            "x-ratelimit-remaining-requests": "49",
+            "x-ratelimit-remaining-tokens": "999969",
+            "x-ratelimit-reset-requests": "1s",
+            "x-ratelimit-reset-tokens": "1s",
+            "alt-svc": "clear"
+          },
+          "response": {
+            "id": "resp_e20873d4f6be4f55b4d38ff31d4d2aa7",
+            "object": "response",
+            "created_at": 1795805512,
+            "status": "completed",
+            "error": null,
+            "incomplete_details": null,
+            "model": "openai/gpt-6-luna",
+            "instructions": "Reply with exactly: PONG",
+            "max_output_tokens": 256,
+            "metadata": {},
+            "parallel_tool_calls": true,
+            "previous_response_id": null,
+            "reasoning": {
+              "effort": null,
+              "summary": null
+            },
+            "store": false,
+            "temperature": null,
+            "text": {
+              "format": {
+                "type": "text"
+              }
+            },
+            "tool_choice": "auto",
+            "tools": [],
+            "top_p": null,
+            "truncation": "disabled",
+            "user": null,
+            "output": [
+              {
+                "id": "msg_e20873d4f6be4f55b4d38ff31d4d2aa7_0",
+                "type": "message",
+                "status": "completed",
+                "role": "assistant",
+                "content": [
+                  {
+                    "type": "output_text",
+                    "text": "PONG",
+                    "annotations": []
+                  }
+                ]
+              }
+            ],
+            "usage": {
+              "total_tokens": 50,
+              "input_tokens": 31,
+              "input_tokens_details": {
+                "cached_tokens": 0
+              },
+              "output_tokens": 19,
+              "output_tokens_details": {
+                "reasoning_tokens": 11
+              }
+            }
+          },
+          "start": 751189.472419041,
+          "started_utc": "2026-11-27T18:51:51.003234+00:00",
+          "ttft_ms": null,
+          "connection_ms": 32.507084077224135,
+          "end": 751191.041152541,
+          "elapsed_ms": 1568.7334999674931,
+          "name": "stream_options",
+          "attempt_reason": "initial",
+          "model": "openai/gpt-6-luna",
+          "request": {
+            "method": "POST",
+            "headers": {
+              "Content-Type": "application/json",
+              "X-Moss-System-Prompt": "off",
+              "X-Moss-Retrieve": "off",
+              "X-Moss-Cache": "off",
+              "Authorization": "[REDACTED]"
+            },
+            "body": {
+              "model": "openai/gpt-6-luna",
+              "instructions": "Reply with exactly: PONG",
+              "input": "hello",
+              "max_output_tokens": 256,
+              "stream_options": {
+                "include_usage": false
+              }
+            },
+            "wire": "json",
+            "path": "/v1/responses"
+          },
+          "credential_echo": "[REDACTED]",
+          "usage": {
+            "total_tokens": 50,
+            "input_tokens": 31,
+            "input_tokens_details": {
+              "cached_tokens": 0
+            },
+            "output_tokens": 19,
+            "output_tokens_details": {
+              "reasoning_tokens": 11
+            }
+          },
+          "raw_text": "PONG",
+          "reply_cache_hit": false,
+          "retrievals": 0,
+          "retrieval_cost_usd": 0.0,
+          "computed_cost_usd": 1.26e-05,
+          "request_id_ok": true,
+          "overlap_error": false
+        },
+        {
+          "http_status": 400,
+          "headers": {
+            "content-length": "165",
+            "content-type": "application/json",
+            "date": "Fri, 27 Nov 2026 18:51:52 GMT",
+            "server": "uvicorn",
+            "vary": "Origin",
+            "via": "1.1 Caddy, 1.1 google",
+            "x-moss-request-id": "127ba93024374f769d6786c5139e43fd",
+            "alt-svc": "clear"
+          },
+          "response": {
+            "error": {
+              "message": "text.verbosity is not supported",
+              "type": "invalid_request_error",
+              "code": "unsupported_parameter",
+              "request_id": "127ba93024374f769d6786c5139e43fd"
+            }
+          },
+          "start": 751191.102831958,
+          "started_utc": "2026-11-27T18:51:52.633630+00:00",
+          "ttft_ms": null,
+          "connection_ms": 166.40354203991592,
+          "end": 751191.314692875,
+          "elapsed_ms": 211.86091704294086,
+          "name": "verbosity",
+          "attempt_reason": "initial",
+          "model": "openai/gpt-6-luna",
+          "request": {
+            "method": "POST",
+            "headers": {
+              "Content-Type": "application/json",
+              "X-Moss-System-Prompt": "off",
+              "X-Moss-Retrieve": "off",
+              "X-Moss-Cache": "off",
+              "Authorization": "[REDACTED]"
+            },
+            "body": {
+              "model": "openai/gpt-6-luna",
+              "instructions": "Reply with exactly: PONG",
+              "input": "hello",
+              "max_output_tokens": 256,
+              "text": {
+                "verbosity": "high"
+              }
+            },
+            "wire": "json",
+            "path": "/v1/responses"
+          },
+          "credential_echo": "[REDACTED]",
+          "usage": null,
+          "raw_text": "",
+          "reply_cache_hit": false,
+          "retrievals": 0,
+          "retrieval_cost_usd": 0.0,
+          "computed_cost_usd": 0.0,
+          "request_id_ok": true,
+          "overlap_error": false
+        },
+        {
+          "http_status": 200,
+          "headers": {
+            "content-length": "836",
+            "content-type": "application/json",
+            "date": "Fri, 27 Nov 2026 18:51:52 GMT",
+            "server": "uvicorn",
+            "vary": "Origin, Origin",
+            "via": "1.1 Caddy,1.1 Caddy,1.1 Caddy, 1.1 google",
+            "x-envoy-upstream-service-time": "274",
+            "x-moss-box": "gh014",
+            "x-moss-request-id": "d07953b656a64275bab661866a85187b",
+            "x-moss-retrieve-ms": "0.0",
+            "x-ratelimit-limit-requests": "120",
+            "x-ratelimit-limit-tokens": "600000",
+            "x-ratelimit-remaining-requests": "9",
+            "x-ratelimit-remaining-tokens": "599888",
+            "x-ratelimit-reset-requests": "1s",
+            "x-ratelimit-reset-tokens": "1s",
+            "alt-svc": "clear"
+          },
+          "response": {
+            "id": "resp_d07953b656a64275bab661866a85187b",
+            "object": "response",
+            "created_at": 1795805513,
+            "status": "completed",
+            "error": null,
+            "incomplete_details": null,
+            "model": "moss/fastlane-1",
+            "instructions": "Reply with exactly: PONG",
+            "max_output_tokens": 64,
+            "metadata": {},
+            "parallel_tool_calls": true,
+            "previous_response_id": null,
+            "reasoning": {
+              "effort": null,
+              "summary": null
+            },
+            "store": false,
+            "temperature": 0,
+            "text": {
+              "format": {
+                "type": "text"
+              }
+            },
+            "tool_choice": "auto",
+            "tools": [],
+            "top_p": null,
+            "truncation": "disabled",
+            "user": null,
+            "output": [
+              {
+                "id": "msg_d07953b656a64275bab661866a85187b_0",
+                "type": "message",
+                "status": "completed",
+                "role": "assistant",
+                "content": [
+                  {
+                    "type": "output_text",
+                    "text": "PONG",
+                    "annotations": []
+                  }
+                ]
+              }
+            ],
+            "usage": {
+              "total_tokens": 121,
+              "input_tokens": 118,
+              "input_tokens_details": {
+                "cached_tokens": 0
+              },
+              "output_tokens": 3,
+              "output_tokens_details": {
+                "reasoning_tokens": 0
+              }
+            }
+          },
+          "start": 751191.771362083,
+          "started_utc": "2026-11-27T18:51:53.302157+00:00",
+          "ttft_ms": null,
+          "connection_ms": 97.24229201674461,
+          "end": 751192.192619125,
+          "elapsed_ms": 421.25704197678715,
+          "name": "omit_model",
+          "attempt_reason": "initial",
+          "model": "moss/fastlane-1",
+          "request": {
+            "method": "POST",
+            "headers": {
+              "Content-Type": "application/json",
+              "X-Moss-System-Prompt": "off",
+              "X-Moss-Retrieve": "off",
+              "X-Moss-Cache": "off",
+              "Authorization": "[REDACTED]"
+            },
+            "body": {
+              "instructions": "Reply with exactly: PONG",
+              "input": "hello",
+              "max_output_tokens": 64,
+              "temperature": 0
+            },
+            "wire": "json",
+            "path": "/v1/responses"
+          },
+          "credential_echo": "[REDACTED]",
+          "usage": {
+            "total_tokens": 121,
+            "input_tokens": 118,
+            "input_tokens_details": {
+              "cached_tokens": 0
+            },
+            "output_tokens": 3,
+            "output_tokens_details": {
+              "reasoning_tokens": 0
+            }
+          },
+          "raw_text": "PONG",
+          "reply_cache_hit": false,
+          "retrievals": 0,
+          "retrieval_cost_usd": 0.0,
+          "computed_cost_usd": 3.475e-05,
+          "request_id_ok": true,
+          "overlap_error": false
+        },
+        {
+          "http_status": 200,
+          "headers": {
+            "content-length": "836",
+            "content-type": "application/json",
+            "date": "Fri, 27 Nov 2026 18:51:53 GMT",
+            "server": "uvicorn",
+            "vary": "Origin, Origin",
+            "via": "1.1 Caddy,1.1 Caddy,1.1 Caddy, 1.1 google",
+            "x-envoy-upstream-service-time": "279",
+            "x-moss-box": "gh014",
+            "x-moss-request-id": "14f0ff9df0154534881c7b68c18f5727",
+            "x-moss-retrieve-ms": "0.0",
+            "x-ratelimit-limit-requests": "120",
+            "x-ratelimit-limit-tokens": "600000",
+            "x-ratelimit-remaining-requests": "9",
+            "x-ratelimit-remaining-tokens": "599888",
+            "x-ratelimit-reset-requests": "1s",
+            "x-ratelimit-reset-tokens": "1s",
+            "alt-svc": "clear"
+          },
+          "response": {
+            "id": "resp_14f0ff9df0154534881c7b68c18f5727",
+            "object": "response",
+            "created_at": 1795805514,
+            "status": "completed",
+            "error": null,
+            "incomplete_details": null,
+            "model": "moss/fastlane-1",
+            "instructions": "Reply with exactly: PONG",
+            "max_output_tokens": 64,
+            "metadata": {},
+            "parallel_tool_calls": true,
+            "previous_response_id": null,
+            "reasoning": {
+              "effort": null,
+              "summary": null
+            },
+            "store": false,
+            "temperature": 0,
+            "text": {
+              "format": {
+                "type": "text"
+              }
+            },
+            "tool_choice": "auto",
+            "tools": [],
+            "top_p": null,
+            "truncation": "disabled",
+            "user": null,
+            "output": [
+              {
+                "id": "msg_14f0ff9df0154534881c7b68c18f5727_0",
+                "type": "message",
+                "status": "completed",
+                "role": "assistant",
+                "content": [
+                  {
+                    "type": "output_text",
+                    "text": "PONG",
+                    "annotations": []
+                  }
+                ]
+              }
+            ],
+            "usage": {
+              "total_tokens": 121,
+              "input_tokens": 118,
+              "input_tokens_details": {
+                "cached_tokens": 0
+              },
+              "output_tokens": 3,
+              "output_tokens_details": {
+                "reasoning_tokens": 0
+              }
+            }
+          },
+          "start": 751192.443091375,
+          "started_utc": "2026-11-27T18:51:53.973887+00:00",
+          "ttft_ms": null,
+          "connection_ms": 41.032582987099886,
+          "end": 751192.826271333,
+          "elapsed_ms": 383.1799579784274,
+          "name": "alias",
+          "attempt_reason": "initial",
+          "model": "moss/fastlane-1",
+          "request": {
+            "method": "POST",
+            "headers": {
+              "Content-Type": "application/json",
+              "X-Moss-System-Prompt": "off",
+              "X-Moss-Retrieve": "off",
+              "X-Moss-Cache": "off",
+              "Authorization": "[REDACTED]"
+            },
+            "body": {
+              "model": "moss",
+              "instructions": "Reply with exactly: PONG",
+              "input": "hello",
+              "max_output_tokens": 64,
+              "temperature": 0
+            },
+            "wire": "json",
+            "path": "/v1/responses"
+          },
+          "credential_echo": "[REDACTED]",
+          "usage": {
+            "total_tokens": 121,
+            "input_tokens": 118,
+            "input_tokens_details": {
+              "cached_tokens": 0
+            },
+            "output_tokens": 3,
+            "output_tokens_details": {
+              "reasoning_tokens": 0
+            }
+          },
+          "raw_text": "PONG",
+          "reply_cache_hit": false,
+          "retrievals": 0,
+          "retrieval_cost_usd": 0.0,
+          "computed_cost_usd": 3.475e-05,
+          "request_id_ok": true,
+          "overlap_error": false
+        }
+      ]
+    }
+  ],
+  "notes": [],
+  "known_cost_usd": 0.00012945,
+  "unknown_cost_attempts": 0
+}

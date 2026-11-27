@@ -1,0 +1,258 @@
+{
+  "id": "c08",
+  "tier": "core",
+  "review_criterion": "Missing and wrong keys give 401 authentication_error; whitespace gives 401/403. Error keys match and request ids are unique.",
+  "status": "WARN",
+  "pass_rate": 0.0,
+  "duration_s": 2.3877831659046933,
+  "runs": [
+    {
+      "status": "WARN",
+      "notes": [
+        "Trailing-whitespace credential accepted (HTTP 200); recorded, not attributed."
+      ],
+      "attempts": [
+        {
+          "http_status": 401,
+          "headers": {
+            "content-length": "152",
+            "content-type": "application/json",
+            "date": "Fri, 27 Nov 2026 18:51:28 GMT",
+            "server": "uvicorn",
+            "vary": "Origin",
+            "via": "1.1 Caddy, 1.1 google",
+            "x-moss-request-id": "b5c0408344474ef3ad05dcf806d68829",
+            "alt-svc": "clear"
+          },
+          "response": {
+            "error": {
+              "message": "Missing Bearer [REDACTED]",
+              "type": "authentication_error",
+              "code": "authentication_error",
+              "request_id": "b5c0408344474ef3ad05dcf806d68829"
+            }
+          },
+          "start": 751166.899383666,
+          "started_utc": "2026-11-27T18:51:28.430438+00:00",
+          "ttft_ms": null,
+          "connection_ms": 54.089584038592875,
+          "end": 751166.982620208,
+          "elapsed_ms": 83.23654194828123,
+          "name": "missing",
+          "attempt_reason": "initial",
+          "model": "openai/gpt-6-luna",
+          "request": {
+            "method": "POST",
+            "headers": {
+              "Content-Type": "application/json",
+              "X-Moss-System-Prompt": "off",
+              "X-Moss-Retrieve": "off",
+              "X-Moss-Cache": "off"
+            },
+            "body": {
+              "model": "openai/gpt-6-luna",
+              "instructions": "Reply with exactly: PONG",
+              "input": "hello",
+              "max_output_tokens": 256
+            },
+            "wire": "json",
+            "path": "/v1/responses"
+          },
+          "credential_echo": "[REDACTED]",
+          "usage": null,
+          "raw_text": "",
+          "reply_cache_hit": false,
+          "retrievals": 0,
+          "retrieval_cost_usd": 0.0,
+          "computed_cost_usd": 0.0,
+          "request_id_ok": true,
+          "overlap_error": false
+        },
+        {
+          "http_status": 401,
+          "headers": {
+            "content-length": "169",
+            "content-type": "application/json",
+            "date": "Fri, 27 Nov 2026 18:51:28 GMT",
+            "server": "uvicorn",
+            "vary": "Origin",
+            "via": "1.1 Caddy, 1.1 google",
+            "x-moss-request-id": "3f23e9514af34c84a098a04ecd6458b6",
+            "alt-svc": "clear"
+          },
+          "response": {
+            "error": {
+              "message": "The project credentials were rejected",
+              "type": "authentication_error",
+              "code": "authentication_error",
+              "request_id": "3f23e9514af34c84a098a04ecd6458b6"
+            }
+          },
+          "start": 751167.568982833,
+          "started_utc": "2026-11-27T18:51:29.100035+00:00",
+          "ttft_ms": null,
+          "connection_ms": 114.56454207655042,
+          "end": 751168.055193291,
+          "elapsed_ms": 486.2104580970481,
+          "name": "garbage",
+          "attempt_reason": "initial",
+          "model": "openai/gpt-6-luna",
+          "request": {
+            "method": "POST",
+            "headers": {
+              "Content-Type": "application/json",
+              "X-Moss-System-Prompt": "off",
+              "X-Moss-Retrieve": "off",
+              "X-Moss-Cache": "off",
+              "Authorization": "[REDACTED]"
+            },
+            "body": {
+              "model": "openai/gpt-6-luna",
+              "instructions": "Reply with exactly: PONG",
+              "input": "hello",
+              "max_output_tokens": 256
+            },
+            "wire": "json",
+            "path": "/v1/responses"
+          },
+          "credential_echo": "[REDACTED]",
+          "usage": null,
+          "raw_text": "",
+          "reply_cache_hit": false,
+          "retrievals": 0,
+          "retrieval_cost_usd": 0.0,
+          "computed_cost_usd": 0.0,
+          "request_id_ok": true,
+          "overlap_error": false
+        },
+        {
+          "http_status": 200,
+          "headers": {
+            "content-length": "842",
+            "content-type": "application/json",
+            "date": "Fri, 27 Nov 2026 18:51:29 GMT",
+            "server": "uvicorn",
+            "vary": "Origin",
+            "via": "1.1 Caddy, 1.1 google",
+            "x-moss-request-id": "1bef4e5959204c8eb97ac93630e55faa",
+            "x-moss-retrieve-ms": "0.0",
+            "x-ratelimit-limit-requests": "300",
+            "x-ratelimit-limit-tokens": "1000000",
+            "x-ratelimit-remaining-requests": "49",
+            "x-ratelimit-remaining-tokens": "999969",
+            "x-ratelimit-reset-requests": "1s",
+            "x-ratelimit-reset-tokens": "1s",
+            "alt-svc": "clear"
+          },
+          "response": {
+            "id": "resp_1bef4e5959204c8eb97ac93630e55faa",
+            "object": "response",
+            "created_at": 1795805490,
+            "status": "completed",
+            "error": null,
+            "incomplete_details": null,
+            "model": "openai/gpt-6-luna",
+            "instructions": "Reply with exactly: PONG",
+            "max_output_tokens": 256,
+            "metadata": {},
+            "parallel_tool_calls": true,
+            "previous_response_id": null,
+            "reasoning": {
+              "effort": null,
+              "summary": null
+            },
+            "store": false,
+            "temperature": null,
+            "text": {
+              "format": {
+                "type": "text"
+              }
+            },
+            "tool_choice": "auto",
+            "tools": [],
+            "top_p": null,
+            "truncation": "disabled",
+            "user": null,
+            "output": [
+              {
+                "id": "msg_1bef4e5959204c8eb97ac93630e55faa_0",
+                "type": "message",
+                "status": "completed",
+                "role": "assistant",
+                "content": [
+                  {
+                    "type": "output_text",
+                    "text": "PONG",
+                    "annotations": []
+                  }
+                ]
+              }
+            ],
+            "usage": {
+              "total_tokens": 50,
+              "input_tokens": 31,
+              "input_tokens_details": {
+                "cached_tokens": 0
+              },
+              "output_tokens": 19,
+              "output_tokens_details": {
+                "reasoning_tokens": 11
+              }
+            }
+          },
+          "start": 751168.240703041,
+          "started_utc": "2026-11-27T18:51:29.771748+00:00",
+          "ttft_ms": null,
+          "connection_ms": 47.41904197726399,
+          "end": 751169.235014708,
+          "elapsed_ms": 994.311667047441,
+          "name": "trailing_space",
+          "attempt_reason": "initial",
+          "model": "openai/gpt-6-luna",
+          "request": {
+            "method": "POST",
+            "headers": {
+              "Content-Type": "application/json",
+              "X-Moss-System-Prompt": "off",
+              "X-Moss-Retrieve": "off",
+              "X-Moss-Cache": "off",
+              "Authorization": "[REDACTED]"
+            },
+            "body": {
+              "model": "openai/gpt-6-luna",
+              "instructions": "Reply with exactly: PONG",
+              "input": "hello",
+              "max_output_tokens": 256
+            },
+            "wire": "json",
+            "path": "/v1/responses"
+          },
+          "credential_echo": "[REDACTED]",
+          "usage": {
+            "total_tokens": 50,
+            "input_tokens": 31,
+            "input_tokens_details": {
+              "cached_tokens": 0
+            },
+            "output_tokens": 19,
+            "output_tokens_details": {
+              "reasoning_tokens": 11
+            }
+          },
+          "raw_text": "PONG",
+          "reply_cache_hit": false,
+          "retrievals": 0,
+          "retrieval_cost_usd": 0.0,
+          "computed_cost_usd": 1.26e-05,
+          "request_id_ok": true,
+          "overlap_error": false
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "Trailing-whitespace credential accepted (HTTP 200); recorded, not attributed."
+  ],
+  "known_cost_usd": 1.26e-05,
+  "unknown_cost_attempts": 0
+}

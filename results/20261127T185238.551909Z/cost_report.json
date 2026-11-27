@@ -1,0 +1,25 @@
+{
+  "models": {
+    "google/gemini-3.8-flash": {
+      "attempts": 71,
+      "known_cost_usd": 0.01743750000000001,
+      "retrievals": 0,
+      "retrieval_cost_usd": 0,
+      "unknown_cost_attempts": 3
+    },
+    "moss/fastlane-1": {
+      "attempts": 3,
+      "known_cost_usd": 0.00010424999999999999,
+      "retrievals": 0,
+      "retrieval_cost_usd": 0,
+      "unknown_cost_attempts": 0
+    }
+  },
+  "total": {
+    "attempts": 74,
+    "known_cost_usd": 0.01754175000000001,
+    "retrievals": 0,
+    "retrieval_cost_usd": 0,
+    "unknown_cost_attempts": 3
+  }
+}

@@ -1,0 +1,267 @@
+{
+  "id": "c08",
+  "tier": "core",
+  "review_criterion": "Missing and wrong keys give 401 authentication_error; whitespace gives 401/403. Error keys match and request ids are unique.",
+  "status": "WARN",
+  "pass_rate": 0.0,
+  "duration_s": 2.3489832079503685,
+  "runs": [
+    {
+      "status": "WARN",
+      "notes": [
+        "Trailing-whitespace credential accepted (HTTP 200); recorded, not attributed."
+      ],
+      "attempts": [
+        {
+          "http_status": 401,
+          "headers": {
+            "content-length": "152",
+            "content-type": "application/json",
+            "date": "Fri, 27 Nov 2026 17:53:48 GMT",
+            "server": "uvicorn",
+            "vary": "Origin, Origin",
+            "via": "1.1 Caddy,1.1 Caddy,1.1 Caddy, 1.1 google",
+            "x-envoy-upstream-service-time": "220",
+            "x-moss-box": "gh014",
+            "x-moss-request-id": "b59700f565414dd1b10e525b9e88509e",
+            "alt-svc": "clear"
+          },
+          "response": {
+            "error": {
+              "message": "Missing Bearer [REDACTED]",
+              "type": "authentication_error",
+              "code": "authentication_error",
+              "request_id": "b59700f565414dd1b10e525b9e88509e"
+            }
+          },
+          "start": 747706.710241666,
+          "started_utc": "2026-11-27T17:53:48.279497+00:00",
+          "ttft_ms": null,
+          "connection_ms": 42.59508405812085,
+          "end": 747707.011038625,
+          "elapsed_ms": 300.7969590835273,
+          "name": "missing",
+          "attempt_reason": "initial",
+          "model": "moss/fastlane-1",
+          "request": {
+            "method": "POST",
+            "headers": {
+              "Content-Type": "application/json",
+              "X-Moss-System-Prompt": "off",
+              "X-Moss-Retrieve": "off",
+              "X-Moss-Cache": "off"
+            },
+            "body": {
+              "model": "moss/fastlane-1",
+              "instructions": "Reply with exactly: PONG",
+              "input": "hello",
+              "max_output_tokens": 64,
+              "temperature": 0
+            },
+            "wire": "json",
+            "path": "/v1/responses"
+          },
+          "credential_echo": "[REDACTED]",
+          "usage": null,
+          "raw_text": "",
+          "reply_cache_hit": false,
+          "retrievals": 0,
+          "retrieval_cost_usd": 0.0,
+          "computed_cost_usd": 0.0,
+          "request_id_ok": true,
+          "overlap_error": false
+        },
+        {
+          "http_status": 401,
+          "headers": {
+            "content-length": "169",
+            "content-type": "application/json",
+            "date": "Fri, 27 Nov 2026 17:53:48 GMT",
+            "server": "uvicorn",
+            "vary": "Origin, Origin",
+            "via": "1.1 Caddy,1.1 Caddy,1.1 Caddy, 1.1 google",
+            "x-envoy-upstream-service-time": "299",
+            "x-moss-box": "gh014",
+            "x-moss-request-id": "7998356a39d94751ae3c4c138fa50ba9",
+            "alt-svc": "clear"
+          },
+          "response": {
+            "error": {
+              "message": "The project credentials were rejected",
+              "type": "authentication_error",
+              "code": "authentication_error",
+              "request_id": "7998356a39d94751ae3c4c138fa50ba9"
+            }
+          },
+          "start": 747707.381604541,
+          "started_utc": "2026-11-27T17:53:48.950855+00:00",
+          "ttft_ms": null,
+          "connection_ms": 121.1159999947995,
+          "end": 747707.838191791,
+          "elapsed_ms": 456.5872499952093,
+          "name": "garbage",
+          "attempt_reason": "initial",
+          "model": "moss/fastlane-1",
+          "request": {
+            "method": "POST",
+            "headers": {
+              "Content-Type": "application/json",
+              "X-Moss-System-Prompt": "off",
+              "X-Moss-Retrieve": "off",
+              "X-Moss-Cache": "off",
+              "Authorization": "[REDACTED]"
+            },
+            "body": {
+              "model": "moss/fastlane-1",
+              "instructions": "Reply with exactly: PONG",
+              "input": "hello",
+              "max_output_tokens": 64,
+              "temperature": 0
+            },
+            "wire": "json",
+            "path": "/v1/responses"
+          },
+          "credential_echo": "[REDACTED]",
+          "usage": null,
+          "raw_text": "",
+          "reply_cache_hit": false,
+          "retrievals": 0,
+          "retrieval_cost_usd": 0.0,
+          "computed_cost_usd": 0.0,
+          "request_id_ok": true,
+          "overlap_error": false
+        },
+        {
+          "http_status": 200,
+          "headers": {
+            "content-length": "836",
+            "content-type": "application/json",
+            "date": "Fri, 27 Nov 2026 17:53:49 GMT",
+            "server": "uvicorn",
+            "vary": "Origin, Origin",
+            "via": "1.1 Caddy,1.1 Caddy,1.1 Caddy, 1.1 google",
+            "x-envoy-upstream-service-time": "290",
+            "x-moss-box": "gh014",
+            "x-moss-request-id": "2a02504cd92d403887b975899b4f25b4",
+            "x-moss-retrieve-ms": "0.0",
+            "x-ratelimit-limit-requests": "120",
+            "x-ratelimit-limit-tokens": "600000",
+            "x-ratelimit-remaining-requests": "9",
+            "x-ratelimit-remaining-tokens": "599888",
+            "x-ratelimit-reset-requests": "1s",
+            "x-ratelimit-reset-tokens": "1s",
+            "alt-svc": "clear"
+          },
+          "response": {
+            "id": "resp_2a02504cd92d403887b975899b4f25b4",
+            "object": "response",
+            "created_at": 1795802029,
+            "status": "completed",
+            "error": null,
+            "incomplete_details": null,
+            "model": "moss/fastlane-1",
+            "instructions": "Reply with exactly: PONG",
+            "max_output_tokens": 64,
+            "metadata": {},
+            "parallel_tool_calls": true,
+            "previous_response_id": null,
+            "reasoning": {
+              "effort": null,
+              "summary": null
+            },
+            "store": false,
+            "temperature": 0,
+            "text": {
+              "format": {
+                "type": "text"
+              }
+            },
+            "tool_choice": "auto",
+            "tools": [],
+            "top_p": null,
+            "truncation": "disabled",
+            "user": null,
+            "output": [
+              {
+                "id": "msg_2a02504cd92d403887b975899b4f25b4_0",
+                "type": "message",
+                "status": "completed",
+                "role": "assistant",
+                "content": [
+                  {
+                    "type": "output_text",
+                    "text": "PONG",
+                    "annotations": []
+                  }
+                ]
+              }
+            ],
+            "usage": {
+              "total_tokens": 121,
+              "input_tokens": 118,
+              "input_tokens_details": {
+                "cached_tokens": 0
+              },
+              "output_tokens": 3,
+              "output_tokens_details": {
+                "reasoning_tokens": 0
+              }
+            }
+          },
+          "start": 747708.053320625,
+          "started_utc": "2026-11-27T17:53:49.622565+00:00",
+          "ttft_ms": null,
+          "connection_ms": 33.59258302953094,
+          "end": 747708.53912725,
+          "elapsed_ms": 485.80662498716265,
+          "name": "trailing_space",
+          "attempt_reason": "initial",
+          "model": "moss/fastlane-1",
+          "request": {
+            "method": "POST",
+            "headers": {
+              "Content-Type": "application/json",
+              "X-Moss-System-Prompt": "off",
+              "X-Moss-Retrieve": "off",
+              "X-Moss-Cache": "off",
+              "Authorization": "[REDACTED]"
+            },
+            "body": {
+              "model": "moss/fastlane-1",
+              "instructions": "Reply with exactly: PONG",
+              "input": "hello",
+              "max_output_tokens": 64,
+              "temperature": 0
+            },
+            "wire": "json",
+            "path": "/v1/responses"
+          },
+          "credential_echo": "[REDACTED]",
+          "usage": {
+            "total_tokens": 121,
+            "input_tokens": 118,
+            "input_tokens_details": {
+              "cached_tokens": 0
+            },
+            "output_tokens": 3,
+            "output_tokens_details": {
+              "reasoning_tokens": 0
+            }
+          },
+          "raw_text": "PONG",
+          "reply_cache_hit": false,
+          "retrievals": 0,
+          "retrieval_cost_usd": 0.0,
+          "computed_cost_usd": 3.475e-05,
+          "request_id_ok": true,
+          "overlap_error": false
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "Trailing-whitespace credential accepted (HTTP 200); recorded, not attributed."
+  ],
+  "known_cost_usd": 3.475e-05,
+  "unknown_cost_attempts": 0
+}

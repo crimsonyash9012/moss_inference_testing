@@ -1,0 +1,263 @@
+{
+  "id": "c03",
+  "tier": "core",
+  "review_criterion": "400 versus 20 filler tokens adds at least 100 metered input tokens.",
+  "status": "PASS",
+  "pass_rate": 1.0,
+  "duration_s": 2.251306499936618,
+  "runs": [
+    {
+      "status": "PASS",
+      "notes": [],
+      "attempts": [
+        {
+          "http_status": 200,
+          "headers": {
+            "content-length": "853",
+            "content-type": "application/json",
+            "date": "Fri, 27 Nov 2026 18:49:19 GMT",
+            "server": "uvicorn",
+            "vary": "Origin",
+            "via": "1.1 Caddy, 1.1 google",
+            "x-moss-request-id": "9ae6fb0cf3b24b1b9c9c77b5562e5a83",
+            "x-moss-retrieve-ms": "0.0",
+            "x-ratelimit-limit-requests": "300",
+            "x-ratelimit-limit-tokens": "1000000",
+            "x-ratelimit-remaining-requests": "49",
+            "x-ratelimit-remaining-tokens": "999950",
+            "x-ratelimit-reset-requests": "1s",
+            "x-ratelimit-reset-tokens": "1s",
+            "alt-svc": "clear"
+          },
+          "response": {
+            "id": "resp_9ae6fb0cf3b24b1b9c9c77b5562e5a83",
+            "object": "response",
+            "created_at": 1795805361,
+            "status": "completed",
+            "error": null,
+            "incomplete_details": null,
+            "model": "minimax/minimax-m3.1-flash",
+            "instructions": "Reply with exactly: PONG",
+            "max_output_tokens": 256,
+            "metadata": {},
+            "parallel_tool_calls": true,
+            "previous_response_id": null,
+            "reasoning": {
+              "effort": null,
+              "summary": null
+            },
+            "store": false,
+            "temperature": null,
+            "text": {
+              "format": {
+                "type": "text"
+              }
+            },
+            "tool_choice": "auto",
+            "tools": [],
+            "top_p": null,
+            "truncation": "disabled",
+            "user": null,
+            "output": [
+              {
+                "id": "msg_9ae6fb0cf3b24b1b9c9c77b5562e5a83_0",
+                "type": "message",
+                "status": "completed",
+                "role": "assistant",
+                "content": [
+                  {
+                    "type": "output_text",
+                    "text": "PONG",
+                    "annotations": []
+                  }
+                ]
+              }
+            ],
+            "usage": {
+              "total_tokens": 249,
+              "input_tokens": 221,
+              "input_tokens_details": {
+                "cached_tokens": 0
+              },
+              "output_tokens": 28,
+              "output_tokens_details": {
+                "reasoning_tokens": 23
+              }
+            }
+          },
+          "start": 751038.736514083,
+          "started_utc": "2026-11-27T18:49:20.268928+00:00",
+          "ttft_ms": null,
+          "connection_ms": 33.33374997600913,
+          "end": 751039.787863875,
+          "elapsed_ms": 1051.3497920474038,
+          "name": "filler_20",
+          "attempt_reason": "initial",
+          "model": "minimax/minimax-m3.1-flash",
+          "request": {
+            "method": "POST",
+            "headers": {
+              "Content-Type": "application/json",
+              "X-Moss-System-Prompt": "off",
+              "X-Moss-Retrieve": "off",
+              "X-Moss-Cache": "off",
+              "Authorization": "[REDACTED]"
+            },
+            "body": {
+              "model": "minimax/minimax-m3.1-flash",
+              "instructions": "Reply with exactly: PONG",
+              "input": " red red red red red red red red red red red red red red red red red red red red",
+              "max_output_tokens": 256
+            },
+            "wire": "json",
+            "path": "/v1/responses"
+          },
+          "credential_echo": "[REDACTED]",
+          "usage": {
+            "total_tokens": 249,
+            "input_tokens": 221,
+            "input_tokens_details": {
+              "cached_tokens": 0
+            },
+            "output_tokens": 28,
+            "output_tokens_details": {
+              "reasoning_tokens": 23
+            }
+          },
+          "raw_text": "PONG",
+          "reply_cache_hit": false,
+          "retrievals": 0,
+          "retrieval_cost_usd": 0.0,
+          "computed_cost_usd": 5.994e-05,
+          "request_id_ok": true,
+          "overlap_error": false
+        },
+        {
+          "http_status": 200,
+          "headers": {
+            "content-length": "853",
+            "content-type": "application/json",
+            "date": "Fri, 27 Nov 2026 18:49:20 GMT",
+            "server": "uvicorn",
+            "vary": "Origin",
+            "via": "1.1 Caddy, 1.1 google",
+            "x-moss-request-id": "a3b6152440344ca2a0a3ba206425ad87",
+            "x-moss-retrieve-ms": "0.0",
+            "x-ratelimit-limit-requests": "300",
+            "x-ratelimit-limit-tokens": "1000000",
+            "x-ratelimit-remaining-requests": "49",
+            "x-ratelimit-remaining-tokens": "999571",
+            "x-ratelimit-reset-requests": "1s",
+            "x-ratelimit-reset-tokens": "1s",
+            "alt-svc": "clear"
+          },
+          "response": {
+            "id": "resp_a3b6152440344ca2a0a3ba206425ad87",
+            "object": "response",
+            "created_at": 1795805362,
+            "status": "completed",
+            "error": null,
+            "incomplete_details": null,
+            "model": "minimax/minimax-m3.1-flash",
+            "instructions": "Reply with exactly: PONG",
+            "max_output_tokens": 256,
+            "metadata": {},
+            "parallel_tool_calls": true,
+            "previous_response_id": null,
+            "reasoning": {
+              "effort": null,
+              "summary": null
+            },
+            "store": false,
+            "temperature": null,
+            "text": {
+              "format": {
+                "type": "text"
+              }
+            },
+            "tool_choice": "auto",
+            "tools": [],
+            "top_p": null,
+            "truncation": "disabled",
+            "user": null,
+            "output": [
+              {
+                "id": "msg_a3b6152440344ca2a0a3ba206425ad87_0",
+                "type": "message",
+                "status": "completed",
+                "role": "assistant",
+                "content": [
+                  {
+                    "type": "output_text",
+                    "text": "PONG",
+                    "annotations": []
+                  }
+                ]
+              }
+            ],
+            "usage": {
+              "total_tokens": 624,
+              "input_tokens": 601,
+              "input_tokens_details": {
+                "cached_tokens": 0
+              },
+              "output_tokens": 23,
+              "output_tokens_details": {
+                "reasoning_tokens": 18
+              }
+            }
+          },
+          "start": 751039.836814041,
+          "started_utc": "2026-11-27T18:49:21.369216+00:00",
+          "ttft_ms": null,
+          "connection_ms": 39.57999998237938,
+          "end": 751040.939245541,
+          "elapsed_ms": 1102.4314999813214,
+          "name": "filler_400",
+          "attempt_reason": "initial",
+          "model": "minimax/minimax-m3.1-flash",
+          "request": {
+            "method": "POST",
+            "headers": {
+              "Content-Type": "application/json",
+              "X-Moss-System-Prompt": "off",
+              "X-Moss-Retrieve": "off",
+              "X-Moss-Cache": "off",
+              "Authorization": "[REDACTED]"
+            },
+            "body": {
+              "model": "minimax/minimax-m3.1-flash",
+              "instructions": "Reply with exactly: PONG",
+              "input": " red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red",
+              "max_output_tokens": 256
+            },
+            "wire": "json",
+            "path": "/v1/responses"
+          },
+          "credential_echo": "[REDACTED]",
+          "usage": {
+            "total_tokens": 624,
+            "input_tokens": 601,
+            "input_tokens_details": {
+              "cached_tokens": 0
+            },
+            "output_tokens": 23,
+            "output_tokens_details": {
+              "reasoning_tokens": 18
+            }
+          },
+          "raw_text": "PONG",
+          "reply_cache_hit": false,
+          "retrievals": 0,
+          "retrieval_cost_usd": 0.0,
+          "computed_cost_usd": 0.00012474,
+          "request_id_ok": true,
+          "overlap_error": false
+        }
+      ]
+    }
+  ],
+  "notes": [],
+  "known_cost_usd": 0.00018468,
+  "unknown_cost_attempts": 0
+}

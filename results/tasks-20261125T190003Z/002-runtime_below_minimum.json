@@ -1,0 +1,21 @@
+﻿{
+    "case":  "runtime_below_minimum",
+    "utc":  "2026-11-25T19:00:04.6060873Z",
+    "method":  "POST",
+    "route":  "/tasks",
+    "request":  {
+                    "environment":  {
+                                        "type":  "browser",
+                                        "start_url":  "https://example.com"
+                                    },
+                    "model":  "moss-fast",
+                    "goal":  "Read the heading on https://example.com and report it.",
+                    "limits":  {
+                                   "max_runtime_seconds":  59,
+                                   "max_cost_usd":  0.05
+                               }
+                },
+    "status":  400,
+    "response":  "",
+    "elapsed_ms":  627.77
+}

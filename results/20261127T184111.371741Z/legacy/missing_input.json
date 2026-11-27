@@ -1,0 +1,75 @@
+{
+  "id": "missing_input",
+  "tier": "core",
+  "review_criterion": "HTTP 400, JSON invalid_request_error and no credential echo.",
+  "status": "PASS",
+  "pass_rate": 1.0,
+  "duration_s": 0.1003175409277901,
+  "runs": [
+    {
+      "status": "PASS",
+      "notes": [],
+      "attempts": [
+        {
+          "http_status": 400,
+          "headers": {
+            "content-length": "175",
+            "content-type": "application/json",
+            "date": "Fri, 27 Nov 2026 18:41:18 GMT",
+            "server": "uvicorn",
+            "vary": "Origin",
+            "via": "1.1 Caddy, 1.1 google",
+            "x-moss-request-id": "da19f1a835334a7c8c3e02006d0cc38f",
+            "alt-svc": "clear"
+          },
+          "response": {
+            "error": {
+              "message": "input must be a string or a list of items",
+              "type": "invalid_request_error",
+              "code": "invalid_request_error",
+              "request_id": "da19f1a835334a7c8c3e02006d0cc38f"
+            }
+          },
+          "start": 750557.442056583,
+          "started_utc": "2026-11-27T18:41:18.978737+00:00",
+          "ttft_ms": null,
+          "connection_ms": 40.11679196264595,
+          "end": 750557.515523333,
+          "elapsed_ms": 73.46674997825176,
+          "name": "missing_input",
+          "attempt_reason": "initial",
+          "model": "minimax/minimax-m3.1-flash",
+          "request": {
+            "method": "POST",
+            "headers": {
+              "Content-Type": "application/json",
+              "X-Moss-System-Prompt": "off",
+              "X-Moss-Retrieve": "off",
+              "X-Moss-Cache": "off",
+              "Authorization": "[REDACTED]"
+            },
+            "body": {
+              "model": "minimax/minimax-m3.1-flash",
+              "instructions": "Reply with exactly: PONG",
+              "max_output_tokens": 64
+            },
+            "wire": "json",
+            "path": "/v1/responses"
+          },
+          "credential_echo": "[REDACTED]",
+          "usage": null,
+          "raw_text": "",
+          "reply_cache_hit": false,
+          "retrievals": 0,
+          "retrieval_cost_usd": 0.0,
+          "computed_cost_usd": 0.0,
+          "request_id_ok": true,
+          "overlap_error": false
+        }
+      ]
+    }
+  ],
+  "notes": [],
+  "known_cost_usd": 0,
+  "unknown_cost_attempts": 0
+}

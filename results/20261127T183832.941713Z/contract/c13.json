@@ -1,0 +1,271 @@
+{
+  "id": "c13",
+  "tier": "core",
+  "review_criterion": "Observe two identical requests with default reply caching; save both usage objects.",
+  "status": "WARN",
+  "pass_rate": 0.0,
+  "duration_s": 1.0841886670095846,
+  "runs": [
+    {
+      "status": "WARN",
+      "notes": [
+        "Reply cache observation only; input tokens 127 and 0."
+      ],
+      "attempts": [
+        {
+          "http_status": 200,
+          "headers": {
+            "content-length": "836",
+            "content-type": "application/json",
+            "date": "Fri, 27 Nov 2026 18:39:27 GMT",
+            "server": "uvicorn",
+            "vary": "Origin, Origin",
+            "via": "1.1 Caddy,1.1 Caddy,1.1 Caddy, 1.1 google",
+            "x-envoy-upstream-service-time": "287",
+            "x-moss-box": "gh014",
+            "x-moss-request-id": "47f799cdae454b568f93681717d84a16",
+            "x-moss-retrieve-ms": "0.0",
+            "x-ratelimit-limit-requests": "120",
+            "x-ratelimit-limit-tokens": "600000",
+            "x-ratelimit-remaining-requests": "9",
+            "x-ratelimit-remaining-tokens": "599877",
+            "x-ratelimit-reset-requests": "1s",
+            "x-ratelimit-reset-tokens": "1s",
+            "alt-svc": "clear"
+          },
+          "response": {
+            "id": "resp_47f799cdae454b568f93681717d84a16",
+            "object": "response",
+            "created_at": 1795804768,
+            "status": "completed",
+            "error": null,
+            "incomplete_details": null,
+            "model": "moss/fastlane-1",
+            "instructions": "Reply with exactly: PONG",
+            "max_output_tokens": 64,
+            "metadata": {},
+            "parallel_tool_calls": true,
+            "previous_response_id": null,
+            "reasoning": {
+              "effort": null,
+              "summary": null
+            },
+            "store": false,
+            "temperature": 0,
+            "text": {
+              "format": {
+                "type": "text"
+              }
+            },
+            "tool_choice": "auto",
+            "tools": [],
+            "top_p": null,
+            "truncation": "disabled",
+            "user": null,
+            "output": [
+              {
+                "id": "msg_47f799cdae454b568f93681717d84a16_0",
+                "type": "message",
+                "status": "completed",
+                "role": "assistant",
+                "content": [
+                  {
+                    "type": "output_text",
+                    "text": "PONG",
+                    "annotations": []
+                  }
+                ]
+              }
+            ],
+            "usage": {
+              "total_tokens": 130,
+              "input_tokens": 127,
+              "input_tokens_details": {
+                "cached_tokens": 0
+              },
+              "output_tokens": 3,
+              "output_tokens_details": {
+                "reasoning_tokens": 0
+              }
+            }
+          },
+          "start": 750446.572446458,
+          "started_utc": "2026-11-27T18:39:28.102410+00:00",
+          "ttft_ms": null,
+          "connection_ms": 31.783291953615844,
+          "end": 750446.941257666,
+          "elapsed_ms": 368.81120793987066,
+          "name": "reply_cache_observation",
+          "attempt_reason": "initial",
+          "model": "moss/fastlane-1",
+          "request": {
+            "method": "POST",
+            "headers": {
+              "Content-Type": "application/json",
+              "X-Moss-System-Prompt": "off",
+              "X-Moss-Retrieve": "off",
+              "Authorization": "[REDACTED]"
+            },
+            "body": {
+              "model": "moss/fastlane-1",
+              "instructions": "Reply with exactly: PONG",
+              "input": "Return the PONG marker for the cache observation.",
+              "max_output_tokens": 64,
+              "temperature": 0
+            },
+            "wire": "json",
+            "path": "/v1/responses"
+          },
+          "credential_echo": "[REDACTED]",
+          "usage": {
+            "total_tokens": 130,
+            "input_tokens": 127,
+            "input_tokens_details": {
+              "cached_tokens": 0
+            },
+            "output_tokens": 3,
+            "output_tokens_details": {
+              "reasoning_tokens": 0
+            }
+          },
+          "raw_text": "PONG",
+          "reply_cache_hit": false,
+          "retrievals": 0,
+          "retrieval_cost_usd": 0.0,
+          "computed_cost_usd": 3.7e-05,
+          "request_id_ok": true,
+          "overlap_error": false
+        },
+        {
+          "http_status": 200,
+          "headers": {
+            "content-length": "832",
+            "content-type": "application/json",
+            "date": "Fri, 27 Nov 2026 18:39:28 GMT",
+            "server": "uvicorn",
+            "vary": "Origin, Origin",
+            "via": "1.1 Caddy,1.1 Caddy,1.1 Caddy, 1.1 google",
+            "x-envoy-upstream-service-time": "222",
+            "x-moss-box": "gh014",
+            "x-moss-request-id": "7511a910510a4f4b82521f1ed771a468",
+            "x-moss-retrieve-ms": "0.0",
+            "x-ratelimit-limit-requests": "120",
+            "x-ratelimit-limit-tokens": "600000",
+            "x-ratelimit-remaining-requests": "9",
+            "x-ratelimit-remaining-tokens": "599877",
+            "x-ratelimit-reset-requests": "1s",
+            "x-ratelimit-reset-tokens": "1s",
+            "alt-svc": "clear"
+          },
+          "response": {
+            "id": "resp_7511a910510a4f4b82521f1ed771a468",
+            "object": "response",
+            "created_at": 1795804769,
+            "status": "completed",
+            "error": null,
+            "incomplete_details": null,
+            "model": "moss/fastlane-1",
+            "instructions": "Reply with exactly: PONG",
+            "max_output_tokens": 64,
+            "metadata": {},
+            "parallel_tool_calls": true,
+            "previous_response_id": null,
+            "reasoning": {
+              "effort": null,
+              "summary": null
+            },
+            "store": false,
+            "temperature": 0,
+            "text": {
+              "format": {
+                "type": "text"
+              }
+            },
+            "tool_choice": "auto",
+            "tools": [],
+            "top_p": null,
+            "truncation": "disabled",
+            "user": null,
+            "output": [
+              {
+                "id": "msg_7511a910510a4f4b82521f1ed771a468_0",
+                "type": "message",
+                "status": "completed",
+                "role": "assistant",
+                "content": [
+                  {
+                    "type": "output_text",
+                    "text": "PONG",
+                    "annotations": []
+                  }
+                ]
+              }
+            ],
+            "usage": {
+              "total_tokens": 1,
+              "input_tokens": 0,
+              "input_tokens_details": {
+                "cached_tokens": 0
+              },
+              "output_tokens": 1,
+              "output_tokens_details": {
+                "reasoning_tokens": 0
+              }
+            }
+          },
+          "start": 750447.240966708,
+          "started_utc": "2026-11-27T18:39:28.770927+00:00",
+          "ttft_ms": null,
+          "connection_ms": 46.53929197229445,
+          "end": 750447.62894775,
+          "elapsed_ms": 387.98104191664606,
+          "name": "reply_cache_observation",
+          "attempt_reason": "initial",
+          "model": "moss/fastlane-1",
+          "request": {
+            "method": "POST",
+            "headers": {
+              "Content-Type": "application/json",
+              "X-Moss-System-Prompt": "off",
+              "X-Moss-Retrieve": "off",
+              "Authorization": "[REDACTED]"
+            },
+            "body": {
+              "model": "moss/fastlane-1",
+              "instructions": "Reply with exactly: PONG",
+              "input": "Return the PONG marker for the cache observation.",
+              "max_output_tokens": 64,
+              "temperature": 0
+            },
+            "wire": "json",
+            "path": "/v1/responses"
+          },
+          "credential_echo": "[REDACTED]",
+          "usage": {
+            "total_tokens": 1,
+            "input_tokens": 0,
+            "input_tokens_details": {
+              "cached_tokens": 0
+            },
+            "output_tokens": 1,
+            "output_tokens_details": {
+              "reasoning_tokens": 0
+            }
+          },
+          "raw_text": "PONG",
+          "reply_cache_hit": true,
+          "retrievals": 0,
+          "retrieval_cost_usd": 0.0,
+          "computed_cost_usd": 0.0,
+          "request_id_ok": true,
+          "overlap_error": false
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "Reply cache observation only; input tokens 127 and 0."
+  ],
+  "known_cost_usd": 3.7e-05,
+  "unknown_cost_attempts": 0
+}

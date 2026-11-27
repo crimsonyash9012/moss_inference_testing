@@ -1,0 +1,265 @@
+{
+  "id": "c13",
+  "tier": "core",
+  "review_criterion": "Observe two identical requests with default reply caching; save both usage objects.",
+  "status": "WARN",
+  "pass_rate": 0.0,
+  "duration_s": 3.780833875061944,
+  "runs": [
+    {
+      "status": "WARN",
+      "notes": [
+        "Reply cache observation only; input tokens 40 and 0."
+      ],
+      "attempts": [
+        {
+          "http_status": 200,
+          "headers": {
+            "content-length": "841",
+            "content-type": "application/json",
+            "date": "Fri, 27 Nov 2026 18:43:28 GMT",
+            "server": "uvicorn",
+            "vary": "Origin",
+            "via": "1.1 Caddy, 1.1 google",
+            "x-moss-request-id": "d6d76a39fa18429688259bcffcd5c923",
+            "x-moss-retrieve-ms": "0.0",
+            "x-ratelimit-limit-requests": "300",
+            "x-ratelimit-limit-tokens": "1000000",
+            "x-ratelimit-remaining-requests": "49",
+            "x-ratelimit-remaining-tokens": "999958",
+            "x-ratelimit-reset-requests": "1s",
+            "x-ratelimit-reset-tokens": "1s",
+            "alt-svc": "clear"
+          },
+          "response": {
+            "id": "resp_d6d76a39fa18429688259bcffcd5c923",
+            "object": "response",
+            "created_at": 1795805010,
+            "status": "completed",
+            "error": null,
+            "incomplete_details": null,
+            "model": "openai/gpt-6-luna",
+            "instructions": "Reply with exactly: PONG",
+            "max_output_tokens": 64,
+            "metadata": {},
+            "parallel_tool_calls": true,
+            "previous_response_id": null,
+            "reasoning": {
+              "effort": null,
+              "summary": null
+            },
+            "store": false,
+            "temperature": null,
+            "text": {
+              "format": {
+                "type": "text"
+              }
+            },
+            "tool_choice": "auto",
+            "tools": [],
+            "top_p": null,
+            "truncation": "disabled",
+            "user": null,
+            "output": [
+              {
+                "id": "msg_d6d76a39fa18429688259bcffcd5c923_0",
+                "type": "message",
+                "status": "completed",
+                "role": "assistant",
+                "content": [
+                  {
+                    "type": "output_text",
+                    "text": "PONG",
+                    "annotations": []
+                  }
+                ]
+              }
+            ],
+            "usage": {
+              "total_tokens": 61,
+              "input_tokens": 40,
+              "input_tokens_details": {
+                "cached_tokens": 0
+              },
+              "output_tokens": 21,
+              "output_tokens_details": {
+                "reasoning_tokens": 13
+              }
+            }
+          },
+          "start": 750687.465483666,
+          "started_utc": "2026-11-27T18:43:29.001622+00:00",
+          "ttft_ms": null,
+          "connection_ms": 34.253583988174796,
+          "end": 750691.085483541,
+          "elapsed_ms": 3619.9998749652877,
+          "name": "reply_cache_observation",
+          "attempt_reason": "initial",
+          "model": "openai/gpt-6-luna",
+          "request": {
+            "method": "POST",
+            "headers": {
+              "Content-Type": "application/json",
+              "X-Moss-System-Prompt": "off",
+              "X-Moss-Retrieve": "off",
+              "Authorization": "[REDACTED]"
+            },
+            "body": {
+              "model": "openai/gpt-6-luna",
+              "instructions": "Reply with exactly: PONG",
+              "input": "Return the PONG marker for the cache observation.",
+              "max_output_tokens": 64
+            },
+            "wire": "json",
+            "path": "/v1/responses"
+          },
+          "credential_echo": "[REDACTED]",
+          "usage": {
+            "total_tokens": 61,
+            "input_tokens": 40,
+            "input_tokens_details": {
+              "cached_tokens": 0
+            },
+            "output_tokens": 21,
+            "output_tokens_details": {
+              "reasoning_tokens": 13
+            }
+          },
+          "raw_text": "PONG",
+          "reply_cache_hit": false,
+          "retrievals": 0,
+          "retrieval_cost_usd": 0.0,
+          "computed_cost_usd": 1.45e-05,
+          "request_id_ok": true,
+          "overlap_error": false
+        },
+        {
+          "http_status": 200,
+          "headers": {
+            "content-length": "837",
+            "content-type": "application/json",
+            "date": "Fri, 27 Nov 2026 18:43:32 GMT",
+            "server": "uvicorn",
+            "vary": "Origin",
+            "via": "1.1 Caddy, 1.1 google",
+            "x-moss-request-id": "daca12068c2744c386912c38e56221e3",
+            "x-moss-retrieve-ms": "0.0",
+            "x-ratelimit-limit-requests": "300",
+            "x-ratelimit-limit-tokens": "1000000",
+            "x-ratelimit-remaining-requests": "49",
+            "x-ratelimit-remaining-tokens": "999959",
+            "x-ratelimit-reset-requests": "1s",
+            "x-ratelimit-reset-tokens": "1s",
+            "alt-svc": "clear"
+          },
+          "response": {
+            "id": "resp_daca12068c2744c386912c38e56221e3",
+            "object": "response",
+            "created_at": 1795805012,
+            "status": "completed",
+            "error": null,
+            "incomplete_details": null,
+            "model": "openai/gpt-6-luna",
+            "instructions": "Reply with exactly: PONG",
+            "max_output_tokens": 64,
+            "metadata": {},
+            "parallel_tool_calls": true,
+            "previous_response_id": null,
+            "reasoning": {
+              "effort": null,
+              "summary": null
+            },
+            "store": false,
+            "temperature": null,
+            "text": {
+              "format": {
+                "type": "text"
+              }
+            },
+            "tool_choice": "auto",
+            "tools": [],
+            "top_p": null,
+            "truncation": "disabled",
+            "user": null,
+            "output": [
+              {
+                "id": "msg_daca12068c2744c386912c38e56221e3_0",
+                "type": "message",
+                "status": "completed",
+                "role": "assistant",
+                "content": [
+                  {
+                    "type": "output_text",
+                    "text": "PONG",
+                    "annotations": []
+                  }
+                ]
+              }
+            ],
+            "usage": {
+              "total_tokens": 1,
+              "input_tokens": 0,
+              "input_tokens_details": {
+                "cached_tokens": 0
+              },
+              "output_tokens": 1,
+              "output_tokens_details": {
+                "reasoning_tokens": 0
+              }
+            }
+          },
+          "start": 750691.128782083,
+          "started_utc": "2026-11-27T18:43:32.664883+00:00",
+          "ttft_ms": null,
+          "connection_ms": 36.34716698434204,
+          "end": 750691.213554208,
+          "elapsed_ms": 84.77212500292808,
+          "name": "reply_cache_observation",
+          "attempt_reason": "initial",
+          "model": "openai/gpt-6-luna",
+          "request": {
+            "method": "POST",
+            "headers": {
+              "Content-Type": "application/json",
+              "X-Moss-System-Prompt": "off",
+              "X-Moss-Retrieve": "off",
+              "Authorization": "[REDACTED]"
+            },
+            "body": {
+              "model": "openai/gpt-6-luna",
+              "instructions": "Reply with exactly: PONG",
+              "input": "Return the PONG marker for the cache observation.",
+              "max_output_tokens": 64
+            },
+            "wire": "json",
+            "path": "/v1/responses"
+          },
+          "credential_echo": "[REDACTED]",
+          "usage": {
+            "total_tokens": 1,
+            "input_tokens": 0,
+            "input_tokens_details": {
+              "cached_tokens": 0
+            },
+            "output_tokens": 1,
+            "output_tokens_details": {
+              "reasoning_tokens": 0
+            }
+          },
+          "raw_text": "PONG",
+          "reply_cache_hit": true,
+          "retrievals": 0,
+          "retrieval_cost_usd": 0.0,
+          "computed_cost_usd": 0.0,
+          "request_id_ok": true,
+          "overlap_error": false
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "Reply cache observation only; input tokens 40 and 0."
+  ],
+  "known_cost_usd": 1.45e-05,
+  "unknown_cost_attempts": 0
+}

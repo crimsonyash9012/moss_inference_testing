@@ -1,0 +1,672 @@
+{
+  "id": "c02",
+  "tier": "core",
+  "review_criterion": "Five sequential calls have five distinct response ids.",
+  "status": "PASS",
+  "pass_rate": 1.0,
+  "duration_s": 47.404156291042455,
+  "runs": [
+    {
+      "status": "PASS",
+      "notes": [],
+      "attempts": [
+        {
+          "http_status": null,
+          "headers": {},
+          "response": null,
+          "start": 751248.000901791,
+          "started_utc": "2026-11-27T18:52:49.531096+00:00",
+          "ttft_ms": null,
+          "connection_ms": 59.13554201833904,
+          "transport_error": "RemoteDisconnected: Remote end closed connection without response",
+          "no_response_connection_error": true,
+          "end": 751257.444884583,
+          "elapsed_ms": 9443.982791970484,
+          "name": "id_1",
+          "attempt_reason": "initial",
+          "model": "google/gemini-3.8-flash",
+          "request": {
+            "method": "POST",
+            "headers": {
+              "Content-Type": "application/json",
+              "X-Moss-System-Prompt": "off",
+              "X-Moss-Retrieve": "off",
+              "X-Moss-Cache": "off",
+              "Authorization": "[REDACTED]"
+            },
+            "body": {
+              "model": "google/gemini-3.8-flash",
+              "instructions": "Reply with exactly: PONG",
+              "input": "hello",
+              "max_output_tokens": 256
+            },
+            "wire": "json",
+            "path": "/v1/responses"
+          },
+          "credential_echo": "[REDACTED]",
+          "usage": null,
+          "raw_text": "",
+          "reply_cache_hit": false,
+          "retrievals": 0,
+          "retrieval_cost_usd": 0.0,
+          "computed_cost_usd": null,
+          "request_id_ok": false,
+          "overlap_error": false
+        },
+        {
+          "http_status": 200,
+          "headers": {
+            "content-length": "849",
+            "content-type": "application/json",
+            "date": "Fri, 27 Nov 2026 18:55:51 GMT",
+            "server": "uvicorn",
+            "vary": "Origin",
+            "via": "1.1 Caddy, 1.1 google",
+            "x-moss-request-id": "74e663da5bad4b258920eae6b0b9f97b",
+            "x-moss-retrieve-ms": "0.0",
+            "x-ratelimit-limit-requests": "300",
+            "x-ratelimit-limit-tokens": "1000000",
+            "x-ratelimit-remaining-requests": "49",
+            "x-ratelimit-remaining-tokens": "999969",
+            "x-ratelimit-reset-requests": "1s",
+            "x-ratelimit-reset-tokens": "1s",
+            "alt-svc": "clear"
+          },
+          "response": {
+            "id": "resp_74e663da5bad4b258920eae6b0b9f97b",
+            "object": "response",
+            "created_at": 1795805776,
+            "status": "completed",
+            "error": null,
+            "incomplete_details": null,
+            "model": "google/gemini-3.8-flash",
+            "instructions": "Reply with exactly: PONG",
+            "max_output_tokens": 256,
+            "metadata": {},
+            "parallel_tool_calls": true,
+            "previous_response_id": null,
+            "reasoning": {
+              "effort": null,
+              "summary": null
+            },
+            "store": false,
+            "temperature": null,
+            "text": {
+              "format": {
+                "type": "text"
+              }
+            },
+            "tool_choice": "auto",
+            "tools": [],
+            "top_p": null,
+            "truncation": "disabled",
+            "user": null,
+            "output": [
+              {
+                "id": "msg_74e663da5bad4b258920eae6b0b9f97b_0",
+                "type": "message",
+                "status": "completed",
+                "role": "assistant",
+                "content": [
+                  {
+                    "type": "output_text",
+                    "text": "PONG",
+                    "annotations": []
+                  }
+                ]
+              }
+            ],
+            "usage": {
+              "total_tokens": 114,
+              "input_tokens": 28,
+              "input_tokens_details": {
+                "cached_tokens": 0
+              },
+              "output_tokens": 86,
+              "output_tokens_details": {
+                "reasoning_tokens": 84
+              }
+            }
+          },
+          "start": 751257.495516416,
+          "started_utc": "2026-11-27T18:55:51.127854+00:00",
+          "ttft_ms": null,
+          "connection_ms": 379.4414169387892,
+          "end": 751282.636291,
+          "elapsed_ms": 25140.77458390966,
+          "name": "id_1",
+          "attempt_reason": "connection_retry",
+          "model": "google/gemini-3.8-flash",
+          "request": {
+            "method": "POST",
+            "headers": {
+              "Content-Type": "application/json",
+              "X-Moss-System-Prompt": "off",
+              "X-Moss-Retrieve": "off",
+              "X-Moss-Cache": "off",
+              "Authorization": "[REDACTED]"
+            },
+            "body": {
+              "model": "google/gemini-3.8-flash",
+              "instructions": "Reply with exactly: PONG",
+              "input": "hello",
+              "max_output_tokens": 256
+            },
+            "wire": "json",
+            "path": "/v1/responses"
+          },
+          "credential_echo": "[REDACTED]",
+          "usage": {
+            "total_tokens": 114,
+            "input_tokens": 28,
+            "input_tokens_details": {
+              "cached_tokens": 0
+            },
+            "output_tokens": 86,
+            "output_tokens_details": {
+              "reasoning_tokens": 84
+            }
+          },
+          "raw_text": "PONG",
+          "reply_cache_hit": false,
+          "retrievals": 0,
+          "retrieval_cost_usd": 0.0,
+          "computed_cost_usd": 0.0003435,
+          "request_id_ok": true,
+          "overlap_error": false
+        },
+        {
+          "http_status": 200,
+          "headers": {
+            "content-length": "851",
+            "content-type": "application/json",
+            "date": "Fri, 27 Nov 2026 18:56:15 GMT",
+            "server": "uvicorn",
+            "vary": "Origin",
+            "via": "1.1 Caddy, 1.1 google",
+            "x-moss-request-id": "ade2aa9cfe4444c9a0bf51db199e07d1",
+            "x-moss-retrieve-ms": "0.0",
+            "x-ratelimit-limit-requests": "300",
+            "x-ratelimit-limit-tokens": "1000000",
+            "x-ratelimit-remaining-requests": "49",
+            "x-ratelimit-remaining-tokens": "999969",
+            "x-ratelimit-reset-requests": "1s",
+            "x-ratelimit-reset-tokens": "1s",
+            "alt-svc": "clear"
+          },
+          "response": {
+            "id": "resp_ade2aa9cfe4444c9a0bf51db199e07d1",
+            "object": "response",
+            "created_at": 1795805778,
+            "status": "completed",
+            "error": null,
+            "incomplete_details": null,
+            "model": "google/gemini-3.8-flash",
+            "instructions": "Reply with exactly: PONG",
+            "max_output_tokens": 256,
+            "metadata": {},
+            "parallel_tool_calls": true,
+            "previous_response_id": null,
+            "reasoning": {
+              "effort": null,
+              "summary": null
+            },
+            "store": false,
+            "temperature": null,
+            "text": {
+              "format": {
+                "type": "text"
+              }
+            },
+            "tool_choice": "auto",
+            "tools": [],
+            "top_p": null,
+            "truncation": "disabled",
+            "user": null,
+            "output": [
+              {
+                "id": "msg_ade2aa9cfe4444c9a0bf51db199e07d1_0",
+                "type": "message",
+                "status": "completed",
+                "role": "assistant",
+                "content": [
+                  {
+                    "type": "output_text",
+                    "text": "PONG",
+                    "annotations": []
+                  }
+                ]
+              }
+            ],
+            "usage": {
+              "total_tokens": 153,
+              "input_tokens": 28,
+              "input_tokens_details": {
+                "cached_tokens": 0
+              },
+              "output_tokens": 125,
+              "output_tokens_details": {
+                "reasoning_tokens": 123
+              }
+            }
+          },
+          "start": 751282.69361,
+          "started_utc": "2026-11-27T18:56:16.329725+00:00",
+          "ttft_ms": null,
+          "connection_ms": 70.72666601743549,
+          "end": 751284.892241875,
+          "elapsed_ms": 2198.6318749841303,
+          "name": "id_2",
+          "attempt_reason": "initial",
+          "model": "google/gemini-3.8-flash",
+          "request": {
+            "method": "POST",
+            "headers": {
+              "Content-Type": "application/json",
+              "X-Moss-System-Prompt": "off",
+              "X-Moss-Retrieve": "off",
+              "X-Moss-Cache": "off",
+              "Authorization": "[REDACTED]"
+            },
+            "body": {
+              "model": "google/gemini-3.8-flash",
+              "instructions": "Reply with exactly: PONG",
+              "input": "hello",
+              "max_output_tokens": 256
+            },
+            "wire": "json",
+            "path": "/v1/responses"
+          },
+          "credential_echo": "[REDACTED]",
+          "usage": {
+            "total_tokens": 153,
+            "input_tokens": 28,
+            "input_tokens_details": {
+              "cached_tokens": 0
+            },
+            "output_tokens": 125,
+            "output_tokens_details": {
+              "reasoning_tokens": 123
+            }
+          },
+          "raw_text": "PONG",
+          "reply_cache_hit": false,
+          "retrievals": 0,
+          "retrieval_cost_usd": 0.0,
+          "computed_cost_usd": 0.00048975,
+          "request_id_ok": true,
+          "overlap_error": false
+        },
+        {
+          "http_status": 200,
+          "headers": {
+            "content-length": "849",
+            "content-type": "application/json",
+            "date": "Fri, 27 Nov 2026 18:56:18 GMT",
+            "server": "uvicorn",
+            "vary": "Origin",
+            "via": "1.1 Caddy, 1.1 google",
+            "x-moss-request-id": "6a7a057297f347acb102209791c28e26",
+            "x-moss-retrieve-ms": "0.0",
+            "x-ratelimit-limit-requests": "300",
+            "x-ratelimit-limit-tokens": "1000000",
+            "x-ratelimit-remaining-requests": "49",
+            "x-ratelimit-remaining-tokens": "999969",
+            "x-ratelimit-reset-requests": "1s",
+            "x-ratelimit-reset-tokens": "1s",
+            "alt-svc": "clear"
+          },
+          "response": {
+            "id": "resp_6a7a057297f347acb102209791c28e26",
+            "object": "response",
+            "created_at": 1795805782,
+            "status": "completed",
+            "error": null,
+            "incomplete_details": null,
+            "model": "google/gemini-3.8-flash",
+            "instructions": "Reply with exactly: PONG",
+            "max_output_tokens": 256,
+            "metadata": {},
+            "parallel_tool_calls": true,
+            "previous_response_id": null,
+            "reasoning": {
+              "effort": null,
+              "summary": null
+            },
+            "store": false,
+            "temperature": null,
+            "text": {
+              "format": {
+                "type": "text"
+              }
+            },
+            "tool_choice": "auto",
+            "tools": [],
+            "top_p": null,
+            "truncation": "disabled",
+            "user": null,
+            "output": [
+              {
+                "id": "msg_6a7a057297f347acb102209791c28e26_0",
+                "type": "message",
+                "status": "completed",
+                "role": "assistant",
+                "content": [
+                  {
+                    "type": "output_text",
+                    "text": "PONG",
+                    "annotations": []
+                  }
+                ]
+              }
+            ],
+            "usage": {
+              "total_tokens": 118,
+              "input_tokens": 28,
+              "input_tokens_details": {
+                "cached_tokens": 0
+              },
+              "output_tokens": 90,
+              "output_tokens_details": {
+                "reasoning_tokens": 88
+              }
+            }
+          },
+          "start": 751284.943316125,
+          "started_utc": "2026-11-27T18:56:18.579543+00:00",
+          "ttft_ms": null,
+          "connection_ms": 28.679665992967784,
+          "end": 751288.377823791,
+          "elapsed_ms": 3434.5076660392806,
+          "name": "id_3",
+          "attempt_reason": "initial",
+          "model": "google/gemini-3.8-flash",
+          "request": {
+            "method": "POST",
+            "headers": {
+              "Content-Type": "application/json",
+              "X-Moss-System-Prompt": "off",
+              "X-Moss-Retrieve": "off",
+              "X-Moss-Cache": "off",
+              "Authorization": "[REDACTED]"
+            },
+            "body": {
+              "model": "google/gemini-3.8-flash",
+              "instructions": "Reply with exactly: PONG",
+              "input": "hello",
+              "max_output_tokens": 256
+            },
+            "wire": "json",
+            "path": "/v1/responses"
+          },
+          "credential_echo": "[REDACTED]",
+          "usage": {
+            "total_tokens": 118,
+            "input_tokens": 28,
+            "input_tokens_details": {
+              "cached_tokens": 0
+            },
+            "output_tokens": 90,
+            "output_tokens_details": {
+              "reasoning_tokens": 88
+            }
+          },
+          "raw_text": "PONG",
+          "reply_cache_hit": false,
+          "retrievals": 0,
+          "retrieval_cost_usd": 0.0,
+          "computed_cost_usd": 0.0003585,
+          "request_id_ok": true,
+          "overlap_error": false
+        },
+        {
+          "http_status": 200,
+          "headers": {
+            "content-length": "851",
+            "content-type": "application/json",
+            "date": "Fri, 27 Nov 2026 18:56:21 GMT",
+            "server": "uvicorn",
+            "vary": "Origin",
+            "via": "1.1 Caddy, 1.1 google",
+            "x-moss-request-id": "e1d027522bc44171b18e4c95b2fe0845",
+            "x-moss-retrieve-ms": "0.0",
+            "x-ratelimit-limit-requests": "300",
+            "x-ratelimit-limit-tokens": "1000000",
+            "x-ratelimit-remaining-requests": "49",
+            "x-ratelimit-remaining-tokens": "999969",
+            "x-ratelimit-reset-requests": "1s",
+            "x-ratelimit-reset-tokens": "1s",
+            "alt-svc": "clear"
+          },
+          "response": {
+            "id": "resp_e1d027522bc44171b18e4c95b2fe0845",
+            "object": "response",
+            "created_at": 1795805785,
+            "status": "completed",
+            "error": null,
+            "incomplete_details": null,
+            "model": "google/gemini-3.8-flash",
+            "instructions": "Reply with exactly: PONG",
+            "max_output_tokens": 256,
+            "metadata": {},
+            "parallel_tool_calls": true,
+            "previous_response_id": null,
+            "reasoning": {
+              "effort": null,
+              "summary": null
+            },
+            "store": false,
+            "temperature": null,
+            "text": {
+              "format": {
+                "type": "text"
+              }
+            },
+            "tool_choice": "auto",
+            "tools": [],
+            "top_p": null,
+            "truncation": "disabled",
+            "user": null,
+            "output": [
+              {
+                "id": "msg_e1d027522bc44171b18e4c95b2fe0845_0",
+                "type": "message",
+                "status": "completed",
+                "role": "assistant",
+                "content": [
+                  {
+                    "type": "output_text",
+                    "text": "PONG",
+                    "annotations": []
+                  }
+                ]
+              }
+            ],
+            "usage": {
+              "total_tokens": 148,
+              "input_tokens": 28,
+              "input_tokens_details": {
+                "cached_tokens": 0
+              },
+              "output_tokens": 120,
+              "output_tokens_details": {
+                "reasoning_tokens": 118
+              }
+            }
+          },
+          "start": 751288.434291916,
+          "started_utc": "2026-11-27T18:56:22.070657+00:00",
+          "ttft_ms": null,
+          "connection_ms": 89.7130420198664,
+          "end": 751291.814498541,
+          "elapsed_ms": 3380.2066249772906,
+          "name": "id_4",
+          "attempt_reason": "initial",
+          "model": "google/gemini-3.8-flash",
+          "request": {
+            "method": "POST",
+            "headers": {
+              "Content-Type": "application/json",
+              "X-Moss-System-Prompt": "off",
+              "X-Moss-Retrieve": "off",
+              "X-Moss-Cache": "off",
+              "Authorization": "[REDACTED]"
+            },
+            "body": {
+              "model": "google/gemini-3.8-flash",
+              "instructions": "Reply with exactly: PONG",
+              "input": "hello",
+              "max_output_tokens": 256
+            },
+            "wire": "json",
+            "path": "/v1/responses"
+          },
+          "credential_echo": "[REDACTED]",
+          "usage": {
+            "total_tokens": 148,
+            "input_tokens": 28,
+            "input_tokens_details": {
+              "cached_tokens": 0
+            },
+            "output_tokens": 120,
+            "output_tokens_details": {
+              "reasoning_tokens": 118
+            }
+          },
+          "raw_text": "PONG",
+          "reply_cache_hit": false,
+          "retrievals": 0,
+          "retrieval_cost_usd": 0.0,
+          "computed_cost_usd": 0.000471,
+          "request_id_ok": true,
+          "overlap_error": false
+        },
+        {
+          "http_status": 200,
+          "headers": {
+            "content-length": "851",
+            "content-type": "application/json",
+            "date": "Fri, 27 Nov 2026 18:56:25 GMT",
+            "server": "uvicorn",
+            "vary": "Origin",
+            "via": "1.1 Caddy, 1.1 google",
+            "x-moss-request-id": "eff7b6db14454b31abcc4e1f5ff343aa",
+            "x-moss-retrieve-ms": "0.0",
+            "x-ratelimit-limit-requests": "300",
+            "x-ratelimit-limit-tokens": "1000000",
+            "x-ratelimit-remaining-requests": "49",
+            "x-ratelimit-remaining-tokens": "999969",
+            "x-ratelimit-reset-requests": "1s",
+            "x-ratelimit-reset-tokens": "1s",
+            "alt-svc": "clear"
+          },
+          "response": {
+            "id": "resp_eff7b6db14454b31abcc4e1f5ff343aa",
+            "object": "response",
+            "created_at": 1795805789,
+            "status": "completed",
+            "error": null,
+            "incomplete_details": null,
+            "model": "google/gemini-3.8-flash",
+            "instructions": "Reply with exactly: PONG",
+            "max_output_tokens": 256,
+            "metadata": {},
+            "parallel_tool_calls": true,
+            "previous_response_id": null,
+            "reasoning": {
+              "effort": null,
+              "summary": null
+            },
+            "store": false,
+            "temperature": null,
+            "text": {
+              "format": {
+                "type": "text"
+              }
+            },
+            "tool_choice": "auto",
+            "tools": [],
+            "top_p": null,
+            "truncation": "disabled",
+            "user": null,
+            "output": [
+              {
+                "id": "msg_eff7b6db14454b31abcc4e1f5ff343aa_0",
+                "type": "message",
+                "status": "completed",
+                "role": "assistant",
+                "content": [
+                  {
+                    "type": "output_text",
+                    "text": "PONG",
+                    "annotations": []
+                  }
+                ]
+              }
+            ],
+            "usage": {
+              "total_tokens": 143,
+              "input_tokens": 28,
+              "input_tokens_details": {
+                "cached_tokens": 0
+              },
+              "output_tokens": 115,
+              "output_tokens_details": {
+                "reasoning_tokens": 113
+              }
+            }
+          },
+          "start": 751291.877105583,
+          "started_utc": "2026-11-27T18:56:25.513580+00:00",
+          "ttft_ms": null,
+          "connection_ms": 24.097457993775606,
+          "end": 751295.348365458,
+          "elapsed_ms": 3471.25987499021,
+          "name": "id_5",
+          "attempt_reason": "initial",
+          "model": "google/gemini-3.8-flash",
+          "request": {
+            "method": "POST",
+            "headers": {
+              "Content-Type": "application/json",
+              "X-Moss-System-Prompt": "off",
+              "X-Moss-Retrieve": "off",
+              "X-Moss-Cache": "off",
+              "Authorization": "[REDACTED]"
+            },
+            "body": {
+              "model": "google/gemini-3.8-flash",
+              "instructions": "Reply with exactly: PONG",
+              "input": "hello",
+              "max_output_tokens": 256
+            },
+            "wire": "json",
+            "path": "/v1/responses"
+          },
+          "credential_echo": "[REDACTED]",
+          "usage": {
+            "total_tokens": 143,
+            "input_tokens": 28,
+            "input_tokens_details": {
+              "cached_tokens": 0
+            },
+            "output_tokens": 115,
+            "output_tokens_details": {
+              "reasoning_tokens": 113
+            }
+          },
+          "raw_text": "PONG",
+          "reply_cache_hit": false,
+          "retrievals": 0,
+          "retrieval_cost_usd": 0.0,
+          "computed_cost_usd": 0.00045225,
+          "request_id_ok": true,
+          "overlap_error": false
+        }
+      ]
+    }
+  ],
+  "notes": [],
+  "known_cost_usd": 0.002115,
+  "unknown_cost_attempts": 1
+}

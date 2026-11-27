@@ -1,0 +1,160 @@
+
+=== --suite probe ===
+spent so far / $10.00: USD 0.508269 (includes unresolved reservations)
+probe worst-case USD 0.135386
+Invocation worst-case USD 0.135386
+probe p00 PASS
+probe p01 PASS
+probe p02 PASS
+probe p03 PASS
+probe p04 PASS
+probe p05 PASS
+probe p06 PASS
+probe p07 PASS
+probe p08 SKIP Missing probe indexes: qa-alt
+spent so far / $10.00: USD 0.508556 (includes unresolved reservations)
+--- exit 0
+
+=== --suite contract --model moss/fastlane-1 ===
+spent so far / $10.00: USD 0.508556 (includes unresolved reservations)
+contract worst-case USD 1.220695
+Invocation worst-case USD 1.220695
+contract c01 PASS
+contract c02 PASS
+contract c03 PASS
+contract c04 PASS
+contract c05 PASS
+contract c06 PASS
+contract c07 WARN Undocumented outcomes: wrong_case HTTP 400, no_prefix HTTP 400, empty_model HTTP 200, get_method HTTP 404 without request id, wrong_media HTTP 200, six_mib no HTTP response (SSLError: [SYS] unknown error (_ssl.c:2406)), 33_distinct_indexes HTTP 403 permission_error (ownership checked before count; limit untested without 33 real indexes), nonexistent_index HTTP 403
+contract c08 WARN Trailing-whitespace credential accepted (HTTP 200); recorded, not attributed.
+contract c09 PASS
+contract c10 PASS The two paced initial calls completed without measured overlap. The two paced initial calls completed without measured overlap.
+contract c11 PASS
+contract c12 PASS
+contract c13 WARN Reply cache observation only; input tokens 127 and 0.
+spent so far / $10.00: USD 0.511093 (includes unresolved reservations)
+--- exit 0
+
+=== --suite legacy --model moss/fastlane-1 ===
+spent so far / $10.00: USD 0.511093 (includes unresolved reservations)
+legacy worst-case USD 0.798706
+Invocation worst-case USD 0.798706
+legacy basic PASS
+legacy stream PASS
+legacy missing_input PASS
+legacy invalid_input_type PASS
+legacy unknown_model PASS
+legacy grounded PASS
+legacy grounded_unknown PASS
+spent so far / $10.00: USD 0.515066 (includes unresolved reservations)
+--- exit 0
+
+=== --suite contract --model minimax/minimax-m3.1-flash ===
+spent so far / $10.00: USD 0.515066 (includes unresolved reservations)
+contract worst-case USD 1.062735
+Invocation worst-case USD 1.062735
+contract c01 PASS
+contract c02 PASS
+contract c03 PASS
+contract c04 PASS
+contract c05 FLAKY Invalid terminal event or events after termination
+contract c06 FAIL Input/output token totals differ between stream and non-stream Input/output token totals differ between stream and non-stream Input/output token totals differ between stream and non-stream
+contract c07 WARN Undocumented outcomes: wrong_case HTTP 400, no_prefix HTTP 400, empty_model HTTP 200, get_method HTTP 404 without request id, wrong_media HTTP 200, six_mib no HTTP response (SSLError: [SYS] unknown error (_ssl.c:2406)), 33_distinct_indexes HTTP 403 permission_error (ownership checked before count; limit untested without 33 real indexes), nonexistent_index HTTP 403
+contract c08 WARN Trailing-whitespace credential accepted (HTTP 200); recorded, not attributed.
+contract c09 FLAKY Fresh request failed or contained the planted word
+contract c10 FLAKY The two paced initial calls completed without measured overlap. Parallel response mixed or omitted its code
+contract c11 PASS
+contract c12 PASS
+contract c13 WARN Reply cache observation only; input tokens 211 and 0.
+spent so far / $10.00: USD 0.518199 (includes unresolved reservations)
+--- exit 1
+
+=== --suite legacy --model minimax/minimax-m3.1-flash ===
+spent so far / $10.00: USD 0.518199 (includes unresolved reservations)
+legacy worst-case USD 0.355580
+Invocation worst-case USD 0.355580
+legacy basic FLAKY Expected PONG
+legacy stream PASS
+legacy missing_input PASS
+legacy invalid_input_type PASS
+legacy unknown_model PASS
+legacy grounded PASS
+legacy grounded_unknown FLAKY Expected exact fixture answer Expected exact fixture answer
+spent so far / $10.00: USD 0.522221 (includes unresolved reservations)
+--- exit 0
+
+=== --suite contract --model openai/gpt-6-luna ===
+spent so far / $10.00: USD 0.522221 (includes unresolved reservations)
+contract worst-case USD 1.000386
+Invocation worst-case USD 1.000386
+contract c01 PASS
+contract c02 PASS
+contract c03 PASS
+contract c04 PASS
+contract c05 PASS
+contract c06 FLAKY Input/output token totals differ between stream and non-stream Input/output token totals differ between stream and non-stream
+contract c07 WARN Undocumented outcomes: wrong_case HTTP 400, no_prefix HTTP 400, empty_model HTTP 200, get_method HTTP 404 without request id, wrong_media HTTP 200, six_mib no HTTP response (SSLError: [SYS] unknown error (_ssl.c:2406)), 33_distinct_indexes HTTP 403 permission_error (ownership checked before count; limit untested without 33 real indexes), nonexistent_index HTTP 403
+contract c08 WARN Trailing-whitespace credential accepted (HTTP 200); recorded, not attributed.
+contract c09 PASS
+contract c10 PASS
+contract c11 PASS
+contract c12 PASS
+contract c13 WARN Reply cache observation only; input tokens 40 and 0.
+spent so far / $10.00: USD 0.523235 (includes unresolved reservations)
+--- exit 0
+
+=== --suite legacy --model openai/gpt-6-luna ===
+spent so far / $10.00: USD 0.523235 (includes unresolved reservations)
+legacy worst-case USD 0.200385
+Invocation worst-case USD 0.200385
+legacy basic PASS
+legacy stream PASS
+legacy missing_input PASS
+legacy invalid_input_type PASS
+legacy unknown_model PASS
+legacy grounded PASS
+legacy grounded_unknown PASS
+spent so far / $10.00: USD 0.526535 (includes unresolved reservations)
+--- exit 0
+
+=== --suite contract --model google/gemini-3.8-flash ===
+spent so far / $10.00: USD 0.526535 (includes unresolved reservations)
+contract worst-case USD 1.517727
+Invocation worst-case USD 1.517727
+contract c01 FLAKY Expected PONG Expected PONG
+contract c02 PASS
+contract c03 PASS
+contract c04 PASS
+contract c05 FLAKY Invalid terminal event or events after termination Invalid terminal event or events after termination
+contract c06 FAIL Streamed and non-streamed text differ Invalid terminal event or events after termination Invalid terminal event or events after termination
+contract c07 WARN Undocumented outcomes: wrong_case HTTP 400, no_prefix HTTP 400, empty_model HTTP 200, get_method HTTP 404 without request id, wrong_media HTTP 200, six_mib no HTTP response (SSLError: [SYS] unknown error (_ssl.c:2406)), 33_distinct_indexes HTTP 403 permission_error (ownership checked before count; limit untested without 33 real indexes), nonexistent_index HTTP 403
+contract c08 WARN Trailing-whitespace credential accepted (HTTP 200); recorded, not attributed.
+contract c09 FAIL Code not recalled from supplied conversation items Code not recalled from supplied conversation items Code not recalled from supplied conversation items
+contract c10 FAIL Parallel response mixed or omitted its code Parallel response mixed or omitted its code Parallel response mixed or omitted its code
+contract c11 PASS
+contract c12 PASS
+contract c13 WARN Reply cache observation only; input tokens 37 and 37.
+spent so far / $10.00: USD 0.538551 (includes unresolved reservations)
+--- exit 1
+
+=== --suite legacy --model google/gemini-3.8-flash ===
+spent so far / $10.00: USD 0.538551 (includes unresolved reservations)
+legacy worst-case USD 1.463979
+Invocation worst-case USD 1.463979
+legacy basic FAIL Expected PONG Expected PONG Expected PONG
+legacy stream FLAKY Invalid terminal event or events after termination Invalid terminal event or events after termination
+legacy missing_input PASS
+legacy invalid_input_type PASS
+legacy unknown_model PASS
+legacy grounded FAIL Expected exact fixture answer Expected exact fixture answer Expected exact fixture answer
+legacy grounded_unknown FLAKY Expected exact fixture answer
+spent so far / $10.00: USD 0.545822 (includes unresolved reservations)
+--- exit 1
+
+=== tasks validation ===
+invalid_environment: HTTP 400
+runtime_below_minimum: HTTP 400
+budget_below_minimum: HTTP 400
+Evidence: results/tasks-20261127T184718Z
+--- exit 0
+LOG results/live-multimodel-20261127T183824Z.log

@@ -1,0 +1,361 @@
+{
+  "id": "c04",
+  "tier": "core",
+  "review_criterion": "A 16-token cap produces an incomplete response and output_tokens <= 16.",
+  "status": "PASS",
+  "pass_rate": 1.0,
+  "duration_s": 3.504022208042443,
+  "runs": [
+    {
+      "status": "PASS",
+      "notes": [],
+      "attempts": [
+        {
+          "http_status": 200,
+          "headers": {
+            "content-length": "715",
+            "content-type": "application/json",
+            "date": "Fri, 27 Nov 2026 18:51:00 GMT",
+            "server": "uvicorn",
+            "vary": "Origin",
+            "via": "1.1 Caddy, 1.1 google",
+            "x-moss-request-id": "90726e7723a04e9b816392ce5d9cec55",
+            "x-moss-retrieve-ms": "0.0",
+            "x-ratelimit-limit-requests": "300",
+            "x-ratelimit-limit-tokens": "1000000",
+            "x-ratelimit-remaining-requests": "49",
+            "x-ratelimit-remaining-tokens": "999964",
+            "x-ratelimit-reset-requests": "1s",
+            "x-ratelimit-reset-tokens": "1s",
+            "alt-svc": "clear"
+          },
+          "response": {
+            "id": "resp_90726e7723a04e9b816392ce5d9cec55",
+            "object": "response",
+            "created_at": 1795805461,
+            "status": "incomplete",
+            "error": null,
+            "incomplete_details": {
+              "reason": "max_output_tokens"
+            },
+            "model": "openai/gpt-6-luna",
+            "instructions": "Count from 1 to 200. Print every integer.",
+            "max_output_tokens": 16,
+            "metadata": {},
+            "parallel_tool_calls": true,
+            "previous_response_id": null,
+            "reasoning": {
+              "effort": null,
+              "summary": null
+            },
+            "store": false,
+            "temperature": null,
+            "text": {
+              "format": {
+                "type": "text"
+              }
+            },
+            "tool_choice": "auto",
+            "tools": [],
+            "top_p": null,
+            "truncation": "disabled",
+            "user": null,
+            "output": [],
+            "usage": {
+              "total_tokens": 54,
+              "input_tokens": 38,
+              "input_tokens_details": {
+                "cached_tokens": 0
+              },
+              "output_tokens": 16,
+              "output_tokens_details": {
+                "reasoning_tokens": 16
+              }
+            }
+          },
+          "start": 751139.306232125,
+          "started_utc": "2026-11-27T18:51:00.837579+00:00",
+          "ttft_ms": null,
+          "connection_ms": 67.2890410060063,
+          "end": 751140.216098333,
+          "elapsed_ms": 909.8662079777569,
+          "name": "output_cap",
+          "attempt_reason": "initial",
+          "model": "openai/gpt-6-luna",
+          "request": {
+            "method": "POST",
+            "headers": {
+              "Content-Type": "application/json",
+              "X-Moss-System-Prompt": "off",
+              "X-Moss-Retrieve": "off",
+              "X-Moss-Cache": "off",
+              "Authorization": "[REDACTED]"
+            },
+            "body": {
+              "model": "openai/gpt-6-luna",
+              "instructions": "Count from 1 to 200. Print every integer.",
+              "input": "Start now.",
+              "max_output_tokens": 16
+            },
+            "wire": "json",
+            "path": "/v1/responses"
+          },
+          "credential_echo": "[REDACTED]",
+          "usage": {
+            "total_tokens": 54,
+            "input_tokens": 38,
+            "input_tokens_details": {
+              "cached_tokens": 0
+            },
+            "output_tokens": 16,
+            "output_tokens_details": {
+              "reasoning_tokens": 16
+            }
+          },
+          "raw_text": "",
+          "reply_cache_hit": false,
+          "retrievals": 0,
+          "retrieval_cost_usd": 0.0,
+          "computed_cost_usd": 1.18e-05,
+          "request_id_ok": true,
+          "overlap_error": false
+        }
+      ]
+    },
+    {
+      "status": "PASS",
+      "notes": [],
+      "attempts": [
+        {
+          "http_status": 200,
+          "headers": {
+            "content-length": "715",
+            "content-type": "application/json",
+            "date": "Fri, 27 Nov 2026 18:51:01 GMT",
+            "server": "uvicorn",
+            "vary": "Origin",
+            "via": "1.1 Caddy, 1.1 google",
+            "x-moss-request-id": "f63447f8c7c84d8c886f52a1fec0723e",
+            "x-moss-retrieve-ms": "0.0",
+            "x-ratelimit-limit-requests": "300",
+            "x-ratelimit-limit-tokens": "1000000",
+            "x-ratelimit-remaining-requests": "49",
+            "x-ratelimit-remaining-tokens": "999964",
+            "x-ratelimit-reset-requests": "1s",
+            "x-ratelimit-reset-tokens": "1s",
+            "alt-svc": "clear"
+          },
+          "response": {
+            "id": "resp_f63447f8c7c84d8c886f52a1fec0723e",
+            "object": "response",
+            "created_at": 1795805462,
+            "status": "incomplete",
+            "error": null,
+            "incomplete_details": {
+              "reason": "max_output_tokens"
+            },
+            "model": "openai/gpt-6-luna",
+            "instructions": "Count from 1 to 200. Print every integer.",
+            "max_output_tokens": 16,
+            "metadata": {},
+            "parallel_tool_calls": true,
+            "previous_response_id": null,
+            "reasoning": {
+              "effort": null,
+              "summary": null
+            },
+            "store": false,
+            "temperature": null,
+            "text": {
+              "format": {
+                "type": "text"
+              }
+            },
+            "tool_choice": "auto",
+            "tools": [],
+            "top_p": null,
+            "truncation": "disabled",
+            "user": null,
+            "output": [],
+            "usage": {
+              "total_tokens": 54,
+              "input_tokens": 38,
+              "input_tokens_details": {
+                "cached_tokens": 0
+              },
+              "output_tokens": 16,
+              "output_tokens_details": {
+                "reasoning_tokens": 16
+              }
+            }
+          },
+          "start": 751140.269377708,
+          "started_utc": "2026-11-27T18:51:01.800715+00:00",
+          "ttft_ms": null,
+          "connection_ms": 188.31183307338506,
+          "end": 751141.252017958,
+          "elapsed_ms": 982.6402500038967,
+          "name": "output_cap",
+          "attempt_reason": "initial",
+          "model": "openai/gpt-6-luna",
+          "request": {
+            "method": "POST",
+            "headers": {
+              "Content-Type": "application/json",
+              "X-Moss-System-Prompt": "off",
+              "X-Moss-Retrieve": "off",
+              "X-Moss-Cache": "off",
+              "Authorization": "[REDACTED]"
+            },
+            "body": {
+              "model": "openai/gpt-6-luna",
+              "instructions": "Count from 1 to 200. Print every integer.",
+              "input": "Start now.",
+              "max_output_tokens": 16
+            },
+            "wire": "json",
+            "path": "/v1/responses"
+          },
+          "credential_echo": "[REDACTED]",
+          "usage": {
+            "total_tokens": 54,
+            "input_tokens": 38,
+            "input_tokens_details": {
+              "cached_tokens": 0
+            },
+            "output_tokens": 16,
+            "output_tokens_details": {
+              "reasoning_tokens": 16
+            }
+          },
+          "raw_text": "",
+          "reply_cache_hit": false,
+          "retrievals": 0,
+          "retrieval_cost_usd": 0.0,
+          "computed_cost_usd": 1.18e-05,
+          "request_id_ok": true,
+          "overlap_error": false
+        }
+      ]
+    },
+    {
+      "status": "PASS",
+      "notes": [],
+      "attempts": [
+        {
+          "http_status": 200,
+          "headers": {
+            "content-length": "715",
+            "content-type": "application/json",
+            "date": "Fri, 27 Nov 2026 18:51:02 GMT",
+            "server": "uvicorn",
+            "vary": "Origin",
+            "via": "1.1 Caddy, 1.1 google",
+            "x-moss-request-id": "1b89c26645db4685a2fc3fac49bdd3e0",
+            "x-moss-retrieve-ms": "0.0",
+            "x-ratelimit-limit-requests": "300",
+            "x-ratelimit-limit-tokens": "1000000",
+            "x-ratelimit-remaining-requests": "49",
+            "x-ratelimit-remaining-tokens": "999964",
+            "x-ratelimit-reset-requests": "1s",
+            "x-ratelimit-reset-tokens": "1s",
+            "alt-svc": "clear"
+          },
+          "response": {
+            "id": "resp_1b89c26645db4685a2fc3fac49bdd3e0",
+            "object": "response",
+            "created_at": 1795805464,
+            "status": "incomplete",
+            "error": null,
+            "incomplete_details": {
+              "reason": "max_output_tokens"
+            },
+            "model": "openai/gpt-6-luna",
+            "instructions": "Count from 1 to 200. Print every integer.",
+            "max_output_tokens": 16,
+            "metadata": {},
+            "parallel_tool_calls": true,
+            "previous_response_id": null,
+            "reasoning": {
+              "effort": null,
+              "summary": null
+            },
+            "store": false,
+            "temperature": null,
+            "text": {
+              "format": {
+                "type": "text"
+              }
+            },
+            "tool_choice": "auto",
+            "tools": [],
+            "top_p": null,
+            "truncation": "disabled",
+            "user": null,
+            "output": [],
+            "usage": {
+              "total_tokens": 54,
+              "input_tokens": 38,
+              "input_tokens_details": {
+                "cached_tokens": 0
+              },
+              "output_tokens": 16,
+              "output_tokens_details": {
+                "reasoning_tokens": 16
+              }
+            }
+          },
+          "start": 751141.300692375,
+          "started_utc": "2026-11-27T18:51:02.832018+00:00",
+          "ttft_ms": null,
+          "connection_ms": 416.82662500534207,
+          "end": 751142.769110416,
+          "elapsed_ms": 1468.4180408949032,
+          "name": "output_cap",
+          "attempt_reason": "initial",
+          "model": "openai/gpt-6-luna",
+          "request": {
+            "method": "POST",
+            "headers": {
+              "Content-Type": "application/json",
+              "X-Moss-System-Prompt": "off",
+              "X-Moss-Retrieve": "off",
+              "X-Moss-Cache": "off",
+              "Authorization": "[REDACTED]"
+            },
+            "body": {
+              "model": "openai/gpt-6-luna",
+              "instructions": "Count from 1 to 200. Print every integer.",
+              "input": "Start now.",
+              "max_output_tokens": 16
+            },
+            "wire": "json",
+            "path": "/v1/responses"
+          },
+          "credential_echo": "[REDACTED]",
+          "usage": {
+            "total_tokens": 54,
+            "input_tokens": 38,
+            "input_tokens_details": {
+              "cached_tokens": 0
+            },
+            "output_tokens": 16,
+            "output_tokens_details": {
+              "reasoning_tokens": 16
+            }
+          },
+          "raw_text": "",
+          "reply_cache_hit": false,
+          "retrievals": 0,
+          "retrieval_cost_usd": 0.0,
+          "computed_cost_usd": 1.18e-05,
+          "request_id_ok": true,
+          "overlap_error": false
+        }
+      ]
+    }
+  ],
+  "notes": [],
+  "known_cost_usd": 3.54e-05,
+  "unknown_cost_attempts": 0
+}

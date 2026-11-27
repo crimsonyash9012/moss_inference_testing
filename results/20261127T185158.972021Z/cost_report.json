@@ -1,0 +1,25 @@
+{
+  "models": {
+    "openai/gpt-6-luna": {
+      "attempts": 15,
+      "known_cost_usd": 0.0032694,
+      "retrievals": 6,
+      "retrieval_cost_usd": 0.003,
+      "unknown_cost_attempts": 0
+    },
+    "moss/fastlane-1": {
+      "attempts": 6,
+      "known_cost_usd": 0,
+      "retrievals": 0,
+      "retrieval_cost_usd": 0,
+      "unknown_cost_attempts": 6
+    }
+  },
+  "total": {
+    "attempts": 21,
+    "known_cost_usd": 0.0032694,
+    "retrievals": 6,
+    "retrieval_cost_usd": 0.003,
+    "unknown_cost_attempts": 6
+  }
+}

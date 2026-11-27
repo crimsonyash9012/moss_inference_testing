@@ -1,0 +1,90 @@
+{
+  "id": "p00",
+  "tier": "core",
+  "review_criterion": "The REST control plane lists indexes in this project.",
+  "status": "PASS",
+  "pass_rate": 1.0,
+  "duration_s": 1.7111085000215098,
+  "runs": [
+    {
+      "status": "PASS",
+      "notes": [],
+      "attempts": [
+        {
+          "http_status": 200,
+          "headers": {
+            "date": "Fri, 27 Nov 2026 17:53:16 GMT",
+            "content-type": "application/json; charset=utf-8",
+            "content-length": "543",
+            "connection": "keep-alive",
+            "access-control-allow-origin": "*",
+            "strict-transport-security": "max-age=63072000",
+            "etag": "W/\"21f-Nz8tksjr0CVzQkYbER1PJqUqIs0\""
+          },
+          "response": [
+            {
+              "id": "1d9fcfe1-7307-44f1-aed3-3c3b2213056b",
+              "name": "faq",
+              "model": {
+                "id": "moss-minilm",
+                "version": "service-v1.0.0"
+              },
+              "status": "Ready",
+              "version": "service-v1.0.0",
+              "docCount": 55,
+              "createdAt": "2026-11-25T19:14:28.052+00:00",
+              "updatedAt": "2026-11-25T19:14:28.052+00:00"
+            },
+            {
+              "id": "f7d14366-ff1c-41e7-979a-3ecac56cdab9",
+              "name": "product-search-context",
+              "model": {
+                "id": "moss-minilm",
+                "version": "service-v1.0.0"
+              },
+              "status": "Ready",
+              "version": "service-v1.0.0",
+              "docCount": 100,
+              "createdAt": "2026-11-25T18:31:21.272+00:00",
+              "updatedAt": "2026-11-25T18:31:21.272+00:00"
+            }
+          ],
+          "start": 747672.751586875,
+          "started_utc": "2026-11-27T17:53:14.321193+00:00",
+          "ttft_ms": null,
+          "connection_ms": 754.7530001029372,
+          "end": 747674.459161333,
+          "elapsed_ms": 1707.5744580943137,
+          "name": "inventory",
+          "attempt_reason": "initial",
+          "model": "moss/fastlane-1",
+          "request": {
+            "method": "POST",
+            "headers": {
+              "Content-Type": "application/json",
+              "x-project-key": "[REDACTED]",
+              "x-service-version": "v1"
+            },
+            "body": {
+              "action": "listIndexes"
+            },
+            "wire": "json",
+            "path": "/v1/manage"
+          },
+          "credential_echo": "[REDACTED]",
+          "usage": null,
+          "raw_text": "",
+          "reply_cache_hit": false,
+          "retrievals": 0,
+          "retrieval_cost_usd": 0.0,
+          "computed_cost_usd": null,
+          "request_id_ok": false,
+          "overlap_error": false
+        }
+      ]
+    }
+  ],
+  "notes": [],
+  "known_cost_usd": 0,
+  "unknown_cost_attempts": 1
+}

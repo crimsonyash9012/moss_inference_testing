@@ -1,0 +1,70 @@
+{
+  "id": "grounded_unknown",
+  "tier": "core",
+  "review_criterion": "Verified fixture yields the exact code or NOT_FOUND.",
+  "status": "SKIP",
+  "pass_rate": 0.0,
+  "duration_s": 2.5273152079898864,
+  "runs": [
+    {
+      "status": "SKIP",
+      "notes": [
+        "QA index is absent"
+      ],
+      "attempts": [
+        {
+          "http_status": 404,
+          "headers": {
+            "date": "Fri, 27 Nov 2026 17:54:40 GMT",
+            "content-type": "application/json; charset=utf-8",
+            "content-length": "27",
+            "connection": "keep-alive",
+            "access-control-allow-origin": "*",
+            "strict-transport-security": "max-age=63072000",
+            "etag": "W/\"1b-Zyg4nrtAilTrkKfuVPm8KbejRhU\""
+          },
+          "response": {
+            "error": "Index not found"
+          },
+          "start": 747757.036239958,
+          "started_utc": "2026-11-27T17:54:38.604971+00:00",
+          "ttft_ms": null,
+          "connection_ms": 787.9192079417408,
+          "end": 747759.553532083,
+          "elapsed_ms": 2517.292125034146,
+          "name": "verify_fixture",
+          "attempt_reason": "initial",
+          "model": "moss/fastlane-1",
+          "request": {
+            "method": "POST",
+            "headers": {
+              "Content-Type": "application/json",
+              "x-project-key": "[REDACTED]",
+              "x-service-version": "v1"
+            },
+            "body": {
+              "action": "getDocs",
+              "indexName": "qa-main"
+            },
+            "wire": "json",
+            "path": "/v1/manage"
+          },
+          "credential_echo": "[REDACTED]",
+          "usage": null,
+          "raw_text": "",
+          "reply_cache_hit": false,
+          "retrievals": 0,
+          "retrieval_cost_usd": 0.0,
+          "computed_cost_usd": null,
+          "request_id_ok": false,
+          "overlap_error": false
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "QA index is absent"
+  ],
+  "known_cost_usd": 0,
+  "unknown_cost_attempts": 1
+}

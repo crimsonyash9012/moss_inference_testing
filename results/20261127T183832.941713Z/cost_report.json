@@ -1,0 +1,18 @@
+{
+  "models": {
+    "moss/fastlane-1": {
+      "attempts": 73,
+      "known_cost_usd": 0.0019902500000000003,
+      "retrievals": 0,
+      "retrieval_cost_usd": 0,
+      "unknown_cost_attempts": 2
+    }
+  },
+  "total": {
+    "attempts": 73,
+    "known_cost_usd": 0.0019902500000000003,
+    "retrievals": 0,
+    "retrieval_cost_usd": 0,
+    "unknown_cost_attempts": 2
+  }
+}

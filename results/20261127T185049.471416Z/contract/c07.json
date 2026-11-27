@@ -1,0 +1,1100 @@
+{
+  "id": "c07",
+  "tier": "core",
+  "review_criterion": "Documented status, type, code, common JSON error keys, unique request IDs and no echo. Record undocumented variants.",
+  "status": "WARN",
+  "pass_rate": 0.0,
+  "duration_s": 15.437760874978267,
+  "runs": [
+    {
+      "status": "WARN",
+      "notes": [
+        "Undocumented outcomes: wrong_case HTTP 400, no_prefix HTTP 400, empty_model HTTP 200, get_method HTTP 404 without request id, wrong_media HTTP 200, six_mib no HTTP response (SSLError: [SYS] unknown error (_ssl.c:2406)), 33_distinct_indexes HTTP 403 permission_error (ownership checked before count; limit untested without 33 real indexes), nonexistent_index HTTP 403"
+      ],
+      "attempts": [
+        {
+          "http_status": 400,
+          "headers": {
+            "content-length": "159",
+            "content-type": "application/json",
+            "date": "Fri, 27 Nov 2026 18:51:12 GMT",
+            "server": "uvicorn",
+            "vary": "Origin, Origin",
+            "via": "1.1 Caddy,1.1 Caddy,1.1 Caddy, 1.1 google",
+            "x-envoy-upstream-service-time": "209",
+            "x-moss-box": "gh014",
+            "x-moss-request-id": "3c329e42afd749e9961774f63e07b8d7",
+            "alt-svc": "clear"
+          },
+          "response": {
+            "error": {
+              "message": "Request body must be JSON",
+              "type": "invalid_request_error",
+              "code": "invalid_request_error",
+              "request_id": "3c329e42afd749e9961774f63e07b8d7"
+            }
+          },
+          "start": 751151.4515525,
+          "started_utc": "2026-11-27T18:51:12.982771+00:00",
+          "ttft_ms": null,
+          "connection_ms": 35.88087495882064,
+          "end": 751152.4738135,
+          "elapsed_ms": 1022.2610000055283,
+          "name": "malformed",
+          "attempt_reason": "initial",
+          "model": "openai/gpt-6-luna",
+          "request": {
+            "method": "POST",
+            "headers": {
+              "Content-Type": "application/json",
+              "X-Moss-System-Prompt": "off",
+              "X-Moss-Retrieve": "off",
+              "X-Moss-Cache": "off",
+              "Authorization": "[REDACTED]"
+            },
+            "body": {
+              "model": "openai/gpt-6-luna",
+              "instructions": "Reply with exactly: PONG",
+              "input": "hello",
+              "max_output_tokens": 256
+            },
+            "wire": "malformed",
+            "path": "/v1/responses"
+          },
+          "credential_echo": "[REDACTED]",
+          "usage": null,
+          "raw_text": "",
+          "reply_cache_hit": false,
+          "retrievals": 0,
+          "retrieval_cost_usd": 0.0,
+          "computed_cost_usd": 0.0,
+          "request_id_ok": true,
+          "overlap_error": false
+        },
+        {
+          "http_status": 400,
+          "headers": {
+            "content-length": "175",
+            "content-type": "application/json",
+            "date": "Fri, 27 Nov 2026 18:51:13 GMT",
+            "server": "uvicorn",
+            "vary": "Origin",
+            "via": "1.1 Caddy, 1.1 google",
+            "x-moss-request-id": "365fbc8f70374f06a8637d8e8f5fbaea",
+            "alt-svc": "clear"
+          },
+          "response": {
+            "error": {
+              "message": "input must be a string or a list of items",
+              "type": "invalid_request_error",
+              "code": "invalid_request_error",
+              "request_id": "365fbc8f70374f06a8637d8e8f5fbaea"
+            }
+          },
+          "start": 751152.526078791,
+          "started_utc": "2026-11-27T18:51:14.057286+00:00",
+          "ttft_ms": null,
+          "connection_ms": 91.2402500398457,
+          "end": 751152.677289458,
+          "elapsed_ms": 151.21066698338836,
+          "name": "missing_input",
+          "attempt_reason": "initial",
+          "model": "openai/gpt-6-luna",
+          "request": {
+            "method": "POST",
+            "headers": {
+              "Content-Type": "application/json",
+              "X-Moss-System-Prompt": "off",
+              "X-Moss-Retrieve": "off",
+              "X-Moss-Cache": "off",
+              "Authorization": "[REDACTED]"
+            },
+            "body": {
+              "model": "openai/gpt-6-luna",
+              "instructions": "Reply with exactly: PONG",
+              "max_output_tokens": 256
+            },
+            "wire": "json",
+            "path": "/v1/responses"
+          },
+          "credential_echo": "[REDACTED]",
+          "usage": null,
+          "raw_text": "",
+          "reply_cache_hit": false,
+          "retrievals": 0,
+          "retrieval_cost_usd": 0.0,
+          "computed_cost_usd": 0.0,
+          "request_id_ok": true,
+          "overlap_error": false
+        },
+        {
+          "http_status": 400,
+          "headers": {
+            "content-length": "175",
+            "content-type": "application/json",
+            "date": "Fri, 27 Nov 2026 18:51:14 GMT",
+            "server": "uvicorn",
+            "vary": "Origin",
+            "via": "1.1 Caddy, 1.1 google",
+            "x-moss-request-id": "4b689585029949efa497f22a80b67e50",
+            "alt-svc": "clear"
+          },
+          "response": {
+            "error": {
+              "message": "input must be a string or a list of items",
+              "type": "invalid_request_error",
+              "code": "invalid_request_error",
+              "request_id": "4b689585029949efa497f22a80b67e50"
+            }
+          },
+          "start": 751153.193741583,
+          "started_utc": "2026-11-27T18:51:14.724947+00:00",
+          "ttft_ms": null,
+          "connection_ms": 96.62795800250024,
+          "end": 751153.361260208,
+          "elapsed_ms": 167.51862491946667,
+          "name": "invalid_input_type",
+          "attempt_reason": "initial",
+          "model": "openai/gpt-6-luna",
+          "request": {
+            "method": "POST",
+            "headers": {
+              "Content-Type": "application/json",
+              "X-Moss-System-Prompt": "off",
+              "X-Moss-Retrieve": "off",
+              "X-Moss-Cache": "off",
+              "Authorization": "[REDACTED]"
+            },
+            "body": {
+              "model": "openai/gpt-6-luna",
+              "instructions": "Reply with exactly: PONG",
+              "input": 42,
+              "max_output_tokens": 256
+            },
+            "wire": "json",
+            "path": "/v1/responses"
+          },
+          "credential_echo": "[REDACTED]",
+          "usage": null,
+          "raw_text": "",
+          "reply_cache_hit": false,
+          "retrievals": 0,
+          "retrieval_cost_usd": 0.0,
+          "computed_cost_usd": 0.0,
+          "request_id_ok": true,
+          "overlap_error": false
+        },
+        {
+          "http_status": 400,
+          "headers": {
+            "content-length": "265",
+            "content-type": "application/json",
+            "date": "Fri, 27 Nov 2026 18:51:15 GMT",
+            "server": "uvicorn",
+            "vary": "Origin, Origin",
+            "via": "1.1 Caddy,1.1 Caddy,1.1 Caddy, 1.1 google",
+            "x-envoy-upstream-service-time": "210",
+            "x-moss-box": "gh014",
+            "x-moss-request-id": "75a213f0a2c64e8fbaceeb28b1b73497",
+            "alt-svc": "clear"
+          },
+          "response": {
+            "error": {
+              "message": "Unknown model work-sample/nonexistent-model. Send model moss/fastlane-1, or a vendor model name with your own key in X-Moss-Provider-Key.",
+              "type": "invalid_request_error",
+              "code": "model_not_found",
+              "request_id": "75a213f0a2c64e8fbaceeb28b1b73497"
+            }
+          },
+          "start": 751153.864376583,
+          "started_utc": "2026-11-27T18:51:15.395574+00:00",
+          "ttft_ms": null,
+          "connection_ms": 260.0090419873595,
+          "end": 751154.8410205,
+          "elapsed_ms": 976.6439170343801,
+          "name": "unknown_model",
+          "attempt_reason": "initial",
+          "model": "openai/gpt-6-luna",
+          "request": {
+            "method": "POST",
+            "headers": {
+              "Content-Type": "application/json",
+              "X-Moss-System-Prompt": "off",
+              "X-Moss-Retrieve": "off",
+              "X-Moss-Cache": "off",
+              "Authorization": "[REDACTED]"
+            },
+            "body": {
+              "model": "work-sample/nonexistent-model",
+              "instructions": "Reply with exactly: PONG",
+              "input": "hello",
+              "max_output_tokens": 256
+            },
+            "wire": "json",
+            "path": "/v1/responses"
+          },
+          "credential_echo": "[REDACTED]",
+          "usage": null,
+          "raw_text": "",
+          "reply_cache_hit": false,
+          "retrievals": 0,
+          "retrieval_cost_usd": 0.0,
+          "computed_cost_usd": 0.0,
+          "request_id_ok": true,
+          "overlap_error": false
+        },
+        {
+          "http_status": 400,
+          "headers": {
+            "content-length": "262",
+            "content-type": "application/json",
+            "date": "Fri, 27 Nov 2026 18:51:16 GMT",
+            "server": "uvicorn",
+            "vary": "Origin, Origin",
+            "via": "1.1 Caddy,1.1 Caddy,1.1 Caddy, 1.1 google",
+            "x-envoy-upstream-service-time": "210",
+            "x-moss-box": "gh014",
+            "x-moss-request-id": "518799199ff1413cbd8e6218044893a5",
+            "alt-svc": "clear"
+          },
+          "response": {
+            "error": {
+              "message": "Unknown model anthropic/claude-haiku-5.4. Send model moss/fastlane-1, or a vendor model name with your own key in X-Moss-Provider-Key.",
+              "type": "invalid_request_error",
+              "code": "model_not_found",
+              "request_id": "518799199ff1413cbd8e6218044893a5"
+            }
+          },
+          "start": 751154.895722666,
+          "started_utc": "2026-11-27T18:51:16.426905+00:00",
+          "ttft_ms": null,
+          "connection_ms": 84.73904198035598,
+          "end": 751155.343114208,
+          "elapsed_ms": 447.3915419075638,
+          "name": "near_miss",
+          "attempt_reason": "initial",
+          "model": "openai/gpt-6-luna",
+          "request": {
+            "method": "POST",
+            "headers": {
+              "Content-Type": "application/json",
+              "X-Moss-System-Prompt": "off",
+              "X-Moss-Retrieve": "off",
+              "X-Moss-Cache": "off",
+              "Authorization": "[REDACTED]"
+            },
+            "body": {
+              "model": "anthropic/claude-haiku-5.4",
+              "instructions": "Reply with exactly: PONG",
+              "input": "hello",
+              "max_output_tokens": 256
+            },
+            "wire": "json",
+            "path": "/v1/responses"
+          },
+          "credential_echo": "[REDACTED]",
+          "usage": null,
+          "raw_text": "",
+          "reply_cache_hit": false,
+          "retrievals": 0,
+          "retrieval_cost_usd": 0.0,
+          "computed_cost_usd": 0.0,
+          "request_id_ok": true,
+          "overlap_error": false
+        },
+        {
+          "http_status": 400,
+          "headers": {
+            "content-length": "251",
+            "content-type": "application/json",
+            "date": "Fri, 27 Nov 2026 18:51:16 GMT",
+            "server": "uvicorn",
+            "vary": "Origin, Origin",
+            "via": "1.1 Caddy,1.1 Caddy,1.1 Caddy, 1.1 google",
+            "x-envoy-upstream-service-time": "210",
+            "x-moss-box": "gh014",
+            "x-moss-request-id": "2c116edbe7ba4bd6ab29f3244be56ad7",
+            "alt-svc": "clear"
+          },
+          "response": {
+            "error": {
+              "message": "Unknown model Moss/Fastlane-1. Send model moss/fastlane-1, or a vendor model name with your own key in X-Moss-Provider-Key.",
+              "type": "invalid_request_error",
+              "code": "model_not_found",
+              "request_id": "2c116edbe7ba4bd6ab29f3244be56ad7"
+            }
+          },
+          "start": 751155.562828791,
+          "started_utc": "2026-11-27T18:51:17.094005+00:00",
+          "ttft_ms": null,
+          "connection_ms": 86.21862507425249,
+          "end": 751155.952820208,
+          "elapsed_ms": 389.9914170615375,
+          "name": "wrong_case",
+          "attempt_reason": "initial",
+          "model": "openai/gpt-6-luna",
+          "request": {
+            "method": "POST",
+            "headers": {
+              "Content-Type": "application/json",
+              "X-Moss-System-Prompt": "off",
+              "X-Moss-Retrieve": "off",
+              "X-Moss-Cache": "off",
+              "Authorization": "[REDACTED]"
+            },
+            "body": {
+              "model": "Moss/Fastlane-1",
+              "instructions": "Reply with exactly: PONG",
+              "input": "hello",
+              "max_output_tokens": 256
+            },
+            "wire": "json",
+            "path": "/v1/responses"
+          },
+          "credential_echo": "[REDACTED]",
+          "usage": null,
+          "raw_text": "",
+          "reply_cache_hit": false,
+          "retrievals": 0,
+          "retrieval_cost_usd": 0.0,
+          "computed_cost_usd": 0.0,
+          "request_id_ok": true,
+          "overlap_error": false
+        },
+        {
+          "http_status": 400,
+          "headers": {
+            "content-length": "246",
+            "content-type": "application/json",
+            "date": "Fri, 27 Nov 2026 18:51:17 GMT",
+            "server": "uvicorn",
+            "vary": "Origin, Origin",
+            "via": "1.1 Caddy,1.1 Caddy,1.1 Caddy, 1.1 google",
+            "x-envoy-upstream-service-time": "210",
+            "x-moss-box": "gh014",
+            "x-moss-request-id": "56661b8b86874598ad54c6d4444429a4",
+            "alt-svc": "clear"
+          },
+          "response": {
+            "error": {
+              "message": "Unknown model fastlane-1. Send model moss/fastlane-1, or a vendor model name with your own key in X-Moss-Provider-Key.",
+              "type": "invalid_request_error",
+              "code": "model_not_found",
+              "request_id": "56661b8b86874598ad54c6d4444429a4"
+            }
+          },
+          "start": 751156.234622833,
+          "started_utc": "2026-11-27T18:51:17.765795+00:00",
+          "ttft_ms": null,
+          "connection_ms": 68.56287503615022,
+          "end": 751157.065537375,
+          "elapsed_ms": 830.9145420789719,
+          "name": "no_prefix",
+          "attempt_reason": "initial",
+          "model": "openai/gpt-6-luna",
+          "request": {
+            "method": "POST",
+            "headers": {
+              "Content-Type": "application/json",
+              "X-Moss-System-Prompt": "off",
+              "X-Moss-Retrieve": "off",
+              "X-Moss-Cache": "off",
+              "Authorization": "[REDACTED]"
+            },
+            "body": {
+              "model": "fastlane-1",
+              "instructions": "Reply with exactly: PONG",
+              "input": "hello",
+              "max_output_tokens": 256
+            },
+            "wire": "json",
+            "path": "/v1/responses"
+          },
+          "credential_echo": "[REDACTED]",
+          "usage": null,
+          "raw_text": "",
+          "reply_cache_hit": false,
+          "retrievals": 0,
+          "retrieval_cost_usd": 0.0,
+          "computed_cost_usd": 0.0,
+          "request_id_ok": true,
+          "overlap_error": false
+        },
+        {
+          "http_status": 200,
+          "headers": {
+            "content-length": "869",
+            "content-type": "application/json",
+            "date": "Fri, 27 Nov 2026 18:51:18 GMT",
+            "server": "uvicorn",
+            "vary": "Origin, Origin",
+            "via": "1.1 Caddy,1.1 Caddy,1.1 Caddy, 1.1 google",
+            "x-envoy-upstream-service-time": "307",
+            "x-moss-box": "gh014",
+            "x-moss-request-id": "ee3d35909bf64b4b923e2a0a46b6833d",
+            "x-moss-retrieve-ms": "0.0",
+            "x-ratelimit-limit-requests": "120",
+            "x-ratelimit-limit-tokens": "600000",
+            "x-ratelimit-remaining-requests": "9",
+            "x-ratelimit-remaining-tokens": "599888",
+            "x-ratelimit-reset-requests": "1s",
+            "x-ratelimit-reset-tokens": "1s",
+            "alt-svc": "clear"
+          },
+          "response": {
+            "id": "resp_ee3d35909bf64b4b923e2a0a46b6833d",
+            "object": "response",
+            "created_at": 1795805479,
+            "status": "completed",
+            "error": null,
+            "incomplete_details": null,
+            "model": "moss/fastlane-1",
+            "instructions": "Reply with exactly: PONG",
+            "max_output_tokens": 256,
+            "metadata": {},
+            "parallel_tool_calls": true,
+            "previous_response_id": null,
+            "reasoning": {
+              "effort": null,
+              "summary": null
+            },
+            "store": false,
+            "temperature": null,
+            "text": {
+              "format": {
+                "type": "text"
+              }
+            },
+            "tool_choice": "auto",
+            "tools": [],
+            "top_p": null,
+            "truncation": "disabled",
+            "user": null,
+            "output": [
+              {
+                "id": "msg_ee3d35909bf64b4b923e2a0a46b6833d_0",
+                "type": "message",
+                "status": "completed",
+                "role": "assistant",
+                "content": [
+                  {
+                    "type": "output_text",
+                    "text": "Hello! How can I help you today?",
+                    "annotations": []
+                  }
+                ]
+              }
+            ],
+            "usage": {
+              "total_tokens": 128,
+              "input_tokens": 118,
+              "input_tokens_details": {
+                "cached_tokens": 0
+              },
+              "output_tokens": 10,
+              "output_tokens_details": {
+                "reasoning_tokens": 0
+              }
+            }
+          },
+          "start": 751157.122218833,
+          "started_utc": "2026-11-27T18:51:18.653377+00:00",
+          "ttft_ms": null,
+          "connection_ms": 79.48875008150935,
+          "end": 751159.141067583,
+          "elapsed_ms": 2018.8487500417978,
+          "name": "empty_model",
+          "attempt_reason": "initial",
+          "model": "openai/gpt-6-luna",
+          "request": {
+            "method": "POST",
+            "headers": {
+              "Content-Type": "application/json",
+              "X-Moss-System-Prompt": "off",
+              "X-Moss-Retrieve": "off",
+              "X-Moss-Cache": "off",
+              "Authorization": "[REDACTED]"
+            },
+            "body": {
+              "model": "",
+              "instructions": "Reply with exactly: PONG",
+              "input": "hello",
+              "max_output_tokens": 256
+            },
+            "wire": "json",
+            "path": "/v1/responses"
+          },
+          "credential_echo": "[REDACTED]",
+          "usage": {
+            "total_tokens": 128,
+            "input_tokens": 118,
+            "input_tokens_details": {
+              "cached_tokens": 0
+            },
+            "output_tokens": 10,
+            "output_tokens_details": {
+              "reasoning_tokens": 0
+            }
+          },
+          "raw_text": "Hello! How can I help you today?",
+          "reply_cache_hit": false,
+          "retrievals": 0,
+          "retrieval_cost_usd": 0.0,
+          "computed_cost_usd": 1.6800000000000002e-05,
+          "request_id_ok": true,
+          "overlap_error": false
+        },
+        {
+          "http_status": 400,
+          "headers": {
+            "content-length": "257",
+            "content-type": "application/json",
+            "date": "Fri, 27 Nov 2026 18:51:20 GMT",
+            "server": "uvicorn",
+            "vary": "Origin, Origin",
+            "via": "1.1 Caddy,1.1 Caddy,1.1 Caddy, 1.1 google",
+            "x-envoy-upstream-service-time": "210",
+            "x-moss-box": "gh014",
+            "x-moss-request-id": "a8769db578694cea8bc621d9d6399534",
+            "alt-svc": "clear"
+          },
+          "response": {
+            "error": {
+              "message": "Model gpt-6-luna runs on your own openai key. Send the key in the X-Moss-Provider-Key header, or send model moss/fastlane-1.",
+              "type": "invalid_request_error",
+              "code": "missing_provider_key",
+              "request_id": "a8769db578694cea8bc621d9d6399534"
+            }
+          },
+          "start": 751159.191943208,
+          "started_utc": "2026-11-27T18:51:20.723079+00:00",
+          "ttft_ms": null,
+          "connection_ms": 100.94433301128447,
+          "end": 751160.211226791,
+          "elapsed_ms": 1019.2835830384865,
+          "name": "vendor_without_key",
+          "attempt_reason": "initial",
+          "model": "openai/gpt-6-luna",
+          "request": {
+            "method": "POST",
+            "headers": {
+              "Content-Type": "application/json",
+              "X-Moss-System-Prompt": "off",
+              "X-Moss-Retrieve": "off",
+              "X-Moss-Cache": "off",
+              "Authorization": "[REDACTED]"
+            },
+            "body": {
+              "model": "gpt-6-luna",
+              "instructions": "Reply with exactly: PONG",
+              "input": "hello",
+              "max_output_tokens": 256
+            },
+            "wire": "json",
+            "path": "/v1/responses"
+          },
+          "credential_echo": "[REDACTED]",
+          "usage": null,
+          "raw_text": "",
+          "reply_cache_hit": false,
+          "retrievals": 0,
+          "retrieval_cost_usd": 0.0,
+          "computed_cost_usd": 0.0,
+          "request_id_ok": true,
+          "overlap_error": false
+        },
+        {
+          "http_status": 404,
+          "headers": {
+            "server": "Caddy",
+            "date": "Fri, 27 Nov 2026 18:51:22 GMT",
+            "content-length": "0",
+            "via": "1.1 google",
+            "alt-svc": "clear"
+          },
+          "response": "",
+          "start": 751160.269081875,
+          "started_utc": "2026-11-27T18:51:21.800207+00:00",
+          "ttft_ms": null,
+          "connection_ms": 70.31045795883983,
+          "end": 751160.383025333,
+          "elapsed_ms": 113.94345806911588,
+          "name": "get_method",
+          "attempt_reason": "initial",
+          "model": "openai/gpt-6-luna",
+          "request": {
+            "method": "GET",
+            "headers": {
+              "Content-Type": "application/json",
+              "X-Moss-System-Prompt": "off",
+              "X-Moss-Retrieve": "off",
+              "X-Moss-Cache": "off",
+              "Authorization": "[REDACTED]"
+            },
+            "body": {
+              "model": "openai/gpt-6-luna",
+              "instructions": "Reply with exactly: PONG",
+              "input": "hello",
+              "max_output_tokens": 256
+            },
+            "wire": "json",
+            "path": "/v1/responses"
+          },
+          "credential_echo": "[REDACTED]",
+          "usage": null,
+          "raw_text": "",
+          "reply_cache_hit": false,
+          "retrievals": 0,
+          "retrieval_cost_usd": 0.0,
+          "computed_cost_usd": 0.0,
+          "request_id_ok": false,
+          "overlap_error": false
+        },
+        {
+          "http_status": 200,
+          "headers": {
+            "content-length": "842",
+            "content-type": "application/json",
+            "date": "Fri, 27 Nov 2026 18:51:22 GMT",
+            "server": "uvicorn",
+            "vary": "Origin",
+            "via": "1.1 Caddy, 1.1 google",
+            "x-moss-request-id": "3dd54c2db9464485bb42704f2faceea7",
+            "x-moss-retrieve-ms": "0.0",
+            "x-ratelimit-limit-requests": "300",
+            "x-ratelimit-limit-tokens": "1000000",
+            "x-ratelimit-remaining-requests": "49",
+            "x-ratelimit-remaining-tokens": "999969",
+            "x-ratelimit-reset-requests": "1s",
+            "x-ratelimit-reset-tokens": "1s",
+            "alt-svc": "clear"
+          },
+          "response": {
+            "id": "resp_3dd54c2db9464485bb42704f2faceea7",
+            "object": "response",
+            "created_at": 1795805483,
+            "status": "completed",
+            "error": null,
+            "incomplete_details": null,
+            "model": "openai/gpt-6-luna",
+            "instructions": "Reply with exactly: PONG",
+            "max_output_tokens": 256,
+            "metadata": {},
+            "parallel_tool_calls": true,
+            "previous_response_id": null,
+            "reasoning": {
+              "effort": null,
+              "summary": null
+            },
+            "store": false,
+            "temperature": null,
+            "text": {
+              "format": {
+                "type": "text"
+              }
+            },
+            "tool_choice": "auto",
+            "tools": [],
+            "top_p": null,
+            "truncation": "disabled",
+            "user": null,
+            "output": [
+              {
+                "id": "msg_3dd54c2db9464485bb42704f2faceea7_0",
+                "type": "message",
+                "status": "completed",
+                "role": "assistant",
+                "content": [
+                  {
+                    "type": "output_text",
+                    "text": "PONG",
+                    "annotations": []
+                  }
+                ]
+              }
+            ],
+            "usage": {
+              "total_tokens": 55,
+              "input_tokens": 31,
+              "input_tokens_details": {
+                "cached_tokens": 0
+              },
+              "output_tokens": 24,
+              "output_tokens_details": {
+                "reasoning_tokens": 16
+              }
+            }
+          },
+          "start": 751160.940895958,
+          "started_utc": "2026-11-27T18:51:22.472019+00:00",
+          "ttft_ms": null,
+          "connection_ms": 68.71962500736117,
+          "end": 751162.584490125,
+          "elapsed_ms": 1643.5941669624299,
+          "name": "wrong_media",
+          "attempt_reason": "initial",
+          "model": "openai/gpt-6-luna",
+          "request": {
+            "method": "POST",
+            "headers": {
+              "Content-Type": "text/plain",
+              "X-Moss-System-Prompt": "off",
+              "X-Moss-Retrieve": "off",
+              "X-Moss-Cache": "off",
+              "Authorization": "[REDACTED]"
+            },
+            "body": {
+              "model": "openai/gpt-6-luna",
+              "instructions": "Reply with exactly: PONG",
+              "input": "hello",
+              "max_output_tokens": 256
+            },
+            "wire": "json",
+            "path": "/v1/responses"
+          },
+          "credential_echo": "[REDACTED]",
+          "usage": {
+            "total_tokens": 55,
+            "input_tokens": 31,
+            "input_tokens_details": {
+              "cached_tokens": 0
+            },
+            "output_tokens": 24,
+            "output_tokens_details": {
+              "reasoning_tokens": 16
+            }
+          },
+          "raw_text": "PONG",
+          "reply_cache_hit": false,
+          "retrievals": 0,
+          "retrieval_cost_usd": 0.0,
+          "computed_cost_usd": 1.51e-05,
+          "request_id_ok": true,
+          "overlap_error": false
+        },
+        {
+          "http_status": null,
+          "headers": {},
+          "response": null,
+          "start": 751162.633139041,
+          "started_utc": "2026-11-27T18:51:24.164240+00:00",
+          "ttft_ms": null,
+          "connection_ms": 30.12174996547401,
+          "transport_error": "SSLError: [SYS] unknown error (_ssl.c:2406)",
+          "no_response_connection_error": true,
+          "end": 751163.141336958,
+          "elapsed_ms": 508.1979170208797,
+          "name": "six_mib",
+          "attempt_reason": "initial",
+          "model": "openai/gpt-6-luna",
+          "request": {
+            "method": "POST",
+            "headers": {
+              "Content-Type": "application/json",
+              "X-Moss-System-Prompt": "off",
+              "X-Moss-Retrieve": "off",
+              "X-Moss-Cache": "off",
+              "Authorization": "[REDACTED]"
+            },
+            "body": {
+              "model": "openai/gpt-6-luna",
+              "instructions": "Reply with exactly: PONG",
+              "input": "hello",
+              "max_output_tokens": 256
+            },
+            "wire": "oversize",
+            "path": "/v1/responses"
+          },
+          "credential_echo": "[REDACTED]",
+          "usage": null,
+          "raw_text": "",
+          "reply_cache_hit": false,
+          "retrievals": 0,
+          "retrieval_cost_usd": 0.0,
+          "computed_cost_usd": null,
+          "request_id_ok": false,
+          "overlap_error": false
+        },
+        {
+          "http_status": null,
+          "headers": {},
+          "response": null,
+          "start": 751163.305057,
+          "started_utc": "2026-11-27T18:51:24.836156+00:00",
+          "ttft_ms": null,
+          "connection_ms": 39.58024992607534,
+          "transport_error": "SSLError: [SYS] unknown error (_ssl.c:2406)",
+          "no_response_connection_error": true,
+          "end": 751163.498833666,
+          "elapsed_ms": 193.7766659539193,
+          "name": "six_mib",
+          "attempt_reason": "connection_retry",
+          "model": "openai/gpt-6-luna",
+          "request": {
+            "method": "POST",
+            "headers": {
+              "Content-Type": "application/json",
+              "X-Moss-System-Prompt": "off",
+              "X-Moss-Retrieve": "off",
+              "X-Moss-Cache": "off",
+              "Authorization": "[REDACTED]"
+            },
+            "body": {
+              "model": "openai/gpt-6-luna",
+              "instructions": "Reply with exactly: PONG",
+              "input": "hello",
+              "max_output_tokens": 256
+            },
+            "wire": "oversize",
+            "path": "/v1/responses"
+          },
+          "credential_echo": "[REDACTED]",
+          "usage": null,
+          "raw_text": "",
+          "reply_cache_hit": false,
+          "retrievals": 0,
+          "retrieval_cost_usd": 0.0,
+          "computed_cost_usd": null,
+          "request_id_ok": false,
+          "overlap_error": false
+        },
+        {
+          "http_status": 403,
+          "headers": {
+            "content-length": "174",
+            "content-type": "application/json",
+            "date": "Fri, 27 Nov 2026 18:51:25 GMT",
+            "server": "uvicorn",
+            "vary": "Origin, Origin",
+            "via": "1.1 Caddy,1.1 Caddy,1.1 Caddy, 1.1 google",
+            "x-envoy-upstream-service-time": "347",
+            "x-moss-box": "gh014",
+            "x-moss-request-id": "6a7441f6f36a4e5a817751ad12b4455f",
+            "alt-svc": "clear"
+          },
+          "response": {
+            "error": {
+              "message": "X-Moss-Indexes names an index outside this project",
+              "type": "permission_error",
+              "code": "permission_error",
+              "request_id": "6a7441f6f36a4e5a817751ad12b4455f"
+            }
+          },
+          "start": 751163.972204,
+          "started_utc": "2026-11-27T18:51:25.503295+00:00",
+          "ttft_ms": null,
+          "connection_ms": 82.87104102782905,
+          "end": 751164.512186833,
+          "elapsed_ms": 539.982832968235,
+          "name": "33_distinct_indexes",
+          "attempt_reason": "initial",
+          "model": "openai/gpt-6-luna",
+          "request": {
+            "method": "POST",
+            "headers": {
+              "Content-Type": "application/json",
+              "X-Moss-System-Prompt": "off",
+              "X-Moss-Indexes": "qa-limit-00,qa-limit-01,qa-limit-02,qa-limit-03,qa-limit-04,qa-limit-05,qa-limit-06,qa-limit-07,qa-limit-08,qa-limit-09,qa-limit-10,qa-limit-11,qa-limit-12,qa-limit-13,qa-limit-14,qa-limit-15,qa-limit-16,qa-limit-17,qa-limit-18,qa-limit-19,qa-limit-20,qa-limit-21,qa-limit-22,qa-limit-23,qa-limit-24,qa-limit-25,qa-limit-26,qa-limit-27,qa-limit-28,qa-limit-29,qa-limit-30,qa-limit-31,qa-limit-32",
+              "X-Moss-Cache": "off",
+              "Authorization": "[REDACTED]"
+            },
+            "body": {
+              "model": "openai/gpt-6-luna",
+              "instructions": "Reply with exactly: PONG",
+              "input": "hello",
+              "max_output_tokens": 256
+            },
+            "wire": "json",
+            "path": "/v1/responses"
+          },
+          "credential_echo": "[REDACTED]",
+          "usage": null,
+          "raw_text": "",
+          "reply_cache_hit": false,
+          "retrievals": 0,
+          "retrieval_cost_usd": 0.0,
+          "computed_cost_usd": 0.0,
+          "request_id_ok": true,
+          "overlap_error": false
+        },
+        {
+          "http_status": 403,
+          "headers": {
+            "content-length": "174",
+            "content-type": "application/json",
+            "date": "Fri, 27 Nov 2026 18:51:25 GMT",
+            "server": "uvicorn",
+            "vary": "Origin, Origin",
+            "via": "1.1 Caddy,1.1 Caddy,1.1 Caddy, 1.1 google",
+            "x-envoy-upstream-service-time": "340",
+            "x-moss-box": "gh014",
+            "x-moss-request-id": "afe370c11d6742a58e66deab10496cea",
+            "alt-svc": "clear"
+          },
+          "response": {
+            "error": {
+              "message": "X-Moss-Indexes names an index outside this project",
+              "type": "permission_error",
+              "code": "permission_error",
+              "request_id": "afe370c11d6742a58e66deab10496cea"
+            }
+          },
+          "start": 751164.6438235,
+          "started_utc": "2026-11-27T18:51:26.174904+00:00",
+          "ttft_ms": null,
+          "connection_ms": 47.58975002914667,
+          "end": 751165.077478,
+          "elapsed_ms": 433.6544999387115,
+          "name": "nonexistent_index",
+          "attempt_reason": "initial",
+          "model": "openai/gpt-6-luna",
+          "request": {
+            "method": "POST",
+            "headers": {
+              "Content-Type": "application/json",
+              "X-Moss-System-Prompt": "off",
+              "X-Moss-Indexes": "qa-contract-absent-34891",
+              "X-Moss-Cache": "off",
+              "Authorization": "[REDACTED]"
+            },
+            "body": {
+              "model": "openai/gpt-6-luna",
+              "instructions": "Reply with exactly: PONG",
+              "input": "hello",
+              "max_output_tokens": 256
+            },
+            "wire": "json",
+            "path": "/v1/responses"
+          },
+          "credential_echo": "[REDACTED]",
+          "usage": null,
+          "raw_text": "",
+          "reply_cache_hit": false,
+          "retrievals": 0,
+          "retrieval_cost_usd": 0.0,
+          "computed_cost_usd": 0.0,
+          "request_id_ok": true,
+          "overlap_error": false
+        },
+        {
+          "http_status": 401,
+          "headers": {
+            "content-length": "152",
+            "content-type": "application/json",
+            "date": "Fri, 27 Nov 2026 18:51:26 GMT",
+            "server": "uvicorn",
+            "vary": "Origin",
+            "via": "1.1 Caddy, 1.1 google",
+            "x-moss-request-id": "1eea71a95f794c0f9ac7180c5e2b0d97",
+            "alt-svc": "clear"
+          },
+          "response": {
+            "error": {
+              "message": "Missing Bearer [REDACTED]",
+              "type": "authentication_error",
+              "code": "authentication_error",
+              "request_id": "1eea71a95f794c0f9ac7180c5e2b0d97"
+            }
+          },
+          "start": 751165.315603625,
+          "started_utc": "2026-11-27T18:51:26.846681+00:00",
+          "ttft_ms": null,
+          "connection_ms": 39.94004102423787,
+          "end": 751165.391153,
+          "elapsed_ms": 75.54937491659075,
+          "name": "missing_key",
+          "attempt_reason": "initial",
+          "model": "openai/gpt-6-luna",
+          "request": {
+            "method": "POST",
+            "headers": {
+              "Content-Type": "application/json",
+              "X-Moss-System-Prompt": "off",
+              "X-Moss-Retrieve": "off",
+              "X-Moss-Cache": "off"
+            },
+            "body": {
+              "model": "openai/gpt-6-luna",
+              "instructions": "Reply with exactly: PONG",
+              "input": "hello",
+              "max_output_tokens": 256
+            },
+            "wire": "json",
+            "path": "/v1/responses"
+          },
+          "credential_echo": "[REDACTED]",
+          "usage": null,
+          "raw_text": "",
+          "reply_cache_hit": false,
+          "retrievals": 0,
+          "retrieval_cost_usd": 0.0,
+          "computed_cost_usd": 0.0,
+          "request_id_ok": true,
+          "overlap_error": false
+        },
+        {
+          "http_status": 401,
+          "headers": {
+            "content-length": "169",
+            "content-type": "application/json",
+            "date": "Fri, 27 Nov 2026 18:51:27 GMT",
+            "server": "uvicorn",
+            "vary": "Origin",
+            "via": "1.1 Caddy, 1.1 google",
+            "x-moss-request-id": "c8c66c4acd3d4d0bacfe202aae6fea5e",
+            "alt-svc": "clear"
+          },
+          "response": {
+            "error": {
+              "message": "The project credentials were rejected",
+              "type": "authentication_error",
+              "code": "authentication_error",
+              "request_id": "c8c66c4acd3d4d0bacfe202aae6fea5e"
+            }
+          },
+          "start": 751165.987212416,
+          "started_utc": "2026-11-27T18:51:27.518281+00:00",
+          "ttft_ms": null,
+          "connection_ms": 117.35437496099621,
+          "end": 751166.844986958,
+          "elapsed_ms": 857.774541946128,
+          "name": "wrong_key",
+          "attempt_reason": "initial",
+          "model": "openai/gpt-6-luna",
+          "request": {
+            "method": "POST",
+            "headers": {
+              "Content-Type": "application/json",
+              "X-Moss-System-Prompt": "off",
+              "X-Moss-Retrieve": "off",
+              "X-Moss-Cache": "off",
+              "Authorization": "[REDACTED]"
+            },
+            "body": {
+              "model": "openai/gpt-6-luna",
+              "instructions": "Reply with exactly: PONG",
+              "input": "hello",
+              "max_output_tokens": 256
+            },
+            "wire": "json",
+            "path": "/v1/responses"
+          },
+          "credential_echo": "[REDACTED]",
+          "usage": null,
+          "raw_text": "",
+          "reply_cache_hit": false,
+          "retrievals": 0,
+          "retrieval_cost_usd": 0.0,
+          "computed_cost_usd": 0.0,
+          "request_id_ok": true,
+          "overlap_error": false
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "Undocumented outcomes: wrong_case HTTP 400, no_prefix HTTP 400, empty_model HTTP 200, get_method HTTP 404 without request id, wrong_media HTTP 200, six_mib no HTTP response (SSLError: [SYS] unknown error (_ssl.c:2406)), 33_distinct_indexes HTTP 403 permission_error (ownership checked before count; limit untested without 33 real indexes), nonexistent_index HTTP 403"
+  ],
+  "known_cost_usd": 3.19e-05,
+  "unknown_cost_attempts": 2
+}

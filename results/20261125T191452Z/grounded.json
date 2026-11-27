@@ -1,0 +1,14 @@
+﻿{
+    "case":  "grounded",
+    "utc":  "2026-11-25T19:14:54.5355236Z",
+    "request":  {
+                    "instructions":  "You are the support agent for Acme.",
+                    "input":  "Do you ship to Canada?",
+                    "model":  "moss/fastlane-1"
+                },
+    "index":  "faq",
+    "status":  200,
+    "content_type":  "application/json",
+    "response":  "{\"id\":\"resp_e413ee916f904253b0661d7e0df31132\",\"object\":\"response\",\"created_at\":1795634098,\"status\":\"completed\",\"error\":null,\"incomplete_details\":null,\"model\":\"moss/fastlane-1\",\"instructions\":\"You are the support agent for Acme.\",\"max_output_tokens\":null,\"metadata\":{},\"parallel_tool_calls\":true,\"previous_response_id\":null,\"reasoning\":{\"effort\":null,\"summary\":null},\"store\":false,\"temperature\":null,\"text\":{\"format\":{\"type\":\"text\"}},\"tool_choice\":\"auto\",\"tools\":[],\"top_p\":null,\"truncation\":\"disabled\",\"user\":null,\"output\":[{\"id\":\"msg_e413ee916f904253b0661d7e0df31132_0\",\"type\":\"message\",\"status\":\"completed\",\"role\":\"assistant\",\"content\":[{\"type\":\"output_text\",\"text\":\"We ship to over 40 countries, so Canada may be included. To confirm, please check the country list on our Shipping Info page.\",\"annotations\":[]}]}],\"usage\":{\"total_tokens\":487,\"input_tokens\":457,\"input_tokens_details\":{\"cached_tokens\":0},\"output_tokens\":30,\"output_tokens_details\":{\"reasoning_tokens\":0}}}",
+    "elapsed_ms":  4634.2
+}

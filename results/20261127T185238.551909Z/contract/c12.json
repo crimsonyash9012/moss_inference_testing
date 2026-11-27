@@ -1,0 +1,739 @@
+{
+  "id": "c12",
+  "tier": "core",
+  "review_criterion": "Truncated stream ends in response.incomplete, cap reason and valid terminal usage.",
+  "status": "PASS",
+  "pass_rate": 1.0,
+  "duration_s": 12.63523291691672,
+  "runs": [
+    {
+      "status": "PASS",
+      "notes": [],
+      "attempts": [
+        {
+          "http_status": 200,
+          "headers": {
+            "content-type": "text/event-stream; charset=utf-8",
+            "date": "Fri, 27 Nov 2026 18:59:07 GMT",
+            "server": "uvicorn",
+            "vary": "Origin",
+            "via": "1.1 Caddy, 1.1 google",
+            "x-moss-request-id": "069d31aad5774745be042f605b571ab4",
+            "x-moss-retrieve-ms": "0.0",
+            "x-ratelimit-limit-requests": "300",
+            "x-ratelimit-limit-tokens": "1000000",
+            "x-ratelimit-remaining-requests": "49",
+            "x-ratelimit-remaining-tokens": "999965",
+            "x-ratelimit-reset-requests": "1s",
+            "x-ratelimit-reset-tokens": "1s",
+            "alt-svc": "clear",
+            "transfer-encoding": "chunked"
+          },
+          "response": {
+            "id": "resp_069d31aad5774745be042f605b571ab4",
+            "object": "response",
+            "created_at": 1795805951,
+            "status": "incomplete",
+            "error": null,
+            "incomplete_details": {
+              "reason": "max_output_tokens"
+            },
+            "model": "google/gemini-3.8-flash",
+            "instructions": "Count from 1 to 200. Print every integer.",
+            "max_output_tokens": 16,
+            "metadata": {},
+            "parallel_tool_calls": true,
+            "previous_response_id": null,
+            "reasoning": {
+              "effort": null,
+              "summary": null
+            },
+            "store": false,
+            "temperature": null,
+            "text": {
+              "format": {
+                "type": "text"
+              }
+            },
+            "tool_choice": "auto",
+            "tools": [],
+            "top_p": null,
+            "truncation": "disabled",
+            "user": null,
+            "output": [],
+            "usage": {
+              "total_tokens": 51,
+              "input_tokens": 38,
+              "input_tokens_details": {
+                "cached_tokens": 0
+              },
+              "output_tokens": 13,
+              "output_tokens_details": {
+                "reasoning_tokens": 13
+              }
+            }
+          },
+          "start": 751404.291316,
+          "started_utc": "2026-11-27T18:59:08.604964+00:00",
+          "ttft_ms": null,
+          "connection_ms": 42.68754099030048,
+          "response_sse": "event: response.created\ndata: {\"type\": \"response.created\", \"sequence_number\": 0, \"response\": {\"id\": \"resp_069d31aad5774745be042f605b571ab4\", \"object\": \"response\", \"created_at\": 1795805951, \"status\": \"in_progress\", \"error\": null, \"incomplete_details\": null, \"model\": \"google/gemini-3.8-flash\", \"instructions\": \"Count from 1 to 200. Print every integer.\", \"max_output_tokens\": 16, \"metadata\": {}, \"parallel_tool_calls\": true, \"previous_response_id\": null, \"reasoning\": {\"effort\": null, \"summary\": null}, \"store\": false, \"temperature\": null, \"text\": {\"format\": {\"type\": \"text\"}}, \"tool_choice\": \"auto\", \"tools\": [], \"top_p\": null, \"truncation\": \"disabled\", \"user\": null, \"output\": [], \"usage\": null}}\n\nevent: response.in_progress\ndata: {\"type\": \"response.in_progress\", \"sequence_number\": 1, \"response\": {\"id\": \"resp_069d31aad5774745be042f605b571ab4\", \"object\": \"response\", \"created_at\": 1795805951, \"status\": \"in_progress\", \"error\": null, \"incomplete_details\": null, \"model\": \"google/gemini-3.8-flash\", \"instructions\": \"Count from 1 to 200. Print every integer.\", \"max_output_tokens\": 16, \"metadata\": {}, \"parallel_tool_calls\": true, \"previous_response_id\": null, \"reasoning\": {\"effort\": null, \"summary\": null}, \"store\": false, \"temperature\": null, \"text\": {\"format\": {\"type\": \"text\"}}, \"tool_choice\": \"auto\", \"tools\": [], \"top_p\": null, \"truncation\": \"disabled\", \"user\": null, \"output\": [], \"usage\": null}}\n\nevent: response.incomplete\ndata: {\"type\": \"response.incomplete\", \"sequence_number\": 2, \"response\": {\"id\": \"resp_069d31aad5774745be042f605b571ab4\", \"object\": \"response\", \"created_at\": 1795805951, \"status\": \"incomplete\", \"error\": null, \"incomplete_details\": {\"reason\": \"max_output_tokens\"}, \"model\": \"google/gemini-3.8-flash\", \"instructions\": \"Count from 1 to 200. Print every integer.\", \"max_output_tokens\": 16, \"metadata\": {}, \"parallel_tool_calls\": true, \"previous_response_id\": null, \"reasoning\": {\"effort\": null, \"summary\": null}, \"store\": false, \"temperature\": null, \"text\": {\"format\": {\"type\": \"text\"}}, \"tool_choice\": \"auto\", \"tools\": [], \"top_p\": null, \"truncation\": \"disabled\", \"user\": null, \"output\": [], \"usage\": {\"total_tokens\": 51, \"input_tokens\": 38, \"input_tokens_details\": {\"cached_tokens\": 0}, \"output_tokens\": 13, \"output_tokens_details\": {\"reasoning_tokens\": 13}}}}\n",
+          "events": [
+            {
+              "type": "response.created",
+              "sequence_number": 0,
+              "response": {
+                "id": "resp_069d31aad5774745be042f605b571ab4",
+                "object": "response",
+                "created_at": 1795805951,
+                "status": "in_progress",
+                "error": null,
+                "incomplete_details": null,
+                "model": "google/gemini-3.8-flash",
+                "instructions": "Count from 1 to 200. Print every integer.",
+                "max_output_tokens": 16,
+                "metadata": {},
+                "parallel_tool_calls": true,
+                "previous_response_id": null,
+                "reasoning": {
+                  "effort": null,
+                  "summary": null
+                },
+                "store": false,
+                "temperature": null,
+                "text": {
+                  "format": {
+                    "type": "text"
+                  }
+                },
+                "tool_choice": "auto",
+                "tools": [],
+                "top_p": null,
+                "truncation": "disabled",
+                "user": null,
+                "output": [],
+                "usage": null
+              }
+            },
+            {
+              "type": "response.in_progress",
+              "sequence_number": 1,
+              "response": {
+                "id": "resp_069d31aad5774745be042f605b571ab4",
+                "object": "response",
+                "created_at": 1795805951,
+                "status": "in_progress",
+                "error": null,
+                "incomplete_details": null,
+                "model": "google/gemini-3.8-flash",
+                "instructions": "Count from 1 to 200. Print every integer.",
+                "max_output_tokens": 16,
+                "metadata": {},
+                "parallel_tool_calls": true,
+                "previous_response_id": null,
+                "reasoning": {
+                  "effort": null,
+                  "summary": null
+                },
+                "store": false,
+                "temperature": null,
+                "text": {
+                  "format": {
+                    "type": "text"
+                  }
+                },
+                "tool_choice": "auto",
+                "tools": [],
+                "top_p": null,
+                "truncation": "disabled",
+                "user": null,
+                "output": [],
+                "usage": null
+              }
+            },
+            {
+              "type": "response.incomplete",
+              "sequence_number": 2,
+              "response": {
+                "id": "resp_069d31aad5774745be042f605b571ab4",
+                "object": "response",
+                "created_at": 1795805951,
+                "status": "incomplete",
+                "error": null,
+                "incomplete_details": {
+                  "reason": "max_output_tokens"
+                },
+                "model": "google/gemini-3.8-flash",
+                "instructions": "Count from 1 to 200. Print every integer.",
+                "max_output_tokens": 16,
+                "metadata": {},
+                "parallel_tool_calls": true,
+                "previous_response_id": null,
+                "reasoning": {
+                  "effort": null,
+                  "summary": null
+                },
+                "store": false,
+                "temperature": null,
+                "text": {
+                  "format": {
+                    "type": "text"
+                  }
+                },
+                "tool_choice": "auto",
+                "tools": [],
+                "top_p": null,
+                "truncation": "disabled",
+                "user": null,
+                "output": [],
+                "usage": {
+                  "total_tokens": 51,
+                  "input_tokens": 38,
+                  "input_tokens_details": {
+                    "cached_tokens": 0
+                  },
+                  "output_tokens": 13,
+                  "output_tokens_details": {
+                    "reasoning_tokens": 13
+                  }
+                }
+              }
+            }
+          ],
+          "sse_errors": [],
+          "delta_text": "",
+          "end": 751412.130781625,
+          "elapsed_ms": 7839.465625002049,
+          "name": "stream_incomplete",
+          "attempt_reason": "initial",
+          "model": "google/gemini-3.8-flash",
+          "request": {
+            "method": "POST",
+            "headers": {
+              "Content-Type": "application/json",
+              "X-Moss-System-Prompt": "off",
+              "X-Moss-Retrieve": "off",
+              "X-Moss-Cache": "off",
+              "Authorization": "[REDACTED]"
+            },
+            "body": {
+              "model": "google/gemini-3.8-flash",
+              "instructions": "Count from 1 to 200. Print every integer.",
+              "input": "Start now.",
+              "max_output_tokens": 16,
+              "stream": true
+            },
+            "wire": "json",
+            "path": "/v1/responses"
+          },
+          "credential_echo": "[REDACTED]",
+          "usage": {
+            "total_tokens": 51,
+            "input_tokens": 38,
+            "input_tokens_details": {
+              "cached_tokens": 0
+            },
+            "output_tokens": 13,
+            "output_tokens_details": {
+              "reasoning_tokens": 13
+            }
+          },
+          "raw_text": "",
+          "reply_cache_hit": false,
+          "retrievals": 0,
+          "retrieval_cost_usd": 0.0,
+          "computed_cost_usd": 7.725e-05,
+          "request_id_ok": true,
+          "overlap_error": false
+        }
+      ]
+    },
+    {
+      "status": "PASS",
+      "notes": [],
+      "attempts": [
+        {
+          "http_status": 200,
+          "headers": {
+            "content-type": "text/event-stream; charset=utf-8",
+            "date": "Fri, 27 Nov 2026 19:01:19 GMT",
+            "server": "uvicorn",
+            "vary": "Origin",
+            "via": "1.1 Caddy, 1.1 google",
+            "x-moss-request-id": "5ec7ba6d8a94474d9832438561badb1a",
+            "x-moss-retrieve-ms": "0.0",
+            "x-ratelimit-limit-requests": "300",
+            "x-ratelimit-limit-tokens": "1000000",
+            "x-ratelimit-remaining-requests": "49",
+            "x-ratelimit-remaining-tokens": "999964",
+            "x-ratelimit-reset-requests": "1s",
+            "x-ratelimit-reset-tokens": "1s",
+            "alt-svc": "clear",
+            "transfer-encoding": "chunked"
+          },
+          "response": {
+            "id": "resp_5ec7ba6d8a94474d9832438561badb1a",
+            "object": "response",
+            "created_at": 1795806082,
+            "status": "incomplete",
+            "error": null,
+            "incomplete_details": {
+              "reason": "max_output_tokens"
+            },
+            "model": "google/gemini-3.8-flash",
+            "instructions": "Count from 1 to 200. Print every integer.",
+            "max_output_tokens": 16,
+            "metadata": {},
+            "parallel_tool_calls": true,
+            "previous_response_id": null,
+            "reasoning": {
+              "effort": null,
+              "summary": null
+            },
+            "store": false,
+            "temperature": null,
+            "text": {
+              "format": {
+                "type": "text"
+              }
+            },
+            "tool_choice": "auto",
+            "tools": [],
+            "top_p": null,
+            "truncation": "disabled",
+            "user": null,
+            "output": [],
+            "usage": {
+              "total_tokens": 50,
+              "input_tokens": 38,
+              "input_tokens_details": {
+                "cached_tokens": 0
+              },
+              "output_tokens": 12,
+              "output_tokens_details": {
+                "reasoning_tokens": 12
+              }
+            }
+          },
+          "start": 751412.181264125,
+          "started_utc": "2026-11-27T19:01:20.143795+00:00",
+          "ttft_ms": null,
+          "connection_ms": 261.7819579318166,
+          "response_sse": "event: response.created\ndata: {\"type\": \"response.created\", \"sequence_number\": 0, \"response\": {\"id\": \"resp_5ec7ba6d8a94474d9832438561badb1a\", \"object\": \"response\", \"created_at\": 1795806082, \"status\": \"in_progress\", \"error\": null, \"incomplete_details\": null, \"model\": \"google/gemini-3.8-flash\", \"instructions\": \"Count from 1 to 200. Print every integer.\", \"max_output_tokens\": 16, \"metadata\": {}, \"parallel_tool_calls\": true, \"previous_response_id\": null, \"reasoning\": {\"effort\": null, \"summary\": null}, \"store\": false, \"temperature\": null, \"text\": {\"format\": {\"type\": \"text\"}}, \"tool_choice\": \"auto\", \"tools\": [], \"top_p\": null, \"truncation\": \"disabled\", \"user\": null, \"output\": [], \"usage\": null}}\n\nevent: response.in_progress\ndata: {\"type\": \"response.in_progress\", \"sequence_number\": 1, \"response\": {\"id\": \"resp_5ec7ba6d8a94474d9832438561badb1a\", \"object\": \"response\", \"created_at\": 1795806082, \"status\": \"in_progress\", \"error\": null, \"incomplete_details\": null, \"model\": \"google/gemini-3.8-flash\", \"instructions\": \"Count from 1 to 200. Print every integer.\", \"max_output_tokens\": 16, \"metadata\": {}, \"parallel_tool_calls\": true, \"previous_response_id\": null, \"reasoning\": {\"effort\": null, \"summary\": null}, \"store\": false, \"temperature\": null, \"text\": {\"format\": {\"type\": \"text\"}}, \"tool_choice\": \"auto\", \"tools\": [], \"top_p\": null, \"truncation\": \"disabled\", \"user\": null, \"output\": [], \"usage\": null}}\n\nevent: response.incomplete\ndata: {\"type\": \"response.incomplete\", \"sequence_number\": 2, \"response\": {\"id\": \"resp_5ec7ba6d8a94474d9832438561badb1a\", \"object\": \"response\", \"created_at\": 1795806082, \"status\": \"incomplete\", \"error\": null, \"incomplete_details\": {\"reason\": \"max_output_tokens\"}, \"model\": \"google/gemini-3.8-flash\", \"instructions\": \"Count from 1 to 200. Print every integer.\", \"max_output_tokens\": 16, \"metadata\": {}, \"parallel_tool_calls\": true, \"previous_response_id\": null, \"reasoning\": {\"effort\": null, \"summary\": null}, \"store\": false, \"temperature\": null, \"text\": {\"format\": {\"type\": \"text\"}}, \"tool_choice\": \"auto\", \"tools\": [], \"top_p\": null, \"truncation\": \"disabled\", \"user\": null, \"output\": [], \"usage\": {\"total_tokens\": 50, \"input_tokens\": 38, \"input_tokens_details\": {\"cached_tokens\": 0}, \"output_tokens\": 12, \"output_tokens_details\": {\"reasoning_tokens\": 12}}}}\n",
+          "events": [
+            {
+              "type": "response.created",
+              "sequence_number": 0,
+              "response": {
+                "id": "resp_5ec7ba6d8a94474d9832438561badb1a",
+                "object": "response",
+                "created_at": 1795806082,
+                "status": "in_progress",
+                "error": null,
+                "incomplete_details": null,
+                "model": "google/gemini-3.8-flash",
+                "instructions": "Count from 1 to 200. Print every integer.",
+                "max_output_tokens": 16,
+                "metadata": {},
+                "parallel_tool_calls": true,
+                "previous_response_id": null,
+                "reasoning": {
+                  "effort": null,
+                  "summary": null
+                },
+                "store": false,
+                "temperature": null,
+                "text": {
+                  "format": {
+                    "type": "text"
+                  }
+                },
+                "tool_choice": "auto",
+                "tools": [],
+                "top_p": null,
+                "truncation": "disabled",
+                "user": null,
+                "output": [],
+                "usage": null
+              }
+            },
+            {
+              "type": "response.in_progress",
+              "sequence_number": 1,
+              "response": {
+                "id": "resp_5ec7ba6d8a94474d9832438561badb1a",
+                "object": "response",
+                "created_at": 1795806082,
+                "status": "in_progress",
+                "error": null,
+                "incomplete_details": null,
+                "model": "google/gemini-3.8-flash",
+                "instructions": "Count from 1 to 200. Print every integer.",
+                "max_output_tokens": 16,
+                "metadata": {},
+                "parallel_tool_calls": true,
+                "previous_response_id": null,
+                "reasoning": {
+                  "effort": null,
+                  "summary": null
+                },
+                "store": false,
+                "temperature": null,
+                "text": {
+                  "format": {
+                    "type": "text"
+                  }
+                },
+                "tool_choice": "auto",
+                "tools": [],
+                "top_p": null,
+                "truncation": "disabled",
+                "user": null,
+                "output": [],
+                "usage": null
+              }
+            },
+            {
+              "type": "response.incomplete",
+              "sequence_number": 2,
+              "response": {
+                "id": "resp_5ec7ba6d8a94474d9832438561badb1a",
+                "object": "response",
+                "created_at": 1795806082,
+                "status": "incomplete",
+                "error": null,
+                "incomplete_details": {
+                  "reason": "max_output_tokens"
+                },
+                "model": "google/gemini-3.8-flash",
+                "instructions": "Count from 1 to 200. Print every integer.",
+                "max_output_tokens": 16,
+                "metadata": {},
+                "parallel_tool_calls": true,
+                "previous_response_id": null,
+                "reasoning": {
+                  "effort": null,
+                  "summary": null
+                },
+                "store": false,
+                "temperature": null,
+                "text": {
+                  "format": {
+                    "type": "text"
+                  }
+                },
+                "tool_choice": "auto",
+                "tools": [],
+                "top_p": null,
+                "truncation": "disabled",
+                "user": null,
+                "output": [],
+                "usage": {
+                  "total_tokens": 50,
+                  "input_tokens": 38,
+                  "input_tokens_details": {
+                    "cached_tokens": 0
+                  },
+                  "output_tokens": 12,
+                  "output_tokens_details": {
+                    "reasoning_tokens": 12
+                  }
+                }
+              }
+            }
+          ],
+          "sse_errors": [],
+          "delta_text": "",
+          "end": 751414.701505041,
+          "elapsed_ms": 2520.240915939212,
+          "name": "stream_incomplete",
+          "attempt_reason": "initial",
+          "model": "google/gemini-3.8-flash",
+          "request": {
+            "method": "POST",
+            "headers": {
+              "Content-Type": "application/json",
+              "X-Moss-System-Prompt": "off",
+              "X-Moss-Retrieve": "off",
+              "X-Moss-Cache": "off",
+              "Authorization": "[REDACTED]"
+            },
+            "body": {
+              "model": "google/gemini-3.8-flash",
+              "instructions": "Count from 1 to 200. Print every integer.",
+              "input": "Start now.",
+              "max_output_tokens": 16,
+              "stream": true
+            },
+            "wire": "json",
+            "path": "/v1/responses"
+          },
+          "credential_echo": "[REDACTED]",
+          "usage": {
+            "total_tokens": 50,
+            "input_tokens": 38,
+            "input_tokens_details": {
+              "cached_tokens": 0
+            },
+            "output_tokens": 12,
+            "output_tokens_details": {
+              "reasoning_tokens": 12
+            }
+          },
+          "raw_text": "",
+          "reply_cache_hit": false,
+          "retrievals": 0,
+          "retrieval_cost_usd": 0.0,
+          "computed_cost_usd": 7.35e-05,
+          "request_id_ok": true,
+          "overlap_error": false
+        }
+      ]
+    },
+    {
+      "status": "PASS",
+      "notes": [],
+      "attempts": [
+        {
+          "http_status": 200,
+          "headers": {
+            "content-type": "text/event-stream; charset=utf-8",
+            "date": "Fri, 27 Nov 2026 19:01:22 GMT",
+            "server": "uvicorn",
+            "vary": "Origin",
+            "via": "1.1 Caddy, 1.1 google",
+            "x-moss-request-id": "50386cec2e1a41409bd26a9c8bb001fc",
+            "x-moss-retrieve-ms": "0.0",
+            "x-ratelimit-limit-requests": "300",
+            "x-ratelimit-limit-tokens": "1000000",
+            "x-ratelimit-remaining-requests": "49",
+            "x-ratelimit-remaining-tokens": "999964",
+            "x-ratelimit-reset-requests": "1s",
+            "x-ratelimit-reset-tokens": "1s",
+            "alt-svc": "clear",
+            "transfer-encoding": "chunked"
+          },
+          "response": {
+            "id": "resp_50386cec2e1a41409bd26a9c8bb001fc",
+            "object": "response",
+            "created_at": 1795806084,
+            "status": "incomplete",
+            "error": null,
+            "incomplete_details": {
+              "reason": "max_output_tokens"
+            },
+            "model": "google/gemini-3.8-flash",
+            "instructions": "Count from 1 to 200. Print every integer.",
+            "max_output_tokens": 16,
+            "metadata": {},
+            "parallel_tool_calls": true,
+            "previous_response_id": null,
+            "reasoning": {
+              "effort": null,
+              "summary": null
+            },
+            "store": false,
+            "temperature": null,
+            "text": {
+              "format": {
+                "type": "text"
+              }
+            },
+            "tool_choice": "auto",
+            "tools": [],
+            "top_p": null,
+            "truncation": "disabled",
+            "user": null,
+            "output": [],
+            "usage": {
+              "total_tokens": 50,
+              "input_tokens": 38,
+              "input_tokens_details": {
+                "cached_tokens": 0
+              },
+              "output_tokens": 12,
+              "output_tokens_details": {
+                "reasoning_tokens": 12
+              }
+            }
+          },
+          "start": 751414.759764291,
+          "started_utc": "2026-11-27T19:01:22.722259+00:00",
+          "ttft_ms": null,
+          "connection_ms": 138.26083403546363,
+          "response_sse": "event: response.created\ndata: {\"type\": \"response.created\", \"sequence_number\": 0, \"response\": {\"id\": \"resp_50386cec2e1a41409bd26a9c8bb001fc\", \"object\": \"response\", \"created_at\": 1795806084, \"status\": \"in_progress\", \"error\": null, \"incomplete_details\": null, \"model\": \"google/gemini-3.8-flash\", \"instructions\": \"Count from 1 to 200. Print every integer.\", \"max_output_tokens\": 16, \"metadata\": {}, \"parallel_tool_calls\": true, \"previous_response_id\": null, \"reasoning\": {\"effort\": null, \"summary\": null}, \"store\": false, \"temperature\": null, \"text\": {\"format\": {\"type\": \"text\"}}, \"tool_choice\": \"auto\", \"tools\": [], \"top_p\": null, \"truncation\": \"disabled\", \"user\": null, \"output\": [], \"usage\": null}}\n\nevent: response.in_progress\ndata: {\"type\": \"response.in_progress\", \"sequence_number\": 1, \"response\": {\"id\": \"resp_50386cec2e1a41409bd26a9c8bb001fc\", \"object\": \"response\", \"created_at\": 1795806084, \"status\": \"in_progress\", \"error\": null, \"incomplete_details\": null, \"model\": \"google/gemini-3.8-flash\", \"instructions\": \"Count from 1 to 200. Print every integer.\", \"max_output_tokens\": 16, \"metadata\": {}, \"parallel_tool_calls\": true, \"previous_response_id\": null, \"reasoning\": {\"effort\": null, \"summary\": null}, \"store\": false, \"temperature\": null, \"text\": {\"format\": {\"type\": \"text\"}}, \"tool_choice\": \"auto\", \"tools\": [], \"top_p\": null, \"truncation\": \"disabled\", \"user\": null, \"output\": [], \"usage\": null}}\n\nevent: response.incomplete\ndata: {\"type\": \"response.incomplete\", \"sequence_number\": 2, \"response\": {\"id\": \"resp_50386cec2e1a41409bd26a9c8bb001fc\", \"object\": \"response\", \"created_at\": 1795806084, \"status\": \"incomplete\", \"error\": null, \"incomplete_details\": {\"reason\": \"max_output_tokens\"}, \"model\": \"google/gemini-3.8-flash\", \"instructions\": \"Count from 1 to 200. Print every integer.\", \"max_output_tokens\": 16, \"metadata\": {}, \"parallel_tool_calls\": true, \"previous_response_id\": null, \"reasoning\": {\"effort\": null, \"summary\": null}, \"store\": false, \"temperature\": null, \"text\": {\"format\": {\"type\": \"text\"}}, \"tool_choice\": \"auto\", \"tools\": [], \"top_p\": null, \"truncation\": \"disabled\", \"user\": null, \"output\": [], \"usage\": {\"total_tokens\": 50, \"input_tokens\": 38, \"input_tokens_details\": {\"cached_tokens\": 0}, \"output_tokens\": 12, \"output_tokens_details\": {\"reasoning_tokens\": 12}}}}\n",
+          "events": [
+            {
+              "type": "response.created",
+              "sequence_number": 0,
+              "response": {
+                "id": "resp_50386cec2e1a41409bd26a9c8bb001fc",
+                "object": "response",
+                "created_at": 1795806084,
+                "status": "in_progress",
+                "error": null,
+                "incomplete_details": null,
+                "model": "google/gemini-3.8-flash",
+                "instructions": "Count from 1 to 200. Print every integer.",
+                "max_output_tokens": 16,
+                "metadata": {},
+                "parallel_tool_calls": true,
+                "previous_response_id": null,
+                "reasoning": {
+                  "effort": null,
+                  "summary": null
+                },
+                "store": false,
+                "temperature": null,
+                "text": {
+                  "format": {
+                    "type": "text"
+                  }
+                },
+                "tool_choice": "auto",
+                "tools": [],
+                "top_p": null,
+                "truncation": "disabled",
+                "user": null,
+                "output": [],
+                "usage": null
+              }
+            },
+            {
+              "type": "response.in_progress",
+              "sequence_number": 1,
+              "response": {
+                "id": "resp_50386cec2e1a41409bd26a9c8bb001fc",
+                "object": "response",
+                "created_at": 1795806084,
+                "status": "in_progress",
+                "error": null,
+                "incomplete_details": null,
+                "model": "google/gemini-3.8-flash",
+                "instructions": "Count from 1 to 200. Print every integer.",
+                "max_output_tokens": 16,
+                "metadata": {},
+                "parallel_tool_calls": true,
+                "previous_response_id": null,
+                "reasoning": {
+                  "effort": null,
+                  "summary": null
+                },
+                "store": false,
+                "temperature": null,
+                "text": {
+                  "format": {
+                    "type": "text"
+                  }
+                },
+                "tool_choice": "auto",
+                "tools": [],
+                "top_p": null,
+                "truncation": "disabled",
+                "user": null,
+                "output": [],
+                "usage": null
+              }
+            },
+            {
+              "type": "response.incomplete",
+              "sequence_number": 2,
+              "response": {
+                "id": "resp_50386cec2e1a41409bd26a9c8bb001fc",
+                "object": "response",
+                "created_at": 1795806084,
+                "status": "incomplete",
+                "error": null,
+                "incomplete_details": {
+                  "reason": "max_output_tokens"
+                },
+                "model": "google/gemini-3.8-flash",
+                "instructions": "Count from 1 to 200. Print every integer.",
+                "max_output_tokens": 16,
+                "metadata": {},
+                "parallel_tool_calls": true,
+                "previous_response_id": null,
+                "reasoning": {
+                  "effort": null,
+                  "summary": null
+                },
+                "store": false,
+                "temperature": null,
+                "text": {
+                  "format": {
+                    "type": "text"
+                  }
+                },
+                "tool_choice": "auto",
+                "tools": [],
+                "top_p": null,
+                "truncation": "disabled",
+                "user": null,
+                "output": [],
+                "usage": {
+                  "total_tokens": 50,
+                  "input_tokens": 38,
+                  "input_tokens_details": {
+                    "cached_tokens": 0
+                  },
+                  "output_tokens": 12,
+                  "output_tokens_details": {
+                    "reasoning_tokens": 12
+                  }
+                }
+              }
+            }
+          ],
+          "sse_errors": [],
+          "delta_text": "",
+          "end": 751416.784695,
+          "elapsed_ms": 2024.930709041655,
+          "name": "stream_incomplete",
+          "attempt_reason": "initial",
+          "model": "google/gemini-3.8-flash",
+          "request": {
+            "method": "POST",
+            "headers": {
+              "Content-Type": "application/json",
+              "X-Moss-System-Prompt": "off",
+              "X-Moss-Retrieve": "off",
+              "X-Moss-Cache": "off",
+              "Authorization": "[REDACTED]"
+            },
+            "body": {
+              "model": "google/gemini-3.8-flash",
+              "instructions": "Count from 1 to 200. Print every integer.",
+              "input": "Start now.",
+              "max_output_tokens": 16,
+              "stream": true
+            },
+            "wire": "json",
+            "path": "/v1/responses"
+          },
+          "credential_echo": "[REDACTED]",
+          "usage": {
+            "total_tokens": 50,
+            "input_tokens": 38,
+            "input_tokens_details": {
+              "cached_tokens": 0
+            },
+            "output_tokens": 12,
+            "output_tokens_details": {
+              "reasoning_tokens": 12
+            }
+          },
+          "raw_text": "",
+          "reply_cache_hit": false,
+          "retrievals": 0,
+          "retrieval_cost_usd": 0.0,
+          "computed_cost_usd": 7.35e-05,
+          "request_id_ok": true,
+          "overlap_error": false
+        }
+      ]
+    }
+  ],
+  "notes": [],
+  "known_cost_usd": 0.00022425,
+  "unknown_cost_attempts": 0
+}

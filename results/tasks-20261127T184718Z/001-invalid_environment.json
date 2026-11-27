@@ -1,0 +1,27 @@
+{
+  "case": "invalid_environment",
+  "utc": "2026-11-27T18:47:18.683967+00:00",
+  "method": "POST",
+  "route": "/tasks",
+  "request": {
+    "goal": "Read the heading on https://example.com and report it.",
+    "model": "moss-fast",
+    "environment": {
+      "type": "invalid-work-sample"
+    },
+    "limits": {
+      "max_runtime_seconds": 60,
+      "max_cost_usd": 0.05
+    }
+  },
+  "status": 400,
+  "response": {
+    "error": {
+      "message": "environment must be {\"type\": \"browser\"}; v0 runs browser tasks only",
+      "type": "invalid_request_error",
+      "code": "invalid_request_error",
+      "request_id": "18c3fe7d95f044cea97044e1b9815856"
+    }
+  },
+  "elapsed_ms": 2015.74
+}

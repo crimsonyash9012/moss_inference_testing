@@ -1,0 +1,96 @@
+=== contract minimax/minimax-m3.1-flash ===
+spent so far / $10.00: USD 0.545822 (includes unresolved reservations)
+contract worst-case USD 1.080181
+Invocation worst-case USD 1.080181
+contract c01 PASS
+contract c02 PASS
+contract c03 PASS
+contract c04 PASS
+contract c05 PASS
+contract c06 FLAKY Usage matches except hidden reasoning tokens, which vary per call. Visible output tokens differ between stream and non-stream Usage matches except hidden reasoning tokens, which vary per call.
+contract c07 WARN Undocumented outcomes: wrong_case HTTP 400, no_prefix HTTP 400, empty_model HTTP 200, get_method HTTP 404 without request id, wrong_media HTTP 200, six_mib no HTTP response (SSLError: [SYS] unknown error (_ssl.c:2406)), 33_distinct_indexes HTTP 403 permission_error (ownership checked before count; limit untested without 33 real indexes), nonexistent_index HTTP 403
+contract c08 WARN Trailing-whitespace credential accepted (HTTP 200); recorded, not attributed.
+contract c09 PASS
+contract c10 PASS
+contract c11 PASS
+contract c12 PASS
+contract c13 WARN Reply cache observation only; input tokens 225 and 0.
+spent so far / $10.00: USD 0.549455 (includes unresolved reservations)
+--- exit 
+=== legacy minimax/minimax-m3.1-flash ===
+spent so far / $10.00: USD 0.549455 (includes unresolved reservations)
+legacy worst-case USD 0.359731
+Invocation worst-case USD 0.359731
+legacy basic PASS
+legacy stream PASS
+legacy missing_input PASS
+legacy invalid_input_type PASS
+legacy unknown_model PASS
+legacy grounded PASS
+legacy grounded_unknown PASS
+spent so far / $10.00: USD 0.553324 (includes unresolved reservations)
+--- exit 
+=== contract openai/gpt-6-luna ===
+spent so far / $10.00: USD 0.553324 (includes unresolved reservations)
+contract worst-case USD 1.012498
+Invocation worst-case USD 1.012498
+contract c01 PASS
+contract c02 PASS
+contract c03 PASS
+contract c04 PASS
+contract c05 PASS
+contract c06 WARN Usage matches except hidden reasoning tokens, which vary per call. Usage matches except hidden reasoning tokens, which vary per call.
+contract c07 WARN Undocumented outcomes: wrong_case HTTP 400, no_prefix HTTP 400, empty_model HTTP 200, get_method HTTP 404 without request id, wrong_media HTTP 200, six_mib no HTTP response (SSLError: [SYS] unknown error (_ssl.c:2406)), 33_distinct_indexes HTTP 403 permission_error (ownership checked before count; limit untested without 33 real indexes), nonexistent_index HTTP 403
+contract c08 WARN Trailing-whitespace credential accepted (HTTP 200); recorded, not attributed.
+contract c09 PASS
+contract c10 PASS
+contract c11 PASS
+contract c12 PASS
+contract c13 WARN Reply cache observation only; input tokens 40 and 0.
+spent so far / $10.00: USD 0.554540 (includes unresolved reservations)
+--- exit 
+=== legacy openai/gpt-6-luna ===
+spent so far / $10.00: USD 0.554540 (includes unresolved reservations)
+legacy worst-case USD 0.203267
+Invocation worst-case USD 0.203267
+legacy basic PASS
+legacy stream PASS
+legacy missing_input PASS
+legacy invalid_input_type PASS
+legacy unknown_model PASS
+legacy grounded PASS
+legacy grounded_unknown PASS
+spent so far / $10.00: USD 0.557850 (includes unresolved reservations)
+--- exit 
+=== contract google/gemini-3.8-flash ===
+spent so far / $10.00: USD 0.557850 (includes unresolved reservations)
+contract worst-case USD 1.608561
+Invocation worst-case USD 1.608561
+contract c01 PASS
+contract c02 PASS
+contract c03 PASS
+contract c04 PASS
+contract c05 PASS
+contract c06 WARN Usage matches except hidden reasoning tokens, which vary per call. Usage matches except hidden reasoning tokens, which vary per call. Usage matches except hidden reasoning tokens, which vary per call.
+contract c07 WARN Undocumented outcomes: wrong_case HTTP 400, no_prefix HTTP 400, empty_model HTTP 200, get_method HTTP 404 without request id, wrong_media HTTP 200, six_mib no HTTP response (SSLError: [SYS] unknown error (_ssl.c:2406)), 33_distinct_indexes HTTP 403 permission_error (ownership checked before count; limit untested without 33 real indexes), nonexistent_index HTTP 403
+contract c08 WARN Trailing-whitespace credential accepted (HTTP 200); recorded, not attributed.
+contract c09 PASS
+contract c10 PASS
+contract c11 PASS
+contract c12 PASS
+contract c13 WARN Reply cache observation only; input tokens 37 and 0.
+spent so far / $10.00: USD 0.580430 (includes unresolved reservations)
+--- exit 
+=== legacy google/gemini-3.8-flash ===
+spent so far / $10.00: USD 0.580430 (includes unresolved reservations)
+legacy worst-case USD 1.485596
+Invocation worst-case USD 1.485596
+legacy basic PASS
+legacy stream PASS
+legacy missing_input PASS
+legacy invalid_input_type PASS
+legacy unknown_model PASS
+legacy grounded PASS
+legacy grounded_unknown PASS
+spent so far / $10.00: USD 0.591125 (includes unresolved reservations)
+--- exit 

@@ -1,0 +1,258 @@
+{
+  "id": "c08",
+  "tier": "core",
+  "review_criterion": "Missing and wrong keys give 401 authentication_error; whitespace gives 401/403. Error keys match and request ids are unique.",
+  "status": "WARN",
+  "pass_rate": 0.0,
+  "duration_s": 4.34863033297006,
+  "runs": [
+    {
+      "status": "WARN",
+      "notes": [
+        "Trailing-whitespace credential accepted (HTTP 200); recorded, not attributed."
+      ],
+      "attempts": [
+        {
+          "http_status": 401,
+          "headers": {
+            "content-length": "152",
+            "content-type": "application/json",
+            "date": "Fri, 27 Nov 2026 18:45:28 GMT",
+            "server": "uvicorn",
+            "vary": "Origin",
+            "via": "1.1 Caddy, 1.1 google",
+            "x-moss-request-id": "bce8447fc72e40fcacb60214cd0bb20f",
+            "alt-svc": "clear"
+          },
+          "response": {
+            "error": {
+              "message": "Missing Bearer [REDACTED]",
+              "type": "authentication_error",
+              "code": "authentication_error",
+              "request_id": "bce8447fc72e40fcacb60214cd0bb20f"
+            }
+          },
+          "start": 750806.589307541,
+          "started_utc": "2026-11-27T18:45:28.124183+00:00",
+          "ttft_ms": null,
+          "connection_ms": 37.24704193882644,
+          "end": 750806.666173875,
+          "elapsed_ms": 76.86633395496756,
+          "name": "missing",
+          "attempt_reason": "initial",
+          "model": "google/gemini-3.8-flash",
+          "request": {
+            "method": "POST",
+            "headers": {
+              "Content-Type": "application/json",
+              "X-Moss-System-Prompt": "off",
+              "X-Moss-Retrieve": "off",
+              "X-Moss-Cache": "off"
+            },
+            "body": {
+              "model": "google/gemini-3.8-flash",
+              "instructions": "Reply with exactly: PONG",
+              "input": "hello",
+              "max_output_tokens": 64
+            },
+            "wire": "json",
+            "path": "/v1/responses"
+          },
+          "credential_echo": "[REDACTED]",
+          "usage": null,
+          "raw_text": "",
+          "reply_cache_hit": false,
+          "retrievals": 0,
+          "retrieval_cost_usd": 0.0,
+          "computed_cost_usd": 0.0,
+          "request_id_ok": true,
+          "overlap_error": false
+        },
+        {
+          "http_status": 401,
+          "headers": {
+            "content-length": "169",
+            "content-type": "application/json",
+            "date": "Fri, 27 Nov 2026 18:45:28 GMT",
+            "server": "uvicorn",
+            "vary": "Origin",
+            "via": "1.1 Caddy, 1.1 google",
+            "x-moss-request-id": "22dec7d998124879a8ef61208bed232a",
+            "alt-svc": "clear"
+          },
+          "response": {
+            "error": {
+              "message": "The project credentials were rejected",
+              "type": "authentication_error",
+              "code": "authentication_error",
+              "request_id": "22dec7d998124879a8ef61208bed232a"
+            }
+          },
+          "start": 750807.261115166,
+          "started_utc": "2026-11-27T18:45:28.795988+00:00",
+          "ttft_ms": null,
+          "connection_ms": 38.000458967871964,
+          "end": 750807.616452708,
+          "elapsed_ms": 355.33754201605916,
+          "name": "garbage",
+          "attempt_reason": "initial",
+          "model": "google/gemini-3.8-flash",
+          "request": {
+            "method": "POST",
+            "headers": {
+              "Content-Type": "application/json",
+              "X-Moss-System-Prompt": "off",
+              "X-Moss-Retrieve": "off",
+              "X-Moss-Cache": "off",
+              "Authorization": "[REDACTED]"
+            },
+            "body": {
+              "model": "google/gemini-3.8-flash",
+              "instructions": "Reply with exactly: PONG",
+              "input": "hello",
+              "max_output_tokens": 64
+            },
+            "wire": "json",
+            "path": "/v1/responses"
+          },
+          "credential_echo": "[REDACTED]",
+          "usage": null,
+          "raw_text": "",
+          "reply_cache_hit": false,
+          "retrievals": 0,
+          "retrieval_cost_usd": 0.0,
+          "computed_cost_usd": 0.0,
+          "request_id_ok": true,
+          "overlap_error": false
+        },
+        {
+          "http_status": 200,
+          "headers": {
+            "content-length": "847",
+            "content-type": "application/json",
+            "date": "Fri, 27 Nov 2026 18:45:29 GMT",
+            "server": "uvicorn",
+            "vary": "Origin",
+            "via": "1.1 Caddy, 1.1 google",
+            "x-moss-request-id": "f08e6a72df11491486a340c3d214f1ef",
+            "x-moss-retrieve-ms": "0.0",
+            "x-ratelimit-limit-requests": "300",
+            "x-ratelimit-limit-tokens": "1000000",
+            "x-ratelimit-remaining-requests": "49",
+            "x-ratelimit-remaining-tokens": "999969",
+            "x-ratelimit-reset-requests": "1s",
+            "x-ratelimit-reset-tokens": "1s",
+            "alt-svc": "clear"
+          },
+          "response": {
+            "id": "resp_f08e6a72df11491486a340c3d214f1ef",
+            "object": "response",
+            "created_at": 1795805132,
+            "status": "completed",
+            "error": null,
+            "incomplete_details": null,
+            "model": "google/gemini-3.8-flash",
+            "instructions": "Reply with exactly: PONG",
+            "max_output_tokens": 64,
+            "metadata": {},
+            "parallel_tool_calls": true,
+            "previous_response_id": null,
+            "reasoning": {
+              "effort": null,
+              "summary": null
+            },
+            "store": false,
+            "temperature": null,
+            "text": {
+              "format": {
+                "type": "text"
+              }
+            },
+            "tool_choice": "auto",
+            "tools": [],
+            "top_p": null,
+            "truncation": "disabled",
+            "user": null,
+            "output": [
+              {
+                "id": "msg_f08e6a72df11491486a340c3d214f1ef_0",
+                "type": "message",
+                "status": "completed",
+                "role": "assistant",
+                "content": [
+                  {
+                    "type": "output_text",
+                    "text": "PONG",
+                    "annotations": []
+                  }
+                ]
+              }
+            ],
+            "usage": {
+              "total_tokens": 62,
+              "input_tokens": 28,
+              "input_tokens_details": {
+                "cached_tokens": 0
+              },
+              "output_tokens": 34,
+              "output_tokens_details": {
+                "reasoning_tokens": 32
+              }
+            }
+          },
+          "start": 750807.929955416,
+          "started_utc": "2026-11-27T18:45:29.464820+00:00",
+          "ttft_ms": null,
+          "connection_ms": 93.45754201058298,
+          "end": 750810.892992666,
+          "elapsed_ms": 2963.0372499814257,
+          "name": "trailing_space",
+          "attempt_reason": "initial",
+          "model": "google/gemini-3.8-flash",
+          "request": {
+            "method": "POST",
+            "headers": {
+              "Content-Type": "application/json",
+              "X-Moss-System-Prompt": "off",
+              "X-Moss-Retrieve": "off",
+              "X-Moss-Cache": "off",
+              "Authorization": "[REDACTED]"
+            },
+            "body": {
+              "model": "google/gemini-3.8-flash",
+              "instructions": "Reply with exactly: PONG",
+              "input": "hello",
+              "max_output_tokens": 64
+            },
+            "wire": "json",
+            "path": "/v1/responses"
+          },
+          "credential_echo": "[REDACTED]",
+          "usage": {
+            "total_tokens": 62,
+            "input_tokens": 28,
+            "input_tokens_details": {
+              "cached_tokens": 0
+            },
+            "output_tokens": 34,
+            "output_tokens_details": {
+              "reasoning_tokens": 32
+            }
+          },
+          "raw_text": "PONG",
+          "reply_cache_hit": false,
+          "retrievals": 0,
+          "retrieval_cost_usd": 0.0,
+          "computed_cost_usd": 0.0001485,
+          "request_id_ok": true,
+          "overlap_error": false
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "Trailing-whitespace credential accepted (HTTP 200); recorded, not attributed."
+  ],
+  "known_cost_usd": 0.0001485,
+  "unknown_cost_attempts": 0
+}

@@ -1,0 +1,78 @@
+{
+  "id": "unknown_model",
+  "tier": "core",
+  "review_criterion": "HTTP 400, JSON invalid_request_error and no credential echo.",
+  "status": "PASS",
+  "pass_rate": 1.0,
+  "duration_s": 1.2632947079837322,
+  "runs": [
+    {
+      "status": "PASS",
+      "notes": [],
+      "attempts": [
+        {
+          "http_status": 400,
+          "headers": {
+            "content-length": "265",
+            "content-type": "application/json",
+            "date": "Fri, 27 Nov 2026 19:01:46 GMT",
+            "server": "uvicorn",
+            "vary": "Origin, Origin",
+            "via": "1.1 Caddy,1.1 Caddy,1.1 Caddy, 1.1 google",
+            "x-envoy-upstream-service-time": "625",
+            "x-moss-box": "gh014",
+            "x-moss-request-id": "237958aa89b34cf48164f3c81f009e5d",
+            "alt-svc": "clear"
+          },
+          "response": {
+            "error": {
+              "message": "Unknown model work-sample/nonexistent-model. Send model moss/fastlane-1, or a vendor model name with your own key in X-Moss-Provider-Key.",
+              "type": "invalid_request_error",
+              "code": "model_not_found",
+              "request_id": "237958aa89b34cf48164f3c81f009e5d"
+            }
+          },
+          "start": 751439.360607083,
+          "started_utc": "2026-11-27T19:01:47.322873+00:00",
+          "ttft_ms": null,
+          "connection_ms": 40.95391707960516,
+          "end": 751440.073211166,
+          "elapsed_ms": 712.6040830044076,
+          "name": "unknown_model",
+          "attempt_reason": "initial",
+          "model": "google/gemini-3.8-flash",
+          "request": {
+            "method": "POST",
+            "headers": {
+              "Content-Type": "application/json",
+              "X-Moss-System-Prompt": "off",
+              "X-Moss-Retrieve": "off",
+              "X-Moss-Cache": "off",
+              "Authorization": "[REDACTED]"
+            },
+            "body": {
+              "model": "work-sample/nonexistent-model",
+              "instructions": "Reply with exactly: PONG",
+              "input": "hello",
+              "max_output_tokens": 256
+            },
+            "wire": "json",
+            "path": "/v1/responses"
+          },
+          "credential_echo": "[REDACTED]",
+          "usage": null,
+          "raw_text": "",
+          "reply_cache_hit": false,
+          "retrievals": 0,
+          "retrieval_cost_usd": 0.0,
+          "computed_cost_usd": 0.0,
+          "request_id_ok": true,
+          "overlap_error": false
+        }
+      ]
+    }
+  ],
+  "notes": [],
+  "known_cost_usd": 0,
+  "unknown_cost_attempts": 0
+}

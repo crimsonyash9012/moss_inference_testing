@@ -1,0 +1,1100 @@
+{
+  "id": "c07",
+  "tier": "core",
+  "review_criterion": "Documented status, type, code, common JSON error keys, unique request IDs and no echo. Record undocumented variants.",
+  "status": "WARN",
+  "pass_rate": 0.0,
+  "duration_s": 12.69378341594711,
+  "runs": [
+    {
+      "status": "WARN",
+      "notes": [
+        "Undocumented outcomes: wrong_case HTTP 400, no_prefix HTTP 400, empty_model HTTP 200, get_method HTTP 404 without request id, wrong_media HTTP 200, six_mib no HTTP response (SSLError: [SYS] unknown error (_ssl.c:2406)), 33_distinct_indexes HTTP 403 permission_error (ownership checked before count; limit untested without 33 real indexes), nonexistent_index HTTP 403"
+      ],
+      "attempts": [
+        {
+          "http_status": 400,
+          "headers": {
+            "content-length": "159",
+            "content-type": "application/json",
+            "date": "Fri, 27 Nov 2026 18:49:34 GMT",
+            "server": "uvicorn",
+            "vary": "Origin, Origin",
+            "via": "1.1 Caddy,1.1 Caddy,1.1 Caddy, 1.1 google",
+            "x-envoy-upstream-service-time": "625",
+            "x-moss-box": "gh014",
+            "x-moss-request-id": "902a273d13ef44bab284ece85531b576",
+            "alt-svc": "clear"
+          },
+          "response": {
+            "error": {
+              "message": "Request body must be JSON",
+              "type": "invalid_request_error",
+              "code": "invalid_request_error",
+              "request_id": "902a273d13ef44bab284ece85531b576"
+            }
+          },
+          "start": 751053.415384875,
+          "started_utc": "2026-11-27T18:49:34.947643+00:00",
+          "ttft_ms": null,
+          "connection_ms": 41.62320797331631,
+          "end": 751054.413108083,
+          "elapsed_ms": 997.7232079254463,
+          "name": "malformed",
+          "attempt_reason": "initial",
+          "model": "minimax/minimax-m3.1-flash",
+          "request": {
+            "method": "POST",
+            "headers": {
+              "Content-Type": "application/json",
+              "X-Moss-System-Prompt": "off",
+              "X-Moss-Retrieve": "off",
+              "X-Moss-Cache": "off",
+              "Authorization": "[REDACTED]"
+            },
+            "body": {
+              "model": "minimax/minimax-m3.1-flash",
+              "instructions": "Reply with exactly: PONG",
+              "input": "hello",
+              "max_output_tokens": 256
+            },
+            "wire": "malformed",
+            "path": "/v1/responses"
+          },
+          "credential_echo": "[REDACTED]",
+          "usage": null,
+          "raw_text": "",
+          "reply_cache_hit": false,
+          "retrievals": 0,
+          "retrieval_cost_usd": 0.0,
+          "computed_cost_usd": 0.0,
+          "request_id_ok": true,
+          "overlap_error": false
+        },
+        {
+          "http_status": 400,
+          "headers": {
+            "content-length": "175",
+            "content-type": "application/json",
+            "date": "Fri, 27 Nov 2026 18:49:35 GMT",
+            "server": "uvicorn",
+            "vary": "Origin",
+            "via": "1.1 Caddy, 1.1 google",
+            "x-moss-request-id": "bab464873f2444a9ab9c124674a4c060",
+            "alt-svc": "clear"
+          },
+          "response": {
+            "error": {
+              "message": "input must be a string or a list of items",
+              "type": "invalid_request_error",
+              "code": "invalid_request_error",
+              "request_id": "bab464873f2444a9ab9c124674a4c060"
+            }
+          },
+          "start": 751054.461873291,
+          "started_utc": "2026-11-27T18:49:35.994120+00:00",
+          "ttft_ms": null,
+          "connection_ms": 33.119792002253234,
+          "end": 751054.529527708,
+          "elapsed_ms": 67.65441701281816,
+          "name": "missing_input",
+          "attempt_reason": "initial",
+          "model": "minimax/minimax-m3.1-flash",
+          "request": {
+            "method": "POST",
+            "headers": {
+              "Content-Type": "application/json",
+              "X-Moss-System-Prompt": "off",
+              "X-Moss-Retrieve": "off",
+              "X-Moss-Cache": "off",
+              "Authorization": "[REDACTED]"
+            },
+            "body": {
+              "model": "minimax/minimax-m3.1-flash",
+              "instructions": "Reply with exactly: PONG",
+              "max_output_tokens": 256
+            },
+            "wire": "json",
+            "path": "/v1/responses"
+          },
+          "credential_echo": "[REDACTED]",
+          "usage": null,
+          "raw_text": "",
+          "reply_cache_hit": false,
+          "retrievals": 0,
+          "retrieval_cost_usd": 0.0,
+          "computed_cost_usd": 0.0,
+          "request_id_ok": true,
+          "overlap_error": false
+        },
+        {
+          "http_status": 400,
+          "headers": {
+            "content-length": "175",
+            "content-type": "application/json",
+            "date": "Fri, 27 Nov 2026 18:49:36 GMT",
+            "server": "uvicorn",
+            "vary": "Origin",
+            "via": "1.1 Caddy, 1.1 google",
+            "x-moss-request-id": "8dcaee2c50ff4efd9e0fe3493c810b70",
+            "alt-svc": "clear"
+          },
+          "response": {
+            "error": {
+              "message": "input must be a string or a list of items",
+              "type": "invalid_request_error",
+              "code": "invalid_request_error",
+              "request_id": "8dcaee2c50ff4efd9e0fe3493c810b70"
+            }
+          },
+          "start": 751055.131005291,
+          "started_utc": "2026-11-27T18:49:36.663252+00:00",
+          "ttft_ms": null,
+          "connection_ms": 36.858708946965635,
+          "end": 751055.207164916,
+          "elapsed_ms": 76.15962496493012,
+          "name": "invalid_input_type",
+          "attempt_reason": "initial",
+          "model": "minimax/minimax-m3.1-flash",
+          "request": {
+            "method": "POST",
+            "headers": {
+              "Content-Type": "application/json",
+              "X-Moss-System-Prompt": "off",
+              "X-Moss-Retrieve": "off",
+              "X-Moss-Cache": "off",
+              "Authorization": "[REDACTED]"
+            },
+            "body": {
+              "model": "minimax/minimax-m3.1-flash",
+              "instructions": "Reply with exactly: PONG",
+              "input": 42,
+              "max_output_tokens": 256
+            },
+            "wire": "json",
+            "path": "/v1/responses"
+          },
+          "credential_echo": "[REDACTED]",
+          "usage": null,
+          "raw_text": "",
+          "reply_cache_hit": false,
+          "retrievals": 0,
+          "retrieval_cost_usd": 0.0,
+          "computed_cost_usd": 0.0,
+          "request_id_ok": true,
+          "overlap_error": false
+        },
+        {
+          "http_status": 400,
+          "headers": {
+            "content-length": "265",
+            "content-type": "application/json",
+            "date": "Fri, 27 Nov 2026 18:49:36 GMT",
+            "server": "uvicorn",
+            "vary": "Origin, Origin",
+            "via": "1.1 Caddy,1.1 Caddy,1.1 Caddy, 1.1 google",
+            "x-envoy-upstream-service-time": "209",
+            "x-moss-box": "gh014",
+            "x-moss-request-id": "5a080a9c7963439ba835dbdd72dc2147",
+            "alt-svc": "clear"
+          },
+          "response": {
+            "error": {
+              "message": "Unknown model work-sample/nonexistent-model. Send model moss/fastlane-1, or a vendor model name with your own key in X-Moss-Provider-Key.",
+              "type": "invalid_request_error",
+              "code": "model_not_found",
+              "request_id": "5a080a9c7963439ba835dbdd72dc2147"
+            }
+          },
+          "start": 751055.798628125,
+          "started_utc": "2026-11-27T18:49:37.330869+00:00",
+          "ttft_ms": null,
+          "connection_ms": 86.22366597410291,
+          "end": 751056.132730333,
+          "elapsed_ms": 334.10220802761614,
+          "name": "unknown_model",
+          "attempt_reason": "initial",
+          "model": "minimax/minimax-m3.1-flash",
+          "request": {
+            "method": "POST",
+            "headers": {
+              "Content-Type": "application/json",
+              "X-Moss-System-Prompt": "off",
+              "X-Moss-Retrieve": "off",
+              "X-Moss-Cache": "off",
+              "Authorization": "[REDACTED]"
+            },
+            "body": {
+              "model": "work-sample/nonexistent-model",
+              "instructions": "Reply with exactly: PONG",
+              "input": "hello",
+              "max_output_tokens": 256
+            },
+            "wire": "json",
+            "path": "/v1/responses"
+          },
+          "credential_echo": "[REDACTED]",
+          "usage": null,
+          "raw_text": "",
+          "reply_cache_hit": false,
+          "retrievals": 0,
+          "retrieval_cost_usd": 0.0,
+          "computed_cost_usd": 0.0,
+          "request_id_ok": true,
+          "overlap_error": false
+        },
+        {
+          "http_status": 400,
+          "headers": {
+            "content-length": "262",
+            "content-type": "application/json",
+            "date": "Fri, 27 Nov 2026 18:49:37 GMT",
+            "server": "uvicorn",
+            "vary": "Origin, Origin",
+            "via": "1.1 Caddy,1.1 Caddy,1.1 Caddy, 1.1 google",
+            "x-envoy-upstream-service-time": "209",
+            "x-moss-box": "gh014",
+            "x-moss-request-id": "3fdcb74f34ce48cea9b2af6f497a550f",
+            "alt-svc": "clear"
+          },
+          "response": {
+            "error": {
+              "message": "Unknown model anthropic/claude-haiku-5.4. Send model moss/fastlane-1, or a vendor model name with your own key in X-Moss-Provider-Key.",
+              "type": "invalid_request_error",
+              "code": "model_not_found",
+              "request_id": "3fdcb74f34ce48cea9b2af6f497a550f"
+            }
+          },
+          "start": 751056.469720708,
+          "started_utc": "2026-11-27T18:49:38.001954+00:00",
+          "ttft_ms": null,
+          "connection_ms": 69.60420799441636,
+          "end": 751057.069466791,
+          "elapsed_ms": 599.7460830258206,
+          "name": "near_miss",
+          "attempt_reason": "initial",
+          "model": "minimax/minimax-m3.1-flash",
+          "request": {
+            "method": "POST",
+            "headers": {
+              "Content-Type": "application/json",
+              "X-Moss-System-Prompt": "off",
+              "X-Moss-Retrieve": "off",
+              "X-Moss-Cache": "off",
+              "Authorization": "[REDACTED]"
+            },
+            "body": {
+              "model": "anthropic/claude-haiku-5.4",
+              "instructions": "Reply with exactly: PONG",
+              "input": "hello",
+              "max_output_tokens": 256
+            },
+            "wire": "json",
+            "path": "/v1/responses"
+          },
+          "credential_echo": "[REDACTED]",
+          "usage": null,
+          "raw_text": "",
+          "reply_cache_hit": false,
+          "retrievals": 0,
+          "retrieval_cost_usd": 0.0,
+          "computed_cost_usd": 0.0,
+          "request_id_ok": true,
+          "overlap_error": false
+        },
+        {
+          "http_status": 400,
+          "headers": {
+            "content-length": "251",
+            "content-type": "application/json",
+            "date": "Fri, 27 Nov 2026 18:49:38 GMT",
+            "server": "uvicorn",
+            "vary": "Origin, Origin",
+            "via": "1.1 Caddy,1.1 Caddy,1.1 Caddy, 1.1 google",
+            "x-envoy-upstream-service-time": "209",
+            "x-moss-box": "gh014",
+            "x-moss-request-id": "49af7204648447e19db94591a2390fdb",
+            "alt-svc": "clear"
+          },
+          "response": {
+            "error": {
+              "message": "Unknown model Moss/Fastlane-1. Send model moss/fastlane-1, or a vendor model name with your own key in X-Moss-Provider-Key.",
+              "type": "invalid_request_error",
+              "code": "model_not_found",
+              "request_id": "49af7204648447e19db94591a2390fdb"
+            }
+          },
+          "start": 751057.140588333,
+          "started_utc": "2026-11-27T18:49:38.672809+00:00",
+          "ttft_ms": null,
+          "connection_ms": 39.61283294484019,
+          "end": 751057.559728791,
+          "elapsed_ms": 419.1404579905793,
+          "name": "wrong_case",
+          "attempt_reason": "initial",
+          "model": "minimax/minimax-m3.1-flash",
+          "request": {
+            "method": "POST",
+            "headers": {
+              "Content-Type": "application/json",
+              "X-Moss-System-Prompt": "off",
+              "X-Moss-Retrieve": "off",
+              "X-Moss-Cache": "off",
+              "Authorization": "[REDACTED]"
+            },
+            "body": {
+              "model": "Moss/Fastlane-1",
+              "instructions": "Reply with exactly: PONG",
+              "input": "hello",
+              "max_output_tokens": 256
+            },
+            "wire": "json",
+            "path": "/v1/responses"
+          },
+          "credential_echo": "[REDACTED]",
+          "usage": null,
+          "raw_text": "",
+          "reply_cache_hit": false,
+          "retrievals": 0,
+          "retrieval_cost_usd": 0.0,
+          "computed_cost_usd": 0.0,
+          "request_id_ok": true,
+          "overlap_error": false
+        },
+        {
+          "http_status": 400,
+          "headers": {
+            "content-length": "246",
+            "content-type": "application/json",
+            "date": "Fri, 27 Nov 2026 18:49:38 GMT",
+            "server": "uvicorn",
+            "vary": "Origin, Origin",
+            "via": "1.1 Caddy,1.1 Caddy,1.1 Caddy, 1.1 google",
+            "x-envoy-upstream-service-time": "209",
+            "x-moss-box": "gh014",
+            "x-moss-request-id": "f11f60802c5b454c96cf7c690cd44629",
+            "alt-svc": "clear"
+          },
+          "response": {
+            "error": {
+              "message": "Unknown model fastlane-1. Send model moss/fastlane-1, or a vendor model name with your own key in X-Moss-Provider-Key.",
+              "type": "invalid_request_error",
+              "code": "model_not_found",
+              "request_id": "f11f60802c5b454c96cf7c690cd44629"
+            }
+          },
+          "start": 751057.812371041,
+          "started_utc": "2026-11-27T18:49:39.344589+00:00",
+          "ttft_ms": null,
+          "connection_ms": 44.6711250115186,
+          "end": 751058.113086916,
+          "elapsed_ms": 300.7158749969676,
+          "name": "no_prefix",
+          "attempt_reason": "initial",
+          "model": "minimax/minimax-m3.1-flash",
+          "request": {
+            "method": "POST",
+            "headers": {
+              "Content-Type": "application/json",
+              "X-Moss-System-Prompt": "off",
+              "X-Moss-Retrieve": "off",
+              "X-Moss-Cache": "off",
+              "Authorization": "[REDACTED]"
+            },
+            "body": {
+              "model": "fastlane-1",
+              "instructions": "Reply with exactly: PONG",
+              "input": "hello",
+              "max_output_tokens": 256
+            },
+            "wire": "json",
+            "path": "/v1/responses"
+          },
+          "credential_echo": "[REDACTED]",
+          "usage": null,
+          "raw_text": "",
+          "reply_cache_hit": false,
+          "retrievals": 0,
+          "retrieval_cost_usd": 0.0,
+          "computed_cost_usd": 0.0,
+          "request_id_ok": true,
+          "overlap_error": false
+        },
+        {
+          "http_status": 200,
+          "headers": {
+            "content-length": "840",
+            "content-type": "application/json",
+            "date": "Fri, 27 Nov 2026 18:49:39 GMT",
+            "server": "uvicorn",
+            "vary": "Origin, Origin",
+            "via": "1.1 Caddy,1.1 Caddy,1.1 Caddy, 1.1 google",
+            "x-envoy-upstream-service-time": "280",
+            "x-moss-box": "gh014",
+            "x-moss-request-id": "b6bb30ce5ed24fc082ee39f1570e67c5",
+            "x-moss-retrieve-ms": "0.0",
+            "x-ratelimit-limit-requests": "120",
+            "x-ratelimit-limit-tokens": "600000",
+            "x-ratelimit-remaining-requests": "9",
+            "x-ratelimit-remaining-tokens": "599888",
+            "x-ratelimit-reset-requests": "1s",
+            "x-ratelimit-reset-tokens": "1s",
+            "alt-svc": "clear"
+          },
+          "response": {
+            "id": "resp_b6bb30ce5ed24fc082ee39f1570e67c5",
+            "object": "response",
+            "created_at": 1795805380,
+            "status": "completed",
+            "error": null,
+            "incomplete_details": null,
+            "model": "moss/fastlane-1",
+            "instructions": "Reply with exactly: PONG",
+            "max_output_tokens": 256,
+            "metadata": {},
+            "parallel_tool_calls": true,
+            "previous_response_id": null,
+            "reasoning": {
+              "effort": null,
+              "summary": null
+            },
+            "store": false,
+            "temperature": null,
+            "text": {
+              "format": {
+                "type": "text"
+              }
+            },
+            "tool_choice": "auto",
+            "tools": [],
+            "top_p": null,
+            "truncation": "disabled",
+            "user": null,
+            "output": [
+              {
+                "id": "msg_b6bb30ce5ed24fc082ee39f1570e67c5_0",
+                "type": "message",
+                "status": "completed",
+                "role": "assistant",
+                "content": [
+                  {
+                    "type": "output_text",
+                    "text": "PONG",
+                    "annotations": []
+                  }
+                ]
+              }
+            ],
+            "usage": {
+              "total_tokens": 121,
+              "input_tokens": 118,
+              "input_tokens_details": {
+                "cached_tokens": 0
+              },
+              "output_tokens": 3,
+              "output_tokens_details": {
+                "reasoning_tokens": 0
+              }
+            }
+          },
+          "start": 751058.48410875,
+          "started_utc": "2026-11-27T18:49:40.016321+00:00",
+          "ttft_ms": null,
+          "connection_ms": 125.20000000949949,
+          "end": 751059.316282708,
+          "elapsed_ms": 832.1739579550922,
+          "name": "empty_model",
+          "attempt_reason": "initial",
+          "model": "minimax/minimax-m3.1-flash",
+          "request": {
+            "method": "POST",
+            "headers": {
+              "Content-Type": "application/json",
+              "X-Moss-System-Prompt": "off",
+              "X-Moss-Retrieve": "off",
+              "X-Moss-Cache": "off",
+              "Authorization": "[REDACTED]"
+            },
+            "body": {
+              "model": "",
+              "instructions": "Reply with exactly: PONG",
+              "input": "hello",
+              "max_output_tokens": 256
+            },
+            "wire": "json",
+            "path": "/v1/responses"
+          },
+          "credential_echo": "[REDACTED]",
+          "usage": {
+            "total_tokens": 121,
+            "input_tokens": 118,
+            "input_tokens_details": {
+              "cached_tokens": 0
+            },
+            "output_tokens": 3,
+            "output_tokens_details": {
+              "reasoning_tokens": 0
+            }
+          },
+          "raw_text": "PONG",
+          "reply_cache_hit": false,
+          "retrievals": 0,
+          "retrieval_cost_usd": 0.0,
+          "computed_cost_usd": 2.34e-05,
+          "request_id_ok": true,
+          "overlap_error": false
+        },
+        {
+          "http_status": 400,
+          "headers": {
+            "content-length": "257",
+            "content-type": "application/json",
+            "date": "Fri, 27 Nov 2026 18:49:40 GMT",
+            "server": "uvicorn",
+            "vary": "Origin, Origin",
+            "via": "1.1 Caddy,1.1 Caddy,1.1 Caddy, 1.1 google",
+            "x-envoy-upstream-service-time": "209",
+            "x-moss-box": "gh014",
+            "x-moss-request-id": "8b0db4de9b1746af8cf834ebc203d022",
+            "alt-svc": "clear"
+          },
+          "response": {
+            "error": {
+              "message": "Model gpt-6-luna runs on your own openai key. Send the key in the X-Moss-Provider-Key header, or send model moss/fastlane-1.",
+              "type": "invalid_request_error",
+              "code": "missing_provider_key",
+              "request_id": "8b0db4de9b1746af8cf834ebc203d022"
+            }
+          },
+          "start": 751059.370545416,
+          "started_utc": "2026-11-27T18:49:40.902741+00:00",
+          "ttft_ms": null,
+          "connection_ms": 122.0099589554593,
+          "end": 751059.743922791,
+          "elapsed_ms": 373.377374955453,
+          "name": "vendor_without_key",
+          "attempt_reason": "initial",
+          "model": "minimax/minimax-m3.1-flash",
+          "request": {
+            "method": "POST",
+            "headers": {
+              "Content-Type": "application/json",
+              "X-Moss-System-Prompt": "off",
+              "X-Moss-Retrieve": "off",
+              "X-Moss-Cache": "off",
+              "Authorization": "[REDACTED]"
+            },
+            "body": {
+              "model": "gpt-6-luna",
+              "instructions": "Reply with exactly: PONG",
+              "input": "hello",
+              "max_output_tokens": 256
+            },
+            "wire": "json",
+            "path": "/v1/responses"
+          },
+          "credential_echo": "[REDACTED]",
+          "usage": null,
+          "raw_text": "",
+          "reply_cache_hit": false,
+          "retrievals": 0,
+          "retrieval_cost_usd": 0.0,
+          "computed_cost_usd": 0.0,
+          "request_id_ok": true,
+          "overlap_error": false
+        },
+        {
+          "http_status": 404,
+          "headers": {
+            "server": "Caddy",
+            "date": "Fri, 27 Nov 2026 18:49:41 GMT",
+            "content-length": "0",
+            "via": "1.1 google",
+            "alt-svc": "clear"
+          },
+          "response": "",
+          "start": 751060.038437875,
+          "started_utc": "2026-11-27T18:49:41.570633+00:00",
+          "ttft_ms": null,
+          "connection_ms": 44.90800003986806,
+          "end": 751060.183620625,
+          "elapsed_ms": 145.1827499549836,
+          "name": "get_method",
+          "attempt_reason": "initial",
+          "model": "minimax/minimax-m3.1-flash",
+          "request": {
+            "method": "GET",
+            "headers": {
+              "Content-Type": "application/json",
+              "X-Moss-System-Prompt": "off",
+              "X-Moss-Retrieve": "off",
+              "X-Moss-Cache": "off",
+              "Authorization": "[REDACTED]"
+            },
+            "body": {
+              "model": "minimax/minimax-m3.1-flash",
+              "instructions": "Reply with exactly: PONG",
+              "input": "hello",
+              "max_output_tokens": 256
+            },
+            "wire": "json",
+            "path": "/v1/responses"
+          },
+          "credential_echo": "[REDACTED]",
+          "usage": null,
+          "raw_text": "",
+          "reply_cache_hit": false,
+          "retrievals": 0,
+          "retrieval_cost_usd": 0.0,
+          "computed_cost_usd": 0.0,
+          "request_id_ok": false,
+          "overlap_error": false
+        },
+        {
+          "http_status": 200,
+          "headers": {
+            "content-length": "857",
+            "content-type": "application/json",
+            "date": "Fri, 27 Nov 2026 18:49:41 GMT",
+            "server": "uvicorn",
+            "vary": "Origin",
+            "via": "1.1 Caddy, 1.1 google",
+            "x-moss-request-id": "0fc7bb4aca00482a942fe02e7797c785",
+            "x-moss-retrieve-ms": "0.0",
+            "x-ratelimit-limit-requests": "300",
+            "x-ratelimit-limit-tokens": "1000000",
+            "x-ratelimit-remaining-requests": "49",
+            "x-ratelimit-remaining-tokens": "999970",
+            "x-ratelimit-reset-requests": "1s",
+            "x-ratelimit-reset-tokens": "1s",
+            "alt-svc": "clear"
+          },
+          "response": {
+            "id": "resp_0fc7bb4aca00482a942fe02e7797c785",
+            "object": "response",
+            "created_at": 1795805383,
+            "status": "completed",
+            "error": null,
+            "incomplete_details": null,
+            "model": "minimax/minimax-m3.1-flash",
+            "instructions": "Reply with exactly: PONG",
+            "max_output_tokens": 256,
+            "metadata": {},
+            "parallel_tool_calls": true,
+            "previous_response_id": null,
+            "reasoning": {
+              "effort": null,
+              "summary": null
+            },
+            "store": false,
+            "temperature": null,
+            "text": {
+              "format": {
+                "type": "text"
+              }
+            },
+            "tool_choice": "auto",
+            "tools": [],
+            "top_p": null,
+            "truncation": "disabled",
+            "user": null,
+            "output": [
+              {
+                "id": "msg_0fc7bb4aca00482a942fe02e7797c785_0",
+                "type": "message",
+                "status": "completed",
+                "role": "assistant",
+                "content": [
+                  {
+                    "type": "output_text",
+                    "text": "PONG",
+                    "annotations": []
+                  }
+                ]
+              }
+            ],
+            "usage": {
+              "total_tokens": 383,
+              "input_tokens": 216,
+              "input_tokens_details": {
+                "cached_tokens": 215
+              },
+              "output_tokens": 167,
+              "output_tokens_details": {
+                "reasoning_tokens": 164
+              }
+            }
+          },
+          "start": 751060.709741083,
+          "started_utc": "2026-11-27T18:49:42.241927+00:00",
+          "ttft_ms": null,
+          "connection_ms": 44.682833016850054,
+          "end": 751061.75633775,
+          "elapsed_ms": 1046.5966670308262,
+          "name": "wrong_media",
+          "attempt_reason": "initial",
+          "model": "minimax/minimax-m3.1-flash",
+          "request": {
+            "method": "POST",
+            "headers": {
+              "Content-Type": "text/plain",
+              "X-Moss-System-Prompt": "off",
+              "X-Moss-Retrieve": "off",
+              "X-Moss-Cache": "off",
+              "Authorization": "[REDACTED]"
+            },
+            "body": {
+              "model": "minimax/minimax-m3.1-flash",
+              "instructions": "Reply with exactly: PONG",
+              "input": "hello",
+              "max_output_tokens": 256
+            },
+            "wire": "json",
+            "path": "/v1/responses"
+          },
+          "credential_echo": "[REDACTED]",
+          "usage": {
+            "total_tokens": 383,
+            "input_tokens": 216,
+            "input_tokens_details": {
+              "cached_tokens": 215
+            },
+            "output_tokens": 167,
+            "output_tokens_details": {
+              "reasoning_tokens": 164
+            }
+          },
+          "raw_text": "PONG",
+          "reply_cache_hit": false,
+          "retrievals": 0,
+          "retrieval_cost_usd": 0.0,
+          "computed_cost_usd": 0.00012429,
+          "request_id_ok": true,
+          "overlap_error": false
+        },
+        {
+          "http_status": null,
+          "headers": {},
+          "response": null,
+          "start": 751061.8037485,
+          "started_utc": "2026-11-27T18:49:43.335918+00:00",
+          "ttft_ms": null,
+          "connection_ms": 43.12691604718566,
+          "transport_error": "SSLError: [SYS] unknown error (_ssl.c:2406)",
+          "no_response_connection_error": true,
+          "end": 751062.047414833,
+          "elapsed_ms": 243.66633302997798,
+          "name": "six_mib",
+          "attempt_reason": "initial",
+          "model": "minimax/minimax-m3.1-flash",
+          "request": {
+            "method": "POST",
+            "headers": {
+              "Content-Type": "application/json",
+              "X-Moss-System-Prompt": "off",
+              "X-Moss-Retrieve": "off",
+              "X-Moss-Cache": "off",
+              "Authorization": "[REDACTED]"
+            },
+            "body": {
+              "model": "minimax/minimax-m3.1-flash",
+              "instructions": "Reply with exactly: PONG",
+              "input": "hello",
+              "max_output_tokens": 256
+            },
+            "wire": "oversize",
+            "path": "/v1/responses"
+          },
+          "credential_echo": "[REDACTED]",
+          "usage": null,
+          "raw_text": "",
+          "reply_cache_hit": false,
+          "retrievals": 0,
+          "retrieval_cost_usd": 0.0,
+          "computed_cost_usd": null,
+          "request_id_ok": false,
+          "overlap_error": false
+        },
+        {
+          "http_status": null,
+          "headers": {},
+          "response": null,
+          "start": 751062.477471291,
+          "started_utc": "2026-11-27T18:49:44.009640+00:00",
+          "ttft_ms": null,
+          "connection_ms": 46.20820900890976,
+          "transport_error": "SSLError: [SYS] unknown error (_ssl.c:2406)",
+          "no_response_connection_error": true,
+          "end": 751062.618789583,
+          "elapsed_ms": 141.31829200778157,
+          "name": "six_mib",
+          "attempt_reason": "connection_retry",
+          "model": "minimax/minimax-m3.1-flash",
+          "request": {
+            "method": "POST",
+            "headers": {
+              "Content-Type": "application/json",
+              "X-Moss-System-Prompt": "off",
+              "X-Moss-Retrieve": "off",
+              "X-Moss-Cache": "off",
+              "Authorization": "[REDACTED]"
+            },
+            "body": {
+              "model": "minimax/minimax-m3.1-flash",
+              "instructions": "Reply with exactly: PONG",
+              "input": "hello",
+              "max_output_tokens": 256
+            },
+            "wire": "oversize",
+            "path": "/v1/responses"
+          },
+          "credential_echo": "[REDACTED]",
+          "usage": null,
+          "raw_text": "",
+          "reply_cache_hit": false,
+          "retrievals": 0,
+          "retrieval_cost_usd": 0.0,
+          "computed_cost_usd": null,
+          "request_id_ok": false,
+          "overlap_error": false
+        },
+        {
+          "http_status": 403,
+          "headers": {
+            "content-length": "174",
+            "content-type": "application/json",
+            "date": "Fri, 27 Nov 2026 18:49:44 GMT",
+            "server": "uvicorn",
+            "vary": "Origin, Origin",
+            "via": "1.1 Caddy,1.1 Caddy,1.1 Caddy, 1.1 google",
+            "x-envoy-upstream-service-time": "342",
+            "x-moss-box": "gh014",
+            "x-moss-request-id": "16716b9891664c99afb68d64fe078294",
+            "alt-svc": "clear"
+          },
+          "response": {
+            "error": {
+              "message": "X-Moss-Indexes names an index outside this project",
+              "type": "permission_error",
+              "code": "permission_error",
+              "request_id": "16716b9891664c99afb68d64fe078294"
+            }
+          },
+          "start": 751063.14627725,
+          "started_utc": "2026-11-27T18:49:44.678439+00:00",
+          "ttft_ms": null,
+          "connection_ms": 38.62870798911899,
+          "end": 751063.850686541,
+          "elapsed_ms": 704.4092909200117,
+          "name": "33_distinct_indexes",
+          "attempt_reason": "initial",
+          "model": "minimax/minimax-m3.1-flash",
+          "request": {
+            "method": "POST",
+            "headers": {
+              "Content-Type": "application/json",
+              "X-Moss-System-Prompt": "off",
+              "X-Moss-Indexes": "qa-limit-00,qa-limit-01,qa-limit-02,qa-limit-03,qa-limit-04,qa-limit-05,qa-limit-06,qa-limit-07,qa-limit-08,qa-limit-09,qa-limit-10,qa-limit-11,qa-limit-12,qa-limit-13,qa-limit-14,qa-limit-15,qa-limit-16,qa-limit-17,qa-limit-18,qa-limit-19,qa-limit-20,qa-limit-21,qa-limit-22,qa-limit-23,qa-limit-24,qa-limit-25,qa-limit-26,qa-limit-27,qa-limit-28,qa-limit-29,qa-limit-30,qa-limit-31,qa-limit-32",
+              "X-Moss-Cache": "off",
+              "Authorization": "[REDACTED]"
+            },
+            "body": {
+              "model": "minimax/minimax-m3.1-flash",
+              "instructions": "Reply with exactly: PONG",
+              "input": "hello",
+              "max_output_tokens": 256
+            },
+            "wire": "json",
+            "path": "/v1/responses"
+          },
+          "credential_echo": "[REDACTED]",
+          "usage": null,
+          "raw_text": "",
+          "reply_cache_hit": false,
+          "retrievals": 0,
+          "retrieval_cost_usd": 0.0,
+          "computed_cost_usd": 0.0,
+          "request_id_ok": true,
+          "overlap_error": false
+        },
+        {
+          "http_status": 403,
+          "headers": {
+            "content-length": "174",
+            "content-type": "application/json",
+            "date": "Fri, 27 Nov 2026 18:49:44 GMT",
+            "server": "uvicorn",
+            "vary": "Origin, Origin",
+            "via": "1.1 Caddy,1.1 Caddy,1.1 Caddy, 1.1 google",
+            "x-envoy-upstream-service-time": "279",
+            "x-moss-box": "gh014",
+            "x-moss-request-id": "9449d66eb9f441a783e8850473346485",
+            "alt-svc": "clear"
+          },
+          "response": {
+            "error": {
+              "message": "X-Moss-Indexes names an index outside this project",
+              "type": "permission_error",
+              "code": "permission_error",
+              "request_id": "9449d66eb9f441a783e8850473346485"
+            }
+          },
+          "start": 751063.882922541,
+          "started_utc": "2026-11-27T18:49:45.415070+00:00",
+          "ttft_ms": null,
+          "connection_ms": 47.11383394896984,
+          "end": 751064.266624166,
+          "elapsed_ms": 383.7016250472516,
+          "name": "nonexistent_index",
+          "attempt_reason": "initial",
+          "model": "minimax/minimax-m3.1-flash",
+          "request": {
+            "method": "POST",
+            "headers": {
+              "Content-Type": "application/json",
+              "X-Moss-System-Prompt": "off",
+              "X-Moss-Indexes": "qa-contract-absent-34891",
+              "X-Moss-Cache": "off",
+              "Authorization": "[REDACTED]"
+            },
+            "body": {
+              "model": "minimax/minimax-m3.1-flash",
+              "instructions": "Reply with exactly: PONG",
+              "input": "hello",
+              "max_output_tokens": 256
+            },
+            "wire": "json",
+            "path": "/v1/responses"
+          },
+          "credential_echo": "[REDACTED]",
+          "usage": null,
+          "raw_text": "",
+          "reply_cache_hit": false,
+          "retrievals": 0,
+          "retrieval_cost_usd": 0.0,
+          "computed_cost_usd": 0.0,
+          "request_id_ok": true,
+          "overlap_error": false
+        },
+        {
+          "http_status": 401,
+          "headers": {
+            "content-length": "152",
+            "content-type": "application/json",
+            "date": "Fri, 27 Nov 2026 18:49:45 GMT",
+            "server": "uvicorn",
+            "vary": "Origin",
+            "via": "1.1 Caddy, 1.1 google",
+            "x-moss-request-id": "c423c7e1c9184a468ded8fe852cc2a61",
+            "alt-svc": "clear"
+          },
+          "response": {
+            "error": {
+              "message": "Missing Bearer [REDACTED]",
+              "type": "authentication_error",
+              "code": "authentication_error",
+              "request_id": "c423c7e1c9184a468ded8fe852cc2a61"
+            }
+          },
+          "start": 751064.554707791,
+          "started_utc": "2026-11-27T18:49:46.086854+00:00",
+          "ttft_ms": null,
+          "connection_ms": 36.82762500829995,
+          "end": 751064.629474208,
+          "elapsed_ms": 74.76641703397036,
+          "name": "missing_key",
+          "attempt_reason": "initial",
+          "model": "minimax/minimax-m3.1-flash",
+          "request": {
+            "method": "POST",
+            "headers": {
+              "Content-Type": "application/json",
+              "X-Moss-System-Prompt": "off",
+              "X-Moss-Retrieve": "off",
+              "X-Moss-Cache": "off"
+            },
+            "body": {
+              "model": "minimax/minimax-m3.1-flash",
+              "instructions": "Reply with exactly: PONG",
+              "input": "hello",
+              "max_output_tokens": 256
+            },
+            "wire": "json",
+            "path": "/v1/responses"
+          },
+          "credential_echo": "[REDACTED]",
+          "usage": null,
+          "raw_text": "",
+          "reply_cache_hit": false,
+          "retrievals": 0,
+          "retrieval_cost_usd": 0.0,
+          "computed_cost_usd": 0.0,
+          "request_id_ok": true,
+          "overlap_error": false
+        },
+        {
+          "http_status": 401,
+          "headers": {
+            "content-length": "169",
+            "content-type": "application/json",
+            "date": "Fri, 27 Nov 2026 18:49:46 GMT",
+            "server": "uvicorn",
+            "vary": "Origin",
+            "via": "1.1 Caddy, 1.1 google",
+            "x-moss-request-id": "6333ab394f4341549b72d188adf74555",
+            "alt-svc": "clear"
+          },
+          "response": {
+            "error": {
+              "message": "The project credentials were rejected",
+              "type": "authentication_error",
+              "code": "authentication_error",
+              "request_id": "6333ab394f4341549b72d188adf74555"
+            }
+          },
+          "start": 751065.226458625,
+          "started_utc": "2026-11-27T18:49:46.758599+00:00",
+          "ttft_ms": null,
+          "connection_ms": 38.788165897130966,
+          "end": 751066.0559765,
+          "elapsed_ms": 829.5178749831393,
+          "name": "wrong_key",
+          "attempt_reason": "initial",
+          "model": "minimax/minimax-m3.1-flash",
+          "request": {
+            "method": "POST",
+            "headers": {
+              "Content-Type": "application/json",
+              "X-Moss-System-Prompt": "off",
+              "X-Moss-Retrieve": "off",
+              "X-Moss-Cache": "off",
+              "Authorization": "[REDACTED]"
+            },
+            "body": {
+              "model": "minimax/minimax-m3.1-flash",
+              "instructions": "Reply with exactly: PONG",
+              "input": "hello",
+              "max_output_tokens": 256
+            },
+            "wire": "json",
+            "path": "/v1/responses"
+          },
+          "credential_echo": "[REDACTED]",
+          "usage": null,
+          "raw_text": "",
+          "reply_cache_hit": false,
+          "retrievals": 0,
+          "retrieval_cost_usd": 0.0,
+          "computed_cost_usd": 0.0,
+          "request_id_ok": true,
+          "overlap_error": false
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "Undocumented outcomes: wrong_case HTTP 400, no_prefix HTTP 400, empty_model HTTP 200, get_method HTTP 404 without request id, wrong_media HTTP 200, six_mib no HTTP response (SSLError: [SYS] unknown error (_ssl.c:2406)), 33_distinct_indexes HTTP 403 permission_error (ownership checked before count; limit untested without 33 real indexes), nonexistent_index HTTP 403"
+  ],
+  "known_cost_usd": 0.00014769,
+  "unknown_cost_attempts": 2
+}

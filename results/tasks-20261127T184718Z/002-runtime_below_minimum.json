@@ -1,0 +1,28 @@
+{
+  "case": "runtime_below_minimum",
+  "utc": "2026-11-27T18:47:20.700696+00:00",
+  "method": "POST",
+  "route": "/tasks",
+  "request": {
+    "goal": "Read the heading on https://example.com and report it.",
+    "model": "moss-fast",
+    "environment": {
+      "type": "browser",
+      "start_url": "https://example.com"
+    },
+    "limits": {
+      "max_runtime_seconds": 59,
+      "max_cost_usd": 0.05
+    }
+  },
+  "status": 400,
+  "response": {
+    "error": {
+      "message": "limits.max_runtime_seconds must be a number from 60 to 7200",
+      "type": "invalid_request_error",
+      "code": "invalid_request_error",
+      "request_id": "1b3a727c85f647bc895e718bc0c291b5"
+    }
+  },
+  "elapsed_ms": 1617.67
+}

@@ -1,0 +1,12 @@
+﻿{
+    "case":  "missing_input",
+    "utc":  "2026-11-25T19:14:54.1202225Z",
+    "request":  {
+                    "model":  "moss/fastlane-1",
+                    "instructions":  "You are the support agent for Acme."
+                },
+    "index":  null,
+    "status":  400,
+    "response":  "",
+    "elapsed_ms":  149.15
+}

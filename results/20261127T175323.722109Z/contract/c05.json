@@ -1,0 +1,1054 @@
+{
+  "id": "c05",
+  "tier": "core",
+  "review_criterion": "SSE starts with created, includes a text delta and ends once in completed.",
+  "status": "PASS",
+  "pass_rate": 1.0,
+  "duration_s": 2.7034732920583338,
+  "runs": [
+    {
+      "status": "PASS",
+      "notes": [],
+      "attempts": [
+        {
+          "http_status": 200,
+          "headers": {
+            "content-type": "text/event-stream; charset=utf-8",
+            "date": "Fri, 27 Nov 2026 17:53:32 GMT",
+            "server": "uvicorn",
+            "vary": "Origin, Origin",
+            "via": "1.1 Caddy,1.1 Caddy,1.1 Caddy, 1.1 google",
+            "x-envoy-upstream-service-time": "275",
+            "x-moss-box": "gh014",
+            "x-moss-request-id": "cc611184a2684aefb9a851658c413d49",
+            "x-moss-retrieve-ms": "0.0",
+            "x-ratelimit-limit-requests": "120",
+            "x-ratelimit-limit-tokens": "600000",
+            "x-ratelimit-remaining-requests": "9",
+            "x-ratelimit-remaining-tokens": "599888",
+            "x-ratelimit-reset-requests": "1s",
+            "x-ratelimit-reset-tokens": "1s",
+            "alt-svc": "clear",
+            "transfer-encoding": "chunked"
+          },
+          "response": {
+            "id": "resp_cc611184a2684aefb9a851658c413d49",
+            "object": "response",
+            "created_at": 1795802012,
+            "status": "completed",
+            "error": null,
+            "incomplete_details": null,
+            "model": "moss/fastlane-1",
+            "instructions": "Reply with exactly: PONG",
+            "max_output_tokens": 64,
+            "metadata": {},
+            "parallel_tool_calls": true,
+            "previous_response_id": null,
+            "reasoning": {
+              "effort": null,
+              "summary": null
+            },
+            "store": false,
+            "temperature": 0,
+            "text": {
+              "format": {
+                "type": "text"
+              }
+            },
+            "tool_choice": "auto",
+            "tools": [],
+            "top_p": null,
+            "truncation": "disabled",
+            "user": null,
+            "output": [
+              {
+                "id": "msg_cc611184a2684aefb9a851658c413d49_0",
+                "type": "message",
+                "status": "completed",
+                "role": "assistant",
+                "content": [
+                  {
+                    "type": "output_text",
+                    "text": "PONG",
+                    "annotations": []
+                  }
+                ]
+              }
+            ],
+            "usage": {
+              "total_tokens": 121,
+              "input_tokens": 118,
+              "input_tokens_details": {
+                "cached_tokens": 0
+              },
+              "output_tokens": 3,
+              "output_tokens_details": {
+                "reasoning_tokens": 0
+              }
+            }
+          },
+          "start": 747691.009000333,
+          "started_utc": "2026-11-27T17:53:32.578421+00:00",
+          "ttft_ms": 755.2787919994444,
+          "connection_ms": 55.04666699562222,
+          "response_sse": "event: response.created\ndata: {\"type\": \"response.created\", \"sequence_number\": 0, \"response\": {\"id\": \"resp_cc611184a2684aefb9a851658c413d49\", \"object\": \"response\", \"created_at\": 1795802012, \"status\": \"in_progress\", \"error\": null, \"incomplete_details\": null, \"model\": \"moss/fastlane-1\", \"instructions\": \"Reply with exactly: PONG\", \"max_output_tokens\": 64, \"metadata\": {}, \"parallel_tool_calls\": true, \"previous_response_id\": null, \"reasoning\": {\"effort\": null, \"summary\": null}, \"store\": false, \"temperature\": 0, \"text\": {\"format\": {\"type\": \"text\"}}, \"tool_choice\": \"auto\", \"tools\": [], \"top_p\": null, \"truncation\": \"disabled\", \"user\": null, \"output\": [], \"usage\": null}}\n\nevent: response.in_progress\ndata: {\"type\": \"response.in_progress\", \"sequence_number\": 1, \"response\": {\"id\": \"resp_cc611184a2684aefb9a851658c413d49\", \"object\": \"response\", \"created_at\": 1795802012, \"status\": \"in_progress\", \"error\": null, \"incomplete_details\": null, \"model\": \"moss/fastlane-1\", \"instructions\": \"Reply with exactly: PONG\", \"max_output_tokens\": 64, \"metadata\": {}, \"parallel_tool_calls\": true, \"previous_response_id\": null, \"reasoning\": {\"effort\": null, \"summary\": null}, \"store\": false, \"temperature\": 0, \"text\": {\"format\": {\"type\": \"text\"}}, \"tool_choice\": \"auto\", \"tools\": [], \"top_p\": null, \"truncation\": \"disabled\", \"user\": null, \"output\": [], \"usage\": null}}\n\nevent: response.output_item.added\ndata: {\"type\": \"response.output_item.added\", \"sequence_number\": 2, \"output_index\": 0, \"item\": {\"id\": \"msg_cc611184a2684aefb9a851658c413d49_0\", \"type\": \"message\", \"status\": \"in_progress\", \"role\": \"assistant\", \"content\": []}}\n\nevent: response.content_part.added\ndata: {\"type\": \"response.content_part.added\", \"sequence_number\": 3, \"item_id\": \"msg_cc611184a2684aefb9a851658c413d49_0\", \"output_index\": 0, \"content_index\": 0, \"part\": {\"type\": \"output_text\", \"text\": \"\", \"annotations\": []}}\n\nevent: response.output_text.delta\ndata: {\"type\": \"response.output_text.delta\", \"sequence_number\": 4, \"item_id\": \"msg_cc611184a2684aefb9a851658c413d49_0\", \"output_index\": 0, \"content_index\": 0, \"delta\": \"P\"}\n\nevent: response.output_text.delta\ndata: {\"type\": \"response.output_text.delta\", \"sequence_number\": 5, \"item_id\": \"msg_cc611184a2684aefb9a851658c413d49_0\", \"output_index\": 0, \"content_index\": 0, \"delta\": \"ONG\"}\n\nevent: response.output_text.done\ndata: {\"type\": \"response.output_text.done\", \"sequence_number\": 6, \"item_id\": \"msg_cc611184a2684aefb9a851658c413d49_0\", \"output_index\": 0, \"content_index\": 0, \"text\": \"PONG\"}\n\nevent: response.content_part.done\ndata: {\"type\": \"response.content_part.done\", \"sequence_number\": 7, \"item_id\": \"msg_cc611184a2684aefb9a851658c413d49_0\", \"output_index\": 0, \"content_index\": 0, \"part\": {\"type\": \"output_text\", \"text\": \"PONG\", \"annotations\": []}}\n\nevent: response.output_item.done\ndata: {\"type\": \"response.output_item.done\", \"sequence_number\": 8, \"output_index\": 0, \"item\": {\"id\": \"msg_cc611184a2684aefb9a851658c413d49_0\", \"type\": \"message\", \"status\": \"completed\", \"role\": \"assistant\", \"content\": [{\"type\": \"output_text\", \"text\": \"PONG\", \"annotations\": []}]}}\n\nevent: response.completed\ndata: {\"type\": \"response.completed\", \"sequence_number\": 9, \"response\": {\"id\": \"resp_cc611184a2684aefb9a851658c413d49\", \"object\": \"response\", \"created_at\": 1795802012, \"status\": \"completed\", \"error\": null, \"incomplete_details\": null, \"model\": \"moss/fastlane-1\", \"instructions\": \"Reply with exactly: PONG\", \"max_output_tokens\": 64, \"metadata\": {}, \"parallel_tool_calls\": true, \"previous_response_id\": null, \"reasoning\": {\"effort\": null, \"summary\": null}, \"store\": false, \"temperature\": 0, \"text\": {\"format\": {\"type\": \"text\"}}, \"tool_choice\": \"auto\", \"tools\": [], \"top_p\": null, \"truncation\": \"disabled\", \"user\": null, \"output\": [{\"id\": \"msg_cc611184a2684aefb9a851658c413d49_0\", \"type\": \"message\", \"status\": \"completed\", \"role\": \"assistant\", \"content\": [{\"type\": \"output_text\", \"text\": \"PONG\", \"annotations\": []}]}], \"usage\": {\"total_tokens\": 121, \"input_tokens\": 118, \"input_tokens_details\": {\"cached_tokens\": 0}, \"output_tokens\": 3, \"output_tokens_details\": {\"reasoning_tokens\": 0}}}}\n",
+          "events": [
+            {
+              "type": "response.created",
+              "sequence_number": 0,
+              "response": {
+                "id": "resp_cc611184a2684aefb9a851658c413d49",
+                "object": "response",
+                "created_at": 1795802012,
+                "status": "in_progress",
+                "error": null,
+                "incomplete_details": null,
+                "model": "moss/fastlane-1",
+                "instructions": "Reply with exactly: PONG",
+                "max_output_tokens": 64,
+                "metadata": {},
+                "parallel_tool_calls": true,
+                "previous_response_id": null,
+                "reasoning": {
+                  "effort": null,
+                  "summary": null
+                },
+                "store": false,
+                "temperature": 0,
+                "text": {
+                  "format": {
+                    "type": "text"
+                  }
+                },
+                "tool_choice": "auto",
+                "tools": [],
+                "top_p": null,
+                "truncation": "disabled",
+                "user": null,
+                "output": [],
+                "usage": null
+              }
+            },
+            {
+              "type": "response.in_progress",
+              "sequence_number": 1,
+              "response": {
+                "id": "resp_cc611184a2684aefb9a851658c413d49",
+                "object": "response",
+                "created_at": 1795802012,
+                "status": "in_progress",
+                "error": null,
+                "incomplete_details": null,
+                "model": "moss/fastlane-1",
+                "instructions": "Reply with exactly: PONG",
+                "max_output_tokens": 64,
+                "metadata": {},
+                "parallel_tool_calls": true,
+                "previous_response_id": null,
+                "reasoning": {
+                  "effort": null,
+                  "summary": null
+                },
+                "store": false,
+                "temperature": 0,
+                "text": {
+                  "format": {
+                    "type": "text"
+                  }
+                },
+                "tool_choice": "auto",
+                "tools": [],
+                "top_p": null,
+                "truncation": "disabled",
+                "user": null,
+                "output": [],
+                "usage": null
+              }
+            },
+            {
+              "type": "response.output_item.added",
+              "sequence_number": 2,
+              "output_index": 0,
+              "item": {
+                "id": "msg_cc611184a2684aefb9a851658c413d49_0",
+                "type": "message",
+                "status": "in_progress",
+                "role": "assistant",
+                "content": []
+              }
+            },
+            {
+              "type": "response.content_part.added",
+              "sequence_number": 3,
+              "item_id": "msg_cc611184a2684aefb9a851658c413d49_0",
+              "output_index": 0,
+              "content_index": 0,
+              "part": {
+                "type": "output_text",
+                "text": "",
+                "annotations": []
+              }
+            },
+            {
+              "type": "response.output_text.delta",
+              "sequence_number": 4,
+              "item_id": "msg_cc611184a2684aefb9a851658c413d49_0",
+              "output_index": 0,
+              "content_index": 0,
+              "delta": "P"
+            },
+            {
+              "type": "response.output_text.delta",
+              "sequence_number": 5,
+              "item_id": "msg_cc611184a2684aefb9a851658c413d49_0",
+              "output_index": 0,
+              "content_index": 0,
+              "delta": "ONG"
+            },
+            {
+              "type": "response.output_text.done",
+              "sequence_number": 6,
+              "item_id": "msg_cc611184a2684aefb9a851658c413d49_0",
+              "output_index": 0,
+              "content_index": 0,
+              "text": "PONG"
+            },
+            {
+              "type": "response.content_part.done",
+              "sequence_number": 7,
+              "item_id": "msg_cc611184a2684aefb9a851658c413d49_0",
+              "output_index": 0,
+              "content_index": 0,
+              "part": {
+                "type": "output_text",
+                "text": "PONG",
+                "annotations": []
+              }
+            },
+            {
+              "type": "response.output_item.done",
+              "sequence_number": 8,
+              "output_index": 0,
+              "item": {
+                "id": "msg_cc611184a2684aefb9a851658c413d49_0",
+                "type": "message",
+                "status": "completed",
+                "role": "assistant",
+                "content": [
+                  {
+                    "type": "output_text",
+                    "text": "PONG",
+                    "annotations": []
+                  }
+                ]
+              }
+            },
+            {
+              "type": "response.completed",
+              "sequence_number": 9,
+              "response": {
+                "id": "resp_cc611184a2684aefb9a851658c413d49",
+                "object": "response",
+                "created_at": 1795802012,
+                "status": "completed",
+                "error": null,
+                "incomplete_details": null,
+                "model": "moss/fastlane-1",
+                "instructions": "Reply with exactly: PONG",
+                "max_output_tokens": 64,
+                "metadata": {},
+                "parallel_tool_calls": true,
+                "previous_response_id": null,
+                "reasoning": {
+                  "effort": null,
+                  "summary": null
+                },
+                "store": false,
+                "temperature": 0,
+                "text": {
+                  "format": {
+                    "type": "text"
+                  }
+                },
+                "tool_choice": "auto",
+                "tools": [],
+                "top_p": null,
+                "truncation": "disabled",
+                "user": null,
+                "output": [
+                  {
+                    "id": "msg_cc611184a2684aefb9a851658c413d49_0",
+                    "type": "message",
+                    "status": "completed",
+                    "role": "assistant",
+                    "content": [
+                      {
+                        "type": "output_text",
+                        "text": "PONG",
+                        "annotations": []
+                      }
+                    ]
+                  }
+                ],
+                "usage": {
+                  "total_tokens": 121,
+                  "input_tokens": 118,
+                  "input_tokens_details": {
+                    "cached_tokens": 0
+                  },
+                  "output_tokens": 3,
+                  "output_tokens_details": {
+                    "reasoning_tokens": 0
+                  }
+                }
+              }
+            }
+          ],
+          "sse_errors": [],
+          "delta_text": "PONG",
+          "end": 747691.764724583,
+          "elapsed_ms": 755.7242499897256,
+          "name": "stream_events",
+          "attempt_reason": "initial",
+          "model": "moss/fastlane-1",
+          "request": {
+            "method": "POST",
+            "headers": {
+              "Content-Type": "application/json",
+              "X-Moss-System-Prompt": "off",
+              "X-Moss-Retrieve": "off",
+              "X-Moss-Cache": "off",
+              "Authorization": "[REDACTED]"
+            },
+            "body": {
+              "model": "moss/fastlane-1",
+              "instructions": "Reply with exactly: PONG",
+              "input": "hello",
+              "max_output_tokens": 64,
+              "stream": true,
+              "temperature": 0
+            },
+            "wire": "json",
+            "path": "/v1/responses"
+          },
+          "credential_echo": "[REDACTED]",
+          "usage": {
+            "total_tokens": 121,
+            "input_tokens": 118,
+            "input_tokens_details": {
+              "cached_tokens": 0
+            },
+            "output_tokens": 3,
+            "output_tokens_details": {
+              "reasoning_tokens": 0
+            }
+          },
+          "raw_text": "PONG",
+          "reply_cache_hit": false,
+          "retrievals": 0,
+          "retrieval_cost_usd": 0.0,
+          "computed_cost_usd": 3.475e-05,
+          "request_id_ok": true,
+          "overlap_error": false
+        }
+      ]
+    },
+    {
+      "status": "PASS",
+      "notes": [],
+      "attempts": [
+        {
+          "http_status": 200,
+          "headers": {
+            "content-type": "text/event-stream; charset=utf-8",
+            "date": "Fri, 27 Nov 2026 17:53:33 GMT",
+            "server": "uvicorn",
+            "vary": "Origin, Origin",
+            "via": "1.1 Caddy,1.1 Caddy,1.1 Caddy, 1.1 google",
+            "x-envoy-upstream-service-time": "273",
+            "x-moss-box": "gh014",
+            "x-moss-request-id": "aa0f38d03a07483084b14cd06fdc3854",
+            "x-moss-retrieve-ms": "0.0",
+            "x-ratelimit-limit-requests": "120",
+            "x-ratelimit-limit-tokens": "600000",
+            "x-ratelimit-remaining-requests": "9",
+            "x-ratelimit-remaining-tokens": "599888",
+            "x-ratelimit-reset-requests": "1s",
+            "x-ratelimit-reset-tokens": "1s",
+            "alt-svc": "clear",
+            "transfer-encoding": "chunked"
+          },
+          "response": {
+            "id": "resp_aa0f38d03a07483084b14cd06fdc3854",
+            "object": "response",
+            "created_at": 1795802013,
+            "status": "completed",
+            "error": null,
+            "incomplete_details": null,
+            "model": "moss/fastlane-1",
+            "instructions": "Reply with exactly: PONG",
+            "max_output_tokens": 64,
+            "metadata": {},
+            "parallel_tool_calls": true,
+            "previous_response_id": null,
+            "reasoning": {
+              "effort": null,
+              "summary": null
+            },
+            "store": false,
+            "temperature": 0,
+            "text": {
+              "format": {
+                "type": "text"
+              }
+            },
+            "tool_choice": "auto",
+            "tools": [],
+            "top_p": null,
+            "truncation": "disabled",
+            "user": null,
+            "output": [
+              {
+                "id": "msg_aa0f38d03a07483084b14cd06fdc3854_0",
+                "type": "message",
+                "status": "completed",
+                "role": "assistant",
+                "content": [
+                  {
+                    "type": "output_text",
+                    "text": "PONG",
+                    "annotations": []
+                  }
+                ]
+              }
+            ],
+            "usage": {
+              "total_tokens": 121,
+              "input_tokens": 118,
+              "input_tokens_details": {
+                "cached_tokens": 0
+              },
+              "output_tokens": 3,
+              "output_tokens_details": {
+                "reasoning_tokens": 0
+              }
+            }
+          },
+          "start": 747691.773286875,
+          "started_utc": "2026-11-27T17:53:33.342699+00:00",
+          "ttft_ms": 1042.577833053656,
+          "connection_ms": 34.969332977198064,
+          "response_sse": "event: response.created\ndata: {\"type\": \"response.created\", \"sequence_number\": 0, \"response\": {\"id\": \"resp_aa0f38d03a07483084b14cd06fdc3854\", \"object\": \"response\", \"created_at\": 1795802013, \"status\": \"in_progress\", \"error\": null, \"incomplete_details\": null, \"model\": \"moss/fastlane-1\", \"instructions\": \"Reply with exactly: PONG\", \"max_output_tokens\": 64, \"metadata\": {}, \"parallel_tool_calls\": true, \"previous_response_id\": null, \"reasoning\": {\"effort\": null, \"summary\": null}, \"store\": false, \"temperature\": 0, \"text\": {\"format\": {\"type\": \"text\"}}, \"tool_choice\": \"auto\", \"tools\": [], \"top_p\": null, \"truncation\": \"disabled\", \"user\": null, \"output\": [], \"usage\": null}}\n\nevent: response.in_progress\ndata: {\"type\": \"response.in_progress\", \"sequence_number\": 1, \"response\": {\"id\": \"resp_aa0f38d03a07483084b14cd06fdc3854\", \"object\": \"response\", \"created_at\": 1795802013, \"status\": \"in_progress\", \"error\": null, \"incomplete_details\": null, \"model\": \"moss/fastlane-1\", \"instructions\": \"Reply with exactly: PONG\", \"max_output_tokens\": 64, \"metadata\": {}, \"parallel_tool_calls\": true, \"previous_response_id\": null, \"reasoning\": {\"effort\": null, \"summary\": null}, \"store\": false, \"temperature\": 0, \"text\": {\"format\": {\"type\": \"text\"}}, \"tool_choice\": \"auto\", \"tools\": [], \"top_p\": null, \"truncation\": \"disabled\", \"user\": null, \"output\": [], \"usage\": null}}\n\nevent: response.output_item.added\ndata: {\"type\": \"response.output_item.added\", \"sequence_number\": 2, \"output_index\": 0, \"item\": {\"id\": \"msg_aa0f38d03a07483084b14cd06fdc3854_0\", \"type\": \"message\", \"status\": \"in_progress\", \"role\": \"assistant\", \"content\": []}}\n\nevent: response.content_part.added\ndata: {\"type\": \"response.content_part.added\", \"sequence_number\": 3, \"item_id\": \"msg_aa0f38d03a07483084b14cd06fdc3854_0\", \"output_index\": 0, \"content_index\": 0, \"part\": {\"type\": \"output_text\", \"text\": \"\", \"annotations\": []}}\n\nevent: response.output_text.delta\ndata: {\"type\": \"response.output_text.delta\", \"sequence_number\": 4, \"item_id\": \"msg_aa0f38d03a07483084b14cd06fdc3854_0\", \"output_index\": 0, \"content_index\": 0, \"delta\": \"P\"}\n\nevent: response.output_text.delta\ndata: {\"type\": \"response.output_text.delta\", \"sequence_number\": 5, \"item_id\": \"msg_aa0f38d03a07483084b14cd06fdc3854_0\", \"output_index\": 0, \"content_index\": 0, \"delta\": \"ONG\"}\n\nevent: response.output_text.done\ndata: {\"type\": \"response.output_text.done\", \"sequence_number\": 6, \"item_id\": \"msg_aa0f38d03a07483084b14cd06fdc3854_0\", \"output_index\": 0, \"content_index\": 0, \"text\": \"PONG\"}\n\nevent: response.content_part.done\ndata: {\"type\": \"response.content_part.done\", \"sequence_number\": 7, \"item_id\": \"msg_aa0f38d03a07483084b14cd06fdc3854_0\", \"output_index\": 0, \"content_index\": 0, \"part\": {\"type\": \"output_text\", \"text\": \"PONG\", \"annotations\": []}}\n\nevent: response.output_item.done\ndata: {\"type\": \"response.output_item.done\", \"sequence_number\": 8, \"output_index\": 0, \"item\": {\"id\": \"msg_aa0f38d03a07483084b14cd06fdc3854_0\", \"type\": \"message\", \"status\": \"completed\", \"role\": \"assistant\", \"content\": [{\"type\": \"output_text\", \"text\": \"PONG\", \"annotations\": []}]}}\n\nevent: response.completed\ndata: {\"type\": \"response.completed\", \"sequence_number\": 9, \"response\": {\"id\": \"resp_aa0f38d03a07483084b14cd06fdc3854\", \"object\": \"response\", \"created_at\": 1795802013, \"status\": \"completed\", \"error\": null, \"incomplete_details\": null, \"model\": \"moss/fastlane-1\", \"instructions\": \"Reply with exactly: PONG\", \"max_output_tokens\": 64, \"metadata\": {}, \"parallel_tool_calls\": true, \"previous_response_id\": null, \"reasoning\": {\"effort\": null, \"summary\": null}, \"store\": false, \"temperature\": 0, \"text\": {\"format\": {\"type\": \"text\"}}, \"tool_choice\": \"auto\", \"tools\": [], \"top_p\": null, \"truncation\": \"disabled\", \"user\": null, \"output\": [{\"id\": \"msg_aa0f38d03a07483084b14cd06fdc3854_0\", \"type\": \"message\", \"status\": \"completed\", \"role\": \"assistant\", \"content\": [{\"type\": \"output_text\", \"text\": \"PONG\", \"annotations\": []}]}], \"usage\": {\"total_tokens\": 121, \"input_tokens\": 118, \"input_tokens_details\": {\"cached_tokens\": 0}, \"output_tokens\": 3, \"output_tokens_details\": {\"reasoning_tokens\": 0}}}}\n",
+          "events": [
+            {
+              "type": "response.created",
+              "sequence_number": 0,
+              "response": {
+                "id": "resp_aa0f38d03a07483084b14cd06fdc3854",
+                "object": "response",
+                "created_at": 1795802013,
+                "status": "in_progress",
+                "error": null,
+                "incomplete_details": null,
+                "model": "moss/fastlane-1",
+                "instructions": "Reply with exactly: PONG",
+                "max_output_tokens": 64,
+                "metadata": {},
+                "parallel_tool_calls": true,
+                "previous_response_id": null,
+                "reasoning": {
+                  "effort": null,
+                  "summary": null
+                },
+                "store": false,
+                "temperature": 0,
+                "text": {
+                  "format": {
+                    "type": "text"
+                  }
+                },
+                "tool_choice": "auto",
+                "tools": [],
+                "top_p": null,
+                "truncation": "disabled",
+                "user": null,
+                "output": [],
+                "usage": null
+              }
+            },
+            {
+              "type": "response.in_progress",
+              "sequence_number": 1,
+              "response": {
+                "id": "resp_aa0f38d03a07483084b14cd06fdc3854",
+                "object": "response",
+                "created_at": 1795802013,
+                "status": "in_progress",
+                "error": null,
+                "incomplete_details": null,
+                "model": "moss/fastlane-1",
+                "instructions": "Reply with exactly: PONG",
+                "max_output_tokens": 64,
+                "metadata": {},
+                "parallel_tool_calls": true,
+                "previous_response_id": null,
+                "reasoning": {
+                  "effort": null,
+                  "summary": null
+                },
+                "store": false,
+                "temperature": 0,
+                "text": {
+                  "format": {
+                    "type": "text"
+                  }
+                },
+                "tool_choice": "auto",
+                "tools": [],
+                "top_p": null,
+                "truncation": "disabled",
+                "user": null,
+                "output": [],
+                "usage": null
+              }
+            },
+            {
+              "type": "response.output_item.added",
+              "sequence_number": 2,
+              "output_index": 0,
+              "item": {
+                "id": "msg_aa0f38d03a07483084b14cd06fdc3854_0",
+                "type": "message",
+                "status": "in_progress",
+                "role": "assistant",
+                "content": []
+              }
+            },
+            {
+              "type": "response.content_part.added",
+              "sequence_number": 3,
+              "item_id": "msg_aa0f38d03a07483084b14cd06fdc3854_0",
+              "output_index": 0,
+              "content_index": 0,
+              "part": {
+                "type": "output_text",
+                "text": "",
+                "annotations": []
+              }
+            },
+            {
+              "type": "response.output_text.delta",
+              "sequence_number": 4,
+              "item_id": "msg_aa0f38d03a07483084b14cd06fdc3854_0",
+              "output_index": 0,
+              "content_index": 0,
+              "delta": "P"
+            },
+            {
+              "type": "response.output_text.delta",
+              "sequence_number": 5,
+              "item_id": "msg_aa0f38d03a07483084b14cd06fdc3854_0",
+              "output_index": 0,
+              "content_index": 0,
+              "delta": "ONG"
+            },
+            {
+              "type": "response.output_text.done",
+              "sequence_number": 6,
+              "item_id": "msg_aa0f38d03a07483084b14cd06fdc3854_0",
+              "output_index": 0,
+              "content_index": 0,
+              "text": "PONG"
+            },
+            {
+              "type": "response.content_part.done",
+              "sequence_number": 7,
+              "item_id": "msg_aa0f38d03a07483084b14cd06fdc3854_0",
+              "output_index": 0,
+              "content_index": 0,
+              "part": {
+                "type": "output_text",
+                "text": "PONG",
+                "annotations": []
+              }
+            },
+            {
+              "type": "response.output_item.done",
+              "sequence_number": 8,
+              "output_index": 0,
+              "item": {
+                "id": "msg_aa0f38d03a07483084b14cd06fdc3854_0",
+                "type": "message",
+                "status": "completed",
+                "role": "assistant",
+                "content": [
+                  {
+                    "type": "output_text",
+                    "text": "PONG",
+                    "annotations": []
+                  }
+                ]
+              }
+            },
+            {
+              "type": "response.completed",
+              "sequence_number": 9,
+              "response": {
+                "id": "resp_aa0f38d03a07483084b14cd06fdc3854",
+                "object": "response",
+                "created_at": 1795802013,
+                "status": "completed",
+                "error": null,
+                "incomplete_details": null,
+                "model": "moss/fastlane-1",
+                "instructions": "Reply with exactly: PONG",
+                "max_output_tokens": 64,
+                "metadata": {},
+                "parallel_tool_calls": true,
+                "previous_response_id": null,
+                "reasoning": {
+                  "effort": null,
+                  "summary": null
+                },
+                "store": false,
+                "temperature": 0,
+                "text": {
+                  "format": {
+                    "type": "text"
+                  }
+                },
+                "tool_choice": "auto",
+                "tools": [],
+                "top_p": null,
+                "truncation": "disabled",
+                "user": null,
+                "output": [
+                  {
+                    "id": "msg_aa0f38d03a07483084b14cd06fdc3854_0",
+                    "type": "message",
+                    "status": "completed",
+                    "role": "assistant",
+                    "content": [
+                      {
+                        "type": "output_text",
+                        "text": "PONG",
+                        "annotations": []
+                      }
+                    ]
+                  }
+                ],
+                "usage": {
+                  "total_tokens": 121,
+                  "input_tokens": 118,
+                  "input_tokens_details": {
+                    "cached_tokens": 0
+                  },
+                  "output_tokens": 3,
+                  "output_tokens_details": {
+                    "reasoning_tokens": 0
+                  }
+                }
+              }
+            }
+          ],
+          "sse_errors": [],
+          "delta_text": "PONG",
+          "end": 747692.816734541,
+          "elapsed_ms": 1043.447665986605,
+          "name": "stream_events",
+          "attempt_reason": "initial",
+          "model": "moss/fastlane-1",
+          "request": {
+            "method": "POST",
+            "headers": {
+              "Content-Type": "application/json",
+              "X-Moss-System-Prompt": "off",
+              "X-Moss-Retrieve": "off",
+              "X-Moss-Cache": "off",
+              "Authorization": "[REDACTED]"
+            },
+            "body": {
+              "model": "moss/fastlane-1",
+              "instructions": "Reply with exactly: PONG",
+              "input": "hello",
+              "max_output_tokens": 64,
+              "stream": true,
+              "temperature": 0
+            },
+            "wire": "json",
+            "path": "/v1/responses"
+          },
+          "credential_echo": "[REDACTED]",
+          "usage": {
+            "total_tokens": 121,
+            "input_tokens": 118,
+            "input_tokens_details": {
+              "cached_tokens": 0
+            },
+            "output_tokens": 3,
+            "output_tokens_details": {
+              "reasoning_tokens": 0
+            }
+          },
+          "raw_text": "PONG",
+          "reply_cache_hit": false,
+          "retrievals": 0,
+          "retrieval_cost_usd": 0.0,
+          "computed_cost_usd": 3.475e-05,
+          "request_id_ok": true,
+          "overlap_error": false
+        }
+      ]
+    },
+    {
+      "status": "PASS",
+      "notes": [],
+      "attempts": [
+        {
+          "http_status": 200,
+          "headers": {
+            "content-type": "text/event-stream; charset=utf-8",
+            "date": "Fri, 27 Nov 2026 17:53:34 GMT",
+            "server": "uvicorn",
+            "vary": "Origin, Origin",
+            "via": "1.1 Caddy,1.1 Caddy,1.1 Caddy, 1.1 google",
+            "x-envoy-upstream-service-time": "272",
+            "x-moss-box": "gh014",
+            "x-moss-request-id": "c2b6d9062b884e1195c9b8b32351fbb3",
+            "x-moss-retrieve-ms": "0.0",
+            "x-ratelimit-limit-requests": "120",
+            "x-ratelimit-limit-tokens": "600000",
+            "x-ratelimit-remaining-requests": "9",
+            "x-ratelimit-remaining-tokens": "599888",
+            "x-ratelimit-reset-requests": "1s",
+            "x-ratelimit-reset-tokens": "1s",
+            "alt-svc": "clear",
+            "transfer-encoding": "chunked"
+          },
+          "response": {
+            "id": "resp_c2b6d9062b884e1195c9b8b32351fbb3",
+            "object": "response",
+            "created_at": 1795802014,
+            "status": "completed",
+            "error": null,
+            "incomplete_details": null,
+            "model": "moss/fastlane-1",
+            "instructions": "Reply with exactly: PONG",
+            "max_output_tokens": 64,
+            "metadata": {},
+            "parallel_tool_calls": true,
+            "previous_response_id": null,
+            "reasoning": {
+              "effort": null,
+              "summary": null
+            },
+            "store": false,
+            "temperature": 0,
+            "text": {
+              "format": {
+                "type": "text"
+              }
+            },
+            "tool_choice": "auto",
+            "tools": [],
+            "top_p": null,
+            "truncation": "disabled",
+            "user": null,
+            "output": [
+              {
+                "id": "msg_c2b6d9062b884e1195c9b8b32351fbb3_0",
+                "type": "message",
+                "status": "completed",
+                "role": "assistant",
+                "content": [
+                  {
+                    "type": "output_text",
+                    "text": "PONG",
+                    "annotations": []
+                  }
+                ]
+              }
+            ],
+            "usage": {
+              "total_tokens": 121,
+              "input_tokens": 118,
+              "input_tokens_details": {
+                "cached_tokens": 0
+              },
+              "output_tokens": 3,
+              "output_tokens_details": {
+                "reasoning_tokens": 0
+              }
+            }
+          },
+          "start": 747692.825202791,
+          "started_utc": "2026-11-27T17:53:34.394604+00:00",
+          "ttft_ms": 636.0567919909954,
+          "connection_ms": 46.938000014051795,
+          "response_sse": "event: response.created\ndata: {\"type\": \"response.created\", \"sequence_number\": 0, \"response\": {\"id\": \"resp_c2b6d9062b884e1195c9b8b32351fbb3\", \"object\": \"response\", \"created_at\": 1795802014, \"status\": \"in_progress\", \"error\": null, \"incomplete_details\": null, \"model\": \"moss/fastlane-1\", \"instructions\": \"Reply with exactly: PONG\", \"max_output_tokens\": 64, \"metadata\": {}, \"parallel_tool_calls\": true, \"previous_response_id\": null, \"reasoning\": {\"effort\": null, \"summary\": null}, \"store\": false, \"temperature\": 0, \"text\": {\"format\": {\"type\": \"text\"}}, \"tool_choice\": \"auto\", \"tools\": [], \"top_p\": null, \"truncation\": \"disabled\", \"user\": null, \"output\": [], \"usage\": null}}\n\nevent: response.in_progress\ndata: {\"type\": \"response.in_progress\", \"sequence_number\": 1, \"response\": {\"id\": \"resp_c2b6d9062b884e1195c9b8b32351fbb3\", \"object\": \"response\", \"created_at\": 1795802014, \"status\": \"in_progress\", \"error\": null, \"incomplete_details\": null, \"model\": \"moss/fastlane-1\", \"instructions\": \"Reply with exactly: PONG\", \"max_output_tokens\": 64, \"metadata\": {}, \"parallel_tool_calls\": true, \"previous_response_id\": null, \"reasoning\": {\"effort\": null, \"summary\": null}, \"store\": false, \"temperature\": 0, \"text\": {\"format\": {\"type\": \"text\"}}, \"tool_choice\": \"auto\", \"tools\": [], \"top_p\": null, \"truncation\": \"disabled\", \"user\": null, \"output\": [], \"usage\": null}}\n\nevent: response.output_item.added\ndata: {\"type\": \"response.output_item.added\", \"sequence_number\": 2, \"output_index\": 0, \"item\": {\"id\": \"msg_c2b6d9062b884e1195c9b8b32351fbb3_0\", \"type\": \"message\", \"status\": \"in_progress\", \"role\": \"assistant\", \"content\": []}}\n\nevent: response.content_part.added\ndata: {\"type\": \"response.content_part.added\", \"sequence_number\": 3, \"item_id\": \"msg_c2b6d9062b884e1195c9b8b32351fbb3_0\", \"output_index\": 0, \"content_index\": 0, \"part\": {\"type\": \"output_text\", \"text\": \"\", \"annotations\": []}}\n\nevent: response.output_text.delta\ndata: {\"type\": \"response.output_text.delta\", \"sequence_number\": 4, \"item_id\": \"msg_c2b6d9062b884e1195c9b8b32351fbb3_0\", \"output_index\": 0, \"content_index\": 0, \"delta\": \"P\"}\n\nevent: response.output_text.delta\ndata: {\"type\": \"response.output_text.delta\", \"sequence_number\": 5, \"item_id\": \"msg_c2b6d9062b884e1195c9b8b32351fbb3_0\", \"output_index\": 0, \"content_index\": 0, \"delta\": \"ONG\"}\n\nevent: response.output_text.done\ndata: {\"type\": \"response.output_text.done\", \"sequence_number\": 6, \"item_id\": \"msg_c2b6d9062b884e1195c9b8b32351fbb3_0\", \"output_index\": 0, \"content_index\": 0, \"text\": \"PONG\"}\n\nevent: response.content_part.done\ndata: {\"type\": \"response.content_part.done\", \"sequence_number\": 7, \"item_id\": \"msg_c2b6d9062b884e1195c9b8b32351fbb3_0\", \"output_index\": 0, \"content_index\": 0, \"part\": {\"type\": \"output_text\", \"text\": \"PONG\", \"annotations\": []}}\n\nevent: response.output_item.done\ndata: {\"type\": \"response.output_item.done\", \"sequence_number\": 8, \"output_index\": 0, \"item\": {\"id\": \"msg_c2b6d9062b884e1195c9b8b32351fbb3_0\", \"type\": \"message\", \"status\": \"completed\", \"role\": \"assistant\", \"content\": [{\"type\": \"output_text\", \"text\": \"PONG\", \"annotations\": []}]}}\n\nevent: response.completed\ndata: {\"type\": \"response.completed\", \"sequence_number\": 9, \"response\": {\"id\": \"resp_c2b6d9062b884e1195c9b8b32351fbb3\", \"object\": \"response\", \"created_at\": 1795802014, \"status\": \"completed\", \"error\": null, \"incomplete_details\": null, \"model\": \"moss/fastlane-1\", \"instructions\": \"Reply with exactly: PONG\", \"max_output_tokens\": 64, \"metadata\": {}, \"parallel_tool_calls\": true, \"previous_response_id\": null, \"reasoning\": {\"effort\": null, \"summary\": null}, \"store\": false, \"temperature\": 0, \"text\": {\"format\": {\"type\": \"text\"}}, \"tool_choice\": \"auto\", \"tools\": [], \"top_p\": null, \"truncation\": \"disabled\", \"user\": null, \"output\": [{\"id\": \"msg_c2b6d9062b884e1195c9b8b32351fbb3_0\", \"type\": \"message\", \"status\": \"completed\", \"role\": \"assistant\", \"content\": [{\"type\": \"output_text\", \"text\": \"PONG\", \"annotations\": []}]}], \"usage\": {\"total_tokens\": 121, \"input_tokens\": 118, \"input_tokens_details\": {\"cached_tokens\": 0}, \"output_tokens\": 3, \"output_tokens_details\": {\"reasoning_tokens\": 0}}}}\n",
+          "events": [
+            {
+              "type": "response.created",
+              "sequence_number": 0,
+              "response": {
+                "id": "resp_c2b6d9062b884e1195c9b8b32351fbb3",
+                "object": "response",
+                "created_at": 1795802014,
+                "status": "in_progress",
+                "error": null,
+                "incomplete_details": null,
+                "model": "moss/fastlane-1",
+                "instructions": "Reply with exactly: PONG",
+                "max_output_tokens": 64,
+                "metadata": {},
+                "parallel_tool_calls": true,
+                "previous_response_id": null,
+                "reasoning": {
+                  "effort": null,
+                  "summary": null
+                },
+                "store": false,
+                "temperature": 0,
+                "text": {
+                  "format": {
+                    "type": "text"
+                  }
+                },
+                "tool_choice": "auto",
+                "tools": [],
+                "top_p": null,
+                "truncation": "disabled",
+                "user": null,
+                "output": [],
+                "usage": null
+              }
+            },
+            {
+              "type": "response.in_progress",
+              "sequence_number": 1,
+              "response": {
+                "id": "resp_c2b6d9062b884e1195c9b8b32351fbb3",
+                "object": "response",
+                "created_at": 1795802014,
+                "status": "in_progress",
+                "error": null,
+                "incomplete_details": null,
+                "model": "moss/fastlane-1",
+                "instructions": "Reply with exactly: PONG",
+                "max_output_tokens": 64,
+                "metadata": {},
+                "parallel_tool_calls": true,
+                "previous_response_id": null,
+                "reasoning": {
+                  "effort": null,
+                  "summary": null
+                },
+                "store": false,
+                "temperature": 0,
+                "text": {
+                  "format": {
+                    "type": "text"
+                  }
+                },
+                "tool_choice": "auto",
+                "tools": [],
+                "top_p": null,
+                "truncation": "disabled",
+                "user": null,
+                "output": [],
+                "usage": null
+              }
+            },
+            {
+              "type": "response.output_item.added",
+              "sequence_number": 2,
+              "output_index": 0,
+              "item": {
+                "id": "msg_c2b6d9062b884e1195c9b8b32351fbb3_0",
+                "type": "message",
+                "status": "in_progress",
+                "role": "assistant",
+                "content": []
+              }
+            },
+            {
+              "type": "response.content_part.added",
+              "sequence_number": 3,
+              "item_id": "msg_c2b6d9062b884e1195c9b8b32351fbb3_0",
+              "output_index": 0,
+              "content_index": 0,
+              "part": {
+                "type": "output_text",
+                "text": "",
+                "annotations": []
+              }
+            },
+            {
+              "type": "response.output_text.delta",
+              "sequence_number": 4,
+              "item_id": "msg_c2b6d9062b884e1195c9b8b32351fbb3_0",
+              "output_index": 0,
+              "content_index": 0,
+              "delta": "P"
+            },
+            {
+              "type": "response.output_text.delta",
+              "sequence_number": 5,
+              "item_id": "msg_c2b6d9062b884e1195c9b8b32351fbb3_0",
+              "output_index": 0,
+              "content_index": 0,
+              "delta": "ONG"
+            },
+            {
+              "type": "response.output_text.done",
+              "sequence_number": 6,
+              "item_id": "msg_c2b6d9062b884e1195c9b8b32351fbb3_0",
+              "output_index": 0,
+              "content_index": 0,
+              "text": "PONG"
+            },
+            {
+              "type": "response.content_part.done",
+              "sequence_number": 7,
+              "item_id": "msg_c2b6d9062b884e1195c9b8b32351fbb3_0",
+              "output_index": 0,
+              "content_index": 0,
+              "part": {
+                "type": "output_text",
+                "text": "PONG",
+                "annotations": []
+              }
+            },
+            {
+              "type": "response.output_item.done",
+              "sequence_number": 8,
+              "output_index": 0,
+              "item": {
+                "id": "msg_c2b6d9062b884e1195c9b8b32351fbb3_0",
+                "type": "message",
+                "status": "completed",
+                "role": "assistant",
+                "content": [
+                  {
+                    "type": "output_text",
+                    "text": "PONG",
+                    "annotations": []
+                  }
+                ]
+              }
+            },
+            {
+              "type": "response.completed",
+              "sequence_number": 9,
+              "response": {
+                "id": "resp_c2b6d9062b884e1195c9b8b32351fbb3",
+                "object": "response",
+                "created_at": 1795802014,
+                "status": "completed",
+                "error": null,
+                "incomplete_details": null,
+                "model": "moss/fastlane-1",
+                "instructions": "Reply with exactly: PONG",
+                "max_output_tokens": 64,
+                "metadata": {},
+                "parallel_tool_calls": true,
+                "previous_response_id": null,
+                "reasoning": {
+                  "effort": null,
+                  "summary": null
+                },
+                "store": false,
+                "temperature": 0,
+                "text": {
+                  "format": {
+                    "type": "text"
+                  }
+                },
+                "tool_choice": "auto",
+                "tools": [],
+                "top_p": null,
+                "truncation": "disabled",
+                "user": null,
+                "output": [
+                  {
+                    "id": "msg_c2b6d9062b884e1195c9b8b32351fbb3_0",
+                    "type": "message",
+                    "status": "completed",
+                    "role": "assistant",
+                    "content": [
+                      {
+                        "type": "output_text",
+                        "text": "PONG",
+                        "annotations": []
+                      }
+                    ]
+                  }
+                ],
+                "usage": {
+                  "total_tokens": 121,
+                  "input_tokens": 118,
+                  "input_tokens_details": {
+                    "cached_tokens": 0
+                  },
+                  "output_tokens": 3,
+                  "output_tokens_details": {
+                    "reasoning_tokens": 0
+                  }
+                }
+              }
+            }
+          ],
+          "sse_errors": [],
+          "delta_text": "PONG",
+          "end": 747693.462002166,
+          "elapsed_ms": 636.7993749445304,
+          "name": "stream_events",
+          "attempt_reason": "initial",
+          "model": "moss/fastlane-1",
+          "request": {
+            "method": "POST",
+            "headers": {
+              "Content-Type": "application/json",
+              "X-Moss-System-Prompt": "off",
+              "X-Moss-Retrieve": "off",
+              "X-Moss-Cache": "off",
+              "Authorization": "[REDACTED]"
+            },
+            "body": {
+              "model": "moss/fastlane-1",
+              "instructions": "Reply with exactly: PONG",
+              "input": "hello",
+              "max_output_tokens": 64,
+              "stream": true,
+              "temperature": 0
+            },
+            "wire": "json",
+            "path": "/v1/responses"
+          },
+          "credential_echo": "[REDACTED]",
+          "usage": {
+            "total_tokens": 121,
+            "input_tokens": 118,
+            "input_tokens_details": {
+              "cached_tokens": 0
+            },
+            "output_tokens": 3,
+            "output_tokens_details": {
+              "reasoning_tokens": 0
+            }
+          },
+          "raw_text": "PONG",
+          "reply_cache_hit": false,
+          "retrievals": 0,
+          "retrieval_cost_usd": 0.0,
+          "computed_cost_usd": 3.475e-05,
+          "request_id_ok": true,
+          "overlap_error": false
+        }
+      ]
+    }
+  ],
+  "notes": [],
+  "known_cost_usd": 0.00010424999999999999,
+  "unknown_cost_attempts": 0
+}

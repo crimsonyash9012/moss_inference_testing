@@ -1,0 +1,20 @@
+﻿{
+    "case":  "invalid_environment",
+    "utc":  "2026-11-25T19:00:03.5556893Z",
+    "method":  "POST",
+    "route":  "/tasks",
+    "request":  {
+                    "environment":  {
+                                        "type":  "invalid-work-sample"
+                                    },
+                    "model":  "moss-fast",
+                    "goal":  "Read the heading on https://example.com and report it.",
+                    "limits":  {
+                                   "max_runtime_seconds":  60,
+                                   "max_cost_usd":  0.05
+                               }
+                },
+    "status":  400,
+    "response":  "",
+    "elapsed_ms":  1032.01
+}

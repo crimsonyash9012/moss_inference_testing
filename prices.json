@@ -1,0 +1,119 @@
+{
+  "as_of": "2026-11-26",
+  "source": "https://portal.usemoss.dev/dashboard/inference/models",
+  "unit": "USD per million tokens",
+  "retrieval_usd": 0.0005,
+  "vendor_cache_write_margin": 1.25,
+  "models": {
+    "moss/fastlane-1": {
+      "input": 0.25,
+      "cached_input": 0.03,
+      "output": 1.75
+    },
+    "z-ai/glm-5.3": {
+      "input": 0.0839,
+      "cached_input": 0.0827,
+      "output": 1.68
+    },
+    "moonshotai/kimi-k3": {
+      "input": 0.2304,
+      "cached_input": 0.2184,
+      "output": 19.2
+    },
+    "deepseek/deepseek-v4.1-flash": {
+      "input": 0.168,
+      "cached_input": 0.005,
+      "output": 0.504
+    },
+    "qwen/qwen3.8-flash": {
+      "input": 0.18,
+      "cached_input": 0.0192,
+      "output": 0.564
+    },
+    "deepseek/deepseek-v4.1-flash-1017": {
+      "input": 0.036,
+      "cached_input": 0.0012,
+      "output": 0.24
+    },
+    "z-ai/glm-5.3-flash": {
+      "input": 0.18,
+      "cached_input": 0.036,
+      "output": 0.6
+    },
+    "minimax/minimax-m3.1-flash": {
+      "input": 0.18,
+      "cached_input": 0.018,
+      "output": 0.72
+    },
+    "openai/gpt-6-luna": {
+      "input": 0.1,
+      "cached_input": 0.01,
+      "output": 0.5
+    },
+    "openai/gpt-6.1-terra": {
+      "input": 1,
+      "cached_input": 0.05,
+      "output": 5
+    },
+    "openai/gpt-6.1-sol": {
+      "input": 2,
+      "cached_input": 0.1,
+      "output": 10
+    },
+    "openai/gpt-6-astra": {
+      "input": 10,
+      "cached_input": 1,
+      "output": 50
+    },
+    "anthropic/claude-haiku-5.5": {
+      "input": 0.1,
+      "cached_input": 0.01,
+      "output": 0.5
+    },
+    "anthropic/claude-sonnet-5.5": {
+      "input": 2,
+      "cached_input": 0.1,
+      "output": 10
+    },
+    "anthropic/claude-opus-5.5": {
+      "input": 4,
+      "cached_input": 0.2,
+      "output": 20
+    },
+    "anthropic/claude-fable-5.1": {
+      "input": 10,
+      "cached_input": 0.25,
+      "output": 50
+    },
+    "google/gemini-3.8-flash": {
+      "input": 0.75,
+      "cached_input": 0.075,
+      "output": 3.75
+    },
+    "google/gemini-3.5-flash-lite": {
+      "input": 0.3,
+      "cached_input": 0.03,
+      "output": 2.5
+    },
+    "google/gemini-4-argon": {
+      "input": 2,
+      "cached_input": 0.1,
+      "output": 10
+    }
+  },
+  "admission_rate_floors": {
+    "z-ai/glm-5.3": {
+      "input": 0.084
+    },
+    "moonshotai/kimi-k3": {
+      "input": 0.29
+    },
+    "deepseek/deepseek-v4.1-flash": {
+      "output": 0.6
+    },
+    "deepseek/deepseek-v4.1-flash-1017": {
+      "input": 0.18,
+      "output": 0.72
+    }
+  }
+}

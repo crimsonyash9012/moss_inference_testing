@@ -1,0 +1,12 @@
+﻿{
+    "case":  "basic",
+    "utc":  "2026-11-25T18:55:20.5943903Z",
+    "request":  {
+                    "instructions":  "You are the support agent for Acme.",
+                    "input":  "Do you ship to Canada?",
+                    "model":  "moss/fastlane-1"
+                },
+    "index":  null,
+    "transport_error":  "Operation cancelled due to security concerns. Use -UseBasicParsing parameter for safe HTML parsing without script execution.",
+    "elapsed_ms":  78806.97
+}

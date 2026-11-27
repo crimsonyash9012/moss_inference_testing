@@ -1,0 +1,148 @@
+{
+  "id": "p03",
+  "tier": "core",
+  "review_criterion": "Record json_object acceptance or its field-specific rejection.",
+  "status": "PASS",
+  "pass_rate": 1.0,
+  "duration_s": 0.6724265409866348,
+  "runs": [
+    {
+      "status": "PASS",
+      "notes": [],
+      "attempts": [
+        {
+          "http_status": 200,
+          "headers": {
+            "content-length": "888",
+            "content-type": "application/json",
+            "date": "Fri, 27 Nov 2026 17:53:19 GMT",
+            "server": "uvicorn",
+            "vary": "Origin, Origin",
+            "via": "1.1 Caddy,1.1 Caddy,1.1 Caddy, 1.1 google",
+            "x-envoy-upstream-service-time": "309",
+            "x-moss-box": "gh014",
+            "x-moss-request-id": "7a0bf8dc2d2945839fba8aef61531070",
+            "x-moss-retrieve-ms": "0.0",
+            "x-ratelimit-limit-requests": "120",
+            "x-ratelimit-limit-tokens": "600000",
+            "x-ratelimit-remaining-requests": "9",
+            "x-ratelimit-remaining-tokens": "599879",
+            "x-ratelimit-reset-requests": "1s",
+            "x-ratelimit-reset-tokens": "1s",
+            "alt-svc": "clear"
+          },
+          "response": {
+            "id": "resp_7a0bf8dc2d2945839fba8aef61531070",
+            "object": "response",
+            "created_at": 1795802000,
+            "status": "completed",
+            "error": null,
+            "incomplete_details": null,
+            "model": "moss/fastlane-1",
+            "instructions": "Reply with exactly this JSON object: {\"code\":\"A\"}.",
+            "max_output_tokens": 16,
+            "metadata": {},
+            "parallel_tool_calls": true,
+            "previous_response_id": null,
+            "reasoning": {
+              "effort": null,
+              "summary": null
+            },
+            "store": false,
+            "temperature": null,
+            "text": {
+              "format": {
+                "type": "json_object"
+              }
+            },
+            "tool_choice": "auto",
+            "tools": [],
+            "top_p": null,
+            "truncation": "disabled",
+            "user": null,
+            "output": [
+              {
+                "id": "msg_7a0bf8dc2d2945839fba8aef61531070_0",
+                "type": "message",
+                "status": "completed",
+                "role": "assistant",
+                "content": [
+                  {
+                    "type": "output_text",
+                    "text": "{\"code\":\"A\"}",
+                    "annotations": []
+                  }
+                ]
+              }
+            ],
+            "usage": {
+              "total_tokens": 133,
+              "input_tokens": 127,
+              "input_tokens_details": {
+                "cached_tokens": 0
+              },
+              "output_tokens": 6,
+              "output_tokens_details": {
+                "reasoning_tokens": 0
+              }
+            }
+          },
+          "start": 747678.427538,
+          "started_utc": "2026-11-27T17:53:19.997091+00:00",
+          "ttft_ms": null,
+          "connection_ms": 37.02908300329,
+          "end": 747678.820003458,
+          "elapsed_ms": 392.4654579022899,
+          "name": "json_object",
+          "attempt_reason": "initial",
+          "model": "moss/fastlane-1",
+          "request": {
+            "method": "POST",
+            "headers": {
+              "Content-Type": "application/json",
+              "X-Moss-System-Prompt": "off",
+              "X-Moss-Retrieve": "off",
+              "X-Moss-Cache": "off",
+              "Authorization": "[REDACTED]"
+            },
+            "body": {
+              "model": "moss/fastlane-1",
+              "instructions": "Reply with exactly this JSON object: {\"code\":\"A\"}.",
+              "input": "Return JSON.",
+              "max_output_tokens": 16,
+              "text": {
+                "format": {
+                  "type": "json_object"
+                }
+              }
+            },
+            "wire": "json",
+            "path": "/v1/responses"
+          },
+          "credential_echo": "[REDACTED]",
+          "usage": {
+            "total_tokens": 133,
+            "input_tokens": 127,
+            "input_tokens_details": {
+              "cached_tokens": 0
+            },
+            "output_tokens": 6,
+            "output_tokens_details": {
+              "reasoning_tokens": 0
+            }
+          },
+          "raw_text": "{\"code\":\"A\"}",
+          "reply_cache_hit": false,
+          "retrievals": 0,
+          "retrieval_cost_usd": 0.0,
+          "computed_cost_usd": 4.225e-05,
+          "request_id_ok": true,
+          "overlap_error": false
+        }
+      ]
+    }
+  ],
+  "notes": [],
+  "known_cost_usd": 4.225e-05,
+  "unknown_cost_attempts": 0
+}

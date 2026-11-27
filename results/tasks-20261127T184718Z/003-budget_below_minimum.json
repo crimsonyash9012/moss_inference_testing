@@ -1,0 +1,28 @@
+{
+  "case": "budget_below_minimum",
+  "utc": "2026-11-27T18:47:22.319419+00:00",
+  "method": "POST",
+  "route": "/tasks",
+  "request": {
+    "goal": "Read the heading on https://example.com and report it.",
+    "model": "moss-fast",
+    "environment": {
+      "type": "browser",
+      "start_url": "https://example.com"
+    },
+    "limits": {
+      "max_runtime_seconds": 60,
+      "max_cost_usd": 0
+    }
+  },
+  "status": 400,
+  "response": {
+    "error": {
+      "message": "limits.max_cost_usd must be a number from 0.01 to 50",
+      "type": "invalid_request_error",
+      "code": "invalid_request_error",
+      "request_id": "b9671c9de4884c24844a79fec95f2568"
+    }
+  },
+  "elapsed_ms": 341.39
+}

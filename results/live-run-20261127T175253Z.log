@@ -1,0 +1,201 @@
+Live run started Fri Nov 27 17:52:53 UTC 2026 · spent so far USD 0.50 · log results/live-run-20261127T175253Z.log
+
+=== Offline selftest ===
+spent so far / $10.00: USD 0.000000 (includes unresolved reservations)
+test_cost_ledger_budget (moss_qa.selftest.HarnessTests.test_cost_ledger_budget) ... ok
+test_fixtures (moss_qa.selftest.HarnessTests.test_fixtures) ... ok
+test_normalize_and_percentile (moss_qa.selftest.HarnessTests.test_normalize_and_percentile) ... ok
+test_pacing (moss_qa.selftest.HarnessTests.test_pacing) ... ok
+test_retry_and_credit (moss_qa.selftest.HarnessTests.test_retry_and_credit) ... ok
+test_secret_redaction (moss_qa.selftest.HarnessTests.test_secret_redaction) ... ok
+test_stream (moss_qa.selftest.HarnessTests.test_stream) ... ok
+test_transport_closes (moss_qa.selftest.HarnessTests.test_transport_closes) ... ok
+test_admission (moss_qa.selftest_suites.CliTests.test_admission) ... ok
+test_argument_validation (moss_qa.selftest_suites.CliTests.test_argument_validation) ... ok
+test_end_to_end_exit_codes (moss_qa.selftest_suites.CliTests.test_end_to_end_exit_codes) ... ok
+test_list_cases_and_dry_run (moss_qa.selftest_suites.CliTests.test_list_cases_and_dry_run) ... ok
+test_main_redacts_errors (moss_qa.selftest_suites.CliTests.test_main_redacts_errors) ... ok
+test_probe_writes_capabilities (moss_qa.selftest_suites.CliTests.test_probe_writes_capabilities) ... ok
+test_contract_suite_passes (moss_qa.selftest_suites.ConformingGatewayTests.test_contract_suite_passes) ... ok
+test_legacy_suite_passes (moss_qa.selftest_suites.ConformingGatewayTests.test_legacy_suite_passes) ... ok
+test_probe_suite_passes_and_records_capabilities (moss_qa.selftest_suites.ConformingGatewayTests.test_probe_suite_passes_and_records_capabilities) ... ok
+test_c01_basic_defects (moss_qa.selftest_suites.ContractMutationTests.test_c01_basic_defects) ... ok
+test_c01_flaky_when_one_repeat_fails (moss_qa.selftest_suites.ContractMutationTests.test_c01_flaky_when_one_repeat_fails) ... ok
+test_c02_duplicate_ids (moss_qa.selftest_suites.ContractMutationTests.test_c02_duplicate_ids) ... ok
+test_c03_flat_metering (moss_qa.selftest_suites.ContractMutationTests.test_c03_flat_metering) ... ok
+test_c04_cap_not_reported (moss_qa.selftest_suites.ContractMutationTests.test_c04_cap_not_reported) ... ok
+test_c05_stream_defects (moss_qa.selftest_suites.ContractMutationTests.test_c05_stream_defects) ... ok
+test_c06_parity (moss_qa.selftest_suites.ContractMutationTests.test_c06_parity) ... ok
+test_c07_validation_defects (moss_qa.selftest_suites.ContractMutationTests.test_c07_validation_defects) ... ok
+test_c08_auth (moss_qa.selftest_suites.ContractMutationTests.test_c08_auth) ... ok
+test_c09_statefulness (moss_qa.selftest_suites.ContractMutationTests.test_c09_statefulness) ... ok
+test_c10_isolation (moss_qa.selftest_suites.ContractMutationTests.test_c10_isolation) ... ok
+test_c11_field_handling (moss_qa.selftest_suites.ContractMutationTests.test_c11_field_handling) ... ok
+test_c12_truncated_stream (moss_qa.selftest_suites.ContractMutationTests.test_c12_truncated_stream) ... ok
+test_c13_records_inconclusive (moss_qa.selftest_suites.ContractMutationTests.test_c13_records_inconclusive) ... ok
+test_call_bounds (moss_qa.selftest_suites.CoreAndAccountTests.test_call_bounds) ... ok
+test_exclusive_run (moss_qa.selftest_suites.CoreAndAccountTests.test_exclusive_run) ... ok
+test_guard_edges (moss_qa.selftest_suites.CoreAndAccountTests.test_guard_edges) ... ok
+test_ledger (moss_qa.selftest_suites.CoreAndAccountTests.test_ledger) ... ok
+test_redaction_forms (moss_qa.selftest_suites.CoreAndAccountTests.test_redaction_forms) ... ok
+test_response_helpers (moss_qa.selftest_suites.CoreAndAccountTests.test_response_helpers) ... ok
+test_usage_and_cost_validation (moss_qa.selftest_suites.CoreAndAccountTests.test_usage_and_cost_validation) ... ok
+test_finalize_probe_without_results (moss_qa.selftest_suites.ProbeAndLegacyMutationTests.test_finalize_probe_without_results) ... ok
+test_legacy_defects (moss_qa.selftest_suites.ProbeAndLegacyMutationTests.test_legacy_defects) ... ok
+test_legacy_fixture_verification (moss_qa.selftest_suites.ProbeAndLegacyMutationTests.test_legacy_fixture_verification) ... ok
+test_probe_field_defects (moss_qa.selftest_suites.ProbeAndLegacyMutationTests.test_probe_field_defects) ... ok
+test_probe_incomplete_details_null_is_fail_not_crash (moss_qa.selftest_suites.ProbeAndLegacyMutationTests.test_probe_incomplete_details_null_is_fail_not_crash) ... ok
+test_probe_missing_indexes (moss_qa.selftest_suites.ProbeAndLegacyMutationTests.test_probe_missing_indexes) ... ok
+test_probe_unsupported_and_undetermined (moss_qa.selftest_suites.ProbeAndLegacyMutationTests.test_probe_unsupported_and_undetermined) ... ok
+test_credit_exhaustion_aborts (moss_qa.selftest_suites.SessionTests.test_credit_exhaustion_aborts) ... ok
+test_dispatch_costing (moss_qa.selftest_suites.SessionTests.test_dispatch_costing) ... ok
+test_dispatch_guards (moss_qa.selftest_suites.SessionTests.test_dispatch_guards) ... ok
+test_headers (moss_qa.selftest_suites.SessionTests.test_headers) ... ok
+test_missing_retry_after_defers_one_minute (moss_qa.selftest_suites.SessionTests.test_missing_retry_after_defers_one_minute) ... ok
+test_report (moss_qa.selftest_suites.SessionTests.test_report) ... ok
+test_run_case_aggregation (moss_qa.selftest_suites.SessionTests.test_run_case_aggregation) ... ok
+test_temperature_injection (moss_qa.selftest_suites.SessionTests.test_temperature_injection) ... ok
+test_accepted_invalid_task_is_cancelled (moss_qa.selftest_suites.TasksRunnerTests.test_accepted_invalid_task_is_cancelled) ... ok
+test_live_lifecycle (moss_qa.selftest_suites.TasksRunnerTests.test_live_lifecycle) ... ok
+test_live_unexpected_success_status (moss_qa.selftest_suites.TasksRunnerTests.test_live_unexpected_success_status) ... ok
+test_stops_on_auth_and_missing_id (moss_qa.selftest_suites.TasksRunnerTests.test_stops_on_auth_and_missing_id) ... ok
+test_validation_only (moss_qa.selftest_suites.TasksRunnerTests.test_validation_only) ... ok
+test_archived_gateway_stream (moss_qa.selftest_suites.TransportTests.test_archived_gateway_stream)
+The real Nov 25 SSE capture must parse and pass the stream contract. ... ok
+test_exchange_paths (moss_qa.selftest_suites.TransportTests.test_exchange_paths) ... ok
+test_parse_errors (moss_qa.selftest_suites.TransportTests.test_parse_errors) ... ok
+test_retry_after (moss_qa.selftest_suites.TransportTests.test_retry_after) ... ok
+test_wire_body (moss_qa.selftest_suites.TransportTests.test_wire_body) ... ok
+
+----------------------------------------------------------------------
+Ran 63 tests in 20.231s
+
+OK
+spent so far / $10.00: USD 0.000000 (includes unresolved reservations)
+--- exit 0 (0 clean, 1 core FAIL found, 2 error/aborted)
+
+=== Probe ===
+spent so far / $10.00: USD 0.500000 (includes unresolved reservations)
+probe/p00/inventory  moss/fastlane-1  1 x up to 2 attempts, (0 in x 0.25 + 0 out x 1.75)/1M, 0 retrieval x 0.0005 per attempt, USD 0.000000
+probe/p01/cache_off  moss/fastlane-1  1 x up to 2 attempts, (672 in x 0.25 + 16 out x 1.75)/1M, 0 retrieval x 0.0005 per attempt, USD 0.000392
+probe/p01/cache_off  moss/fastlane-1  1 x up to 2 attempts, (672 in x 0.25 + 16 out x 1.75)/1M, 0 retrieval x 0.0005 per attempt, USD 0.000392
+probe/p02/temperature  moss/fastlane-1  1 x up to 2 attempts, (645 in x 0.25 + 16 out x 1.75)/1M, 0 retrieval x 0.0005 per attempt, USD 0.000378
+probe/p03/json_object  moss/fastlane-1  1 x up to 2 attempts, (727 in x 0.25 + 16 out x 1.75)/1M, 0 retrieval x 0.0005 per attempt, USD 0.000420
+probe/p04/json_schema  moss/fastlane-1  1 x up to 2 attempts, (889 in x 0.25 + 16 out x 1.75)/1M, 0 retrieval x 0.0005 per attempt, USD 0.000500
+probe/p05/previous_response_id  moss/fastlane-1  1 x up to 2 attempts, (688 in x 0.25 + 16 out x 1.75)/1M, 0 retrieval x 0.0005 per attempt, USD 0.000400
+probe/p06/stream  moss/fastlane-1  1 x up to 2 attempts, (661 in x 0.25 + 16 out x 1.75)/1M, 0 retrieval x 0.0005 per attempt, USD 0.000387
+probe/p07/incomplete  moss/fastlane-1  1 x up to 2 attempts, (667 in x 0.25 + 16 out x 1.75)/1M, 0 retrieval x 0.0005 per attempt, USD 0.000389
+probe/p08/multiple_indexes  moss/fastlane-1  1 x up to 2 attempts, (262144 in x 0.25 + 16 out x 1.75)/1M, 1 retrieval x 0.0005 per attempt, USD 0.132128
+probe worst-case USD 0.135386
+Invocation worst-case USD 0.135386
+probe p00 PASS
+probe p01 PASS
+probe p02 PASS
+probe p03 PASS
+probe p04 PASS
+probe p05 PASS
+probe p06 PASS
+probe p07 PASS
+probe p08 SKIP Missing probe indexes: qa-alt, qa-main
+spent so far / $10.00: USD 0.500287 (includes unresolved reservations)
+--- exit 0 (0 clean, 1 core FAIL found, 2 error/aborted)
+
+=== Contract ===
+spent so far / $10.00: USD 0.500287 (includes unresolved reservations)
+contract/c01/basic_schema  moss/fastlane-1  3 x up to 2 attempts, (645 in x 0.25 + 64 out x 1.75)/1M, 0 retrieval x 0.0005 per attempt, USD 0.001639
+contract/c02/id_1  moss/fastlane-1  1 x up to 2 attempts, (645 in x 0.25 + 64 out x 1.75)/1M, 0 retrieval x 0.0005 per attempt, USD 0.000547
+contract/c02/id_2  moss/fastlane-1  1 x up to 2 attempts, (645 in x 0.25 + 64 out x 1.75)/1M, 0 retrieval x 0.0005 per attempt, USD 0.000547
+contract/c02/id_3  moss/fastlane-1  1 x up to 2 attempts, (645 in x 0.25 + 64 out x 1.75)/1M, 0 retrieval x 0.0005 per attempt, USD 0.000547
+contract/c02/id_4  moss/fastlane-1  1 x up to 2 attempts, (645 in x 0.25 + 64 out x 1.75)/1M, 0 retrieval x 0.0005 per attempt, USD 0.000547
+contract/c02/id_5  moss/fastlane-1  1 x up to 2 attempts, (645 in x 0.25 + 64 out x 1.75)/1M, 0 retrieval x 0.0005 per attempt, USD 0.000547
+contract/c03/filler_20  moss/fastlane-1  1 x up to 2 attempts, (720 in x 0.25 + 64 out x 1.75)/1M, 0 retrieval x 0.0005 per attempt, USD 0.000584
+contract/c03/filler_400  moss/fastlane-1  1 x up to 2 attempts, (2240 in x 0.25 + 64 out x 1.75)/1M, 0 retrieval x 0.0005 per attempt, USD 0.001344
+contract/c04/output_cap  moss/fastlane-1  3 x up to 2 attempts, (662 in x 0.25 + 16 out x 1.75)/1M, 0 retrieval x 0.0005 per attempt, USD 0.001161
+contract/c05/stream_events  moss/fastlane-1  3 x up to 2 attempts, (661 in x 0.25 + 64 out x 1.75)/1M, 0 retrieval x 0.0005 per attempt, USD 0.001664
+contract/c06/ordinary  moss/fastlane-1  3 x up to 2 attempts, (645 in x 0.25 + 64 out x 1.75)/1M, 0 retrieval x 0.0005 per attempt, USD 0.001639
+contract/c06/streamed  moss/fastlane-1  3 x up to 2 attempts, (661 in x 0.25 + 64 out x 1.75)/1M, 0 retrieval x 0.0005 per attempt, USD 0.001664
+contract/c07/malformed  moss/fastlane-1  1 x up to 2 attempts, (645 in x 0.25 + 64 out x 1.75)/1M, 0 retrieval x 0.0005 per attempt, USD 0.000547
+contract/c07/missing_input  moss/fastlane-1  1 x up to 2 attempts, (627 in x 0.25 + 64 out x 1.75)/1M, 0 retrieval x 0.0005 per attempt, USD 0.000538
+contract/c07/invalid_input_type  moss/fastlane-1  1 x up to 2 attempts, (640 in x 0.25 + 64 out x 1.75)/1M, 0 retrieval x 0.0005 per attempt, USD 0.000544
+contract/c07/unknown_model  moss/fastlane-1  1 x up to 2 attempts, (641 in x 0.25 + 64 out x 1.75)/1M, 0 retrieval x 0.0005 per attempt, USD 0.000544
+contract/c07/near_miss  moss/fastlane-1  1 x up to 2 attempts, (638 in x 0.25 + 64 out x 1.75)/1M, 0 retrieval x 0.0005 per attempt, USD 0.000543
+contract/c07/wrong_case  moss/fastlane-1  1 x up to 2 attempts, (627 in x 0.25 + 64 out x 1.75)/1M, 0 retrieval x 0.0005 per attempt, USD 0.000538
+contract/c07/no_prefix  moss/fastlane-1  1 x up to 2 attempts, (622 in x 0.25 + 64 out x 1.75)/1M, 0 retrieval x 0.0005 per attempt, USD 0.000535
+contract/c07/empty_model  moss/fastlane-1  1 x up to 2 attempts, (612 in x 0.25 + 64 out x 1.75)/1M, 0 retrieval x 0.0005 per attempt, USD 0.000530
+contract/c07/vendor_without_key  moss/fastlane-1  1 x up to 2 attempts, (622 in x 0.25 + 64 out x 1.75)/1M, 0 retrieval x 0.0005 per attempt, USD 0.000535
+contract/c07/get_method  moss/fastlane-1  1 x up to 2 attempts, (645 in x 0.25 + 64 out x 1.75)/1M, 0 retrieval x 0.0005 per attempt, USD 0.000547
+contract/c07/wrong_media  moss/fastlane-1  1 x up to 2 attempts, (645 in x 0.25 + 64 out x 1.75)/1M, 0 retrieval x 0.0005 per attempt, USD 0.000547
+contract/c07/six_mib  moss/fastlane-1  1 x up to 2 attempts, (645 in x 0.25 + 64 out x 1.75)/1M, 0 retrieval x 0.0005 per attempt, USD 0.000547
+contract/c07/33_distinct_indexes  moss/fastlane-1  1 x up to 2 attempts, (262144 in x 0.25 + 64 out x 1.75)/1M, 1 retrieval x 0.0005 per attempt, USD 0.132296
+contract/c07/nonexistent_index  moss/fastlane-1  1 x up to 2 attempts, (262144 in x 0.25 + 64 out x 1.75)/1M, 1 retrieval x 0.0005 per attempt, USD 0.132296
+contract/c07/missing_key  moss/fastlane-1  1 x up to 2 attempts, (645 in x 0.25 + 64 out x 1.75)/1M, 0 retrieval x 0.0005 per attempt, USD 0.000547
+contract/c07/wrong_key  moss/fastlane-1  1 x up to 2 attempts, (645 in x 0.25 + 64 out x 1.75)/1M, 0 retrieval x 0.0005 per attempt, USD 0.000547
+contract/c08/missing  moss/fastlane-1  1 x up to 2 attempts, (645 in x 0.25 + 64 out x 1.75)/1M, 0 retrieval x 0.0005 per attempt, USD 0.000547
+contract/c08/garbage  moss/fastlane-1  1 x up to 2 attempts, (645 in x 0.25 + 64 out x 1.75)/1M, 0 retrieval x 0.0005 per attempt, USD 0.000547
+contract/c08/trailing_space  moss/fastlane-1  1 x up to 2 attempts, (645 in x 0.25 + 64 out x 1.75)/1M, 0 retrieval x 0.0005 per attempt, USD 0.000547
+contract/c09/previous_response_id  moss/fastlane-1  3 x up to 2 attempts, (688 in x 0.25 + 64 out x 1.75)/1M, 0 retrieval x 0.0005 per attempt, USD 0.001704
+contract/c09/conversation  moss/fastlane-1  3 x up to 2 attempts, (680 in x 0.25 + 64 out x 1.75)/1M, 0 retrieval x 0.0005 per attempt, USD 0.001692
+contract/c09/replayed  moss/fastlane-1  3 x up to 2 attempts, (885 in x 0.25 + 64 out x 1.75)/1M, 0 retrieval x 0.0005 per attempt, USD 0.001999
+contract/c09/fresh  moss/fastlane-1  3 x up to 2 attempts, (719 in x 0.25 + 64 out x 1.75)/1M, 0 retrieval x 0.0005 per attempt, USD 0.001751
+contract/c10/parallel_0  moss/fastlane-1  3 x up to 2 attempts, (648 in x 0.25 + 64 out x 1.75)/1M, 0 retrieval x 0.0005 per attempt, USD 0.001644
+contract/c10/parallel_1  moss/fastlane-1  3 x up to 2 attempts, (648 in x 0.25 + 64 out x 1.75)/1M, 0 retrieval x 0.0005 per attempt, USD 0.001644
+contract/c11/unknown_field  moss/fastlane-1  1 x up to 2 attempts, (666 in x 0.25 + 64 out x 1.75)/1M, 0 retrieval x 0.0005 per attempt, USD 0.000557
+contract/c11/null_cap  moss/fastlane-1  1 x up to 2 attempts, (647 in x 0.25 + 262144 out x 1.75)/1M, 0 retrieval x 0.0005 per attempt, USD 0.917828
+contract/c11/list_instructions  moss/fastlane-1  1 x up to 2 attempts, (627 in x 0.25 + 64 out x 1.75)/1M, 0 retrieval x 0.0005 per attempt, USD 0.000538
+contract/c11/store  moss/fastlane-1  1 x up to 2 attempts, (660 in x 0.25 + 64 out x 1.75)/1M, 0 retrieval x 0.0005 per attempt, USD 0.000554
+contract/c11/stream_options  moss/fastlane-1  1 x up to 2 attempts, (689 in x 0.25 + 64 out x 1.75)/1M, 0 retrieval x 0.0005 per attempt, USD 0.000568
+contract/c11/verbosity  moss/fastlane-1  1 x up to 2 attempts, (676 in x 0.25 + 64 out x 1.75)/1M, 0 retrieval x 0.0005 per attempt, USD 0.000562
+contract/c11/omit_model  moss/fastlane-1  1 x up to 2 attempts, (617 in x 0.25 + 64 out x 1.75)/1M, 0 retrieval x 0.0005 per attempt, USD 0.000532
+contract/c11/alias  moss/fastlane-1  1 x up to 2 attempts, (634 in x 0.25 + 64 out x 1.75)/1M, 0 retrieval x 0.0005 per attempt, USD 0.000541
+contract/c12/stream_incomplete  moss/fastlane-1  3 x up to 2 attempts, (678 in x 0.25 + 16 out x 1.75)/1M, 0 retrieval x 0.0005 per attempt, USD 0.001185
+contract/c13/reply_cache_observation  moss/fastlane-1  1 x up to 2 attempts, (689 in x 0.25 + 64 out x 1.75)/1M, 0 retrieval x 0.0005 per attempt, USD 0.000568
+contract/c13/reply_cache_observation  moss/fastlane-1  1 x up to 2 attempts, (689 in x 0.25 + 64 out x 1.75)/1M, 0 retrieval x 0.0005 per attempt, USD 0.000568
+contract worst-case USD 1.220680
+Invocation worst-case USD 1.220680
+contract c01 PASS
+contract c02 PASS
+contract c03 PASS
+contract c04 FAIL Expected status=incomplete and incomplete_details.reason=max_output_tokens Expected status=incomplete and incomplete_details.reason=max_output_tokens Expected status=incomplete and incomplete_details.reason=max_output_tokens
+contract c05 PASS
+contract c06 PASS
+contract c07 ERROR Transport error: SSLError: [SYS] unknown error (_ssl.c:2406)
+contract c08 WARN Trailing-whitespace credential accepted (HTTP 200); recorded, not attributed.
+contract c09 PASS
+contract c10 PASS The two paced initial calls completed without measured overlap. The two paced initial calls completed without measured overlap.
+contract c11 PASS
+contract c12 FAIL Invalid terminal event or events after termination Invalid terminal event or events after termination Invalid terminal event or events after termination
+contract c13 WARN Reply cache observation only; input tokens 127 and 0.
+spent so far / $10.00: USD 0.503042 (includes unresolved reservations)
+--- exit 1 (0 clean, 1 core FAIL found, 2 error/aborted)
+
+=== Legacy ===
+spent so far / $10.00: USD 0.503042 (includes unresolved reservations)
+legacy/basic/basic  moss/fastlane-1  3 x up to 2 attempts, (645 in x 0.25 + 64 out x 1.75)/1M, 0 retrieval x 0.0005 per attempt, USD 0.001639
+legacy/stream/stream  moss/fastlane-1  3 x up to 2 attempts, (662 in x 0.25 + 64 out x 1.75)/1M, 0 retrieval x 0.0005 per attempt, USD 0.001665
+legacy/missing_input/missing_input  moss/fastlane-1  1 x up to 2 attempts, (627 in x 0.25 + 64 out x 1.75)/1M, 0 retrieval x 0.0005 per attempt, USD 0.000538
+legacy/invalid_input_type/invalid_input_type  moss/fastlane-1  1 x up to 2 attempts, (640 in x 0.25 + 64 out x 1.75)/1M, 0 retrieval x 0.0005 per attempt, USD 0.000544
+legacy/unknown_model/unknown_model  moss/fastlane-1  1 x up to 2 attempts, (641 in x 0.25 + 64 out x 1.75)/1M, 0 retrieval x 0.0005 per attempt, USD 0.000544
+legacy/grounded/verify_fixture  moss/fastlane-1  3 x up to 2 attempts, (0 in x 0.25 + 0 out x 1.75)/1M, 0 retrieval x 0.0005 per attempt, USD 0.000000
+legacy/grounded/grounded  moss/fastlane-1  3 x up to 2 attempts, (262144 in x 0.25 + 64 out x 1.75)/1M, 1 retrieval x 0.0005 per attempt, USD 0.396888
+legacy/grounded_unknown/verify_fixture  moss/fastlane-1  3 x up to 2 attempts, (0 in x 0.25 + 0 out x 1.75)/1M, 0 retrieval x 0.0005 per attempt, USD 0.000000
+legacy/grounded_unknown/grounded_unknown  moss/fastlane-1  3 x up to 2 attempts, (262144 in x 0.25 + 64 out x 1.75)/1M, 1 retrieval x 0.0005 per attempt, USD 0.396888
+legacy worst-case USD 0.798706
+Invocation worst-case USD 0.798706
+legacy basic PASS
+legacy stream PASS
+legacy missing_input PASS
+legacy invalid_input_type PASS
+legacy unknown_model PASS
+legacy grounded SKIP QA index is absent
+legacy grounded_unknown SKIP QA index is absent
+spent so far / $10.00: USD 0.503245 (includes unresolved reservations)
+--- exit 0 (0 clean, 1 core FAIL found, 2 error/aborted)
+
+=== Tasks validation (3 invalid requests, no live tasks) ===
+invalid_environment: HTTP 400
+runtime_below_minimum: HTTP 400
+budget_below_minimum: HTTP 400
+Evidence: results/tasks-20261127T175441Z
+--- exit 0
+
+Done. Evidence: results/<run_id>/summary.md, results/capabilities.json, results/ledger.json, results/tasks-*/

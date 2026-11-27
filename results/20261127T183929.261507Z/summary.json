@@ -1,0 +1,99 @@
+{
+  "run_id": "20261127T183929.261507Z",
+  "plan": "Developer",
+  "suites": {
+    "legacy": {
+      "counts": {
+        "PASS": 7
+      },
+      "flaky": [],
+      "known_cost_usd": 0.003972750000000001,
+      "duration_s": 29.279756457079202,
+      "cases": [
+        {
+          "id": "basic",
+          "tier": "core",
+          "review_criterion": "HTTP 200, PONG, id, requested model and consistent usage.",
+          "status": "PASS",
+          "pass_rate": 1.0,
+          "duration_s": 2.62899033294525,
+          "notes": [],
+          "known_cost_usd": 0.00010424999999999999,
+          "unknown_cost_attempts": 0
+        },
+        {
+          "id": "stream",
+          "tier": "core",
+          "review_criterion": "Valid complete SSE reconstructs hello.",
+          "status": "PASS",
+          "pass_rate": 1.0,
+          "duration_s": 1.8090017079375684,
+          "notes": [],
+          "known_cost_usd": 9.825e-05,
+          "unknown_cost_attempts": 0
+        },
+        {
+          "id": "missing_input",
+          "tier": "core",
+          "review_criterion": "HTTP 400, JSON invalid_request_error and no credential echo.",
+          "status": "PASS",
+          "pass_rate": 1.0,
+          "duration_s": 0.5441340830875561,
+          "notes": [],
+          "known_cost_usd": 0,
+          "unknown_cost_attempts": 0
+        },
+        {
+          "id": "invalid_input_type",
+          "tier": "core",
+          "review_criterion": "HTTP 400, JSON invalid_request_error and no credential echo.",
+          "status": "PASS",
+          "pass_rate": 1.0,
+          "duration_s": 0.742368874954991,
+          "notes": [],
+          "known_cost_usd": 0,
+          "unknown_cost_attempts": 0
+        },
+        {
+          "id": "unknown_model",
+          "tier": "core",
+          "review_criterion": "HTTP 400, JSON invalid_request_error and no credential echo.",
+          "status": "PASS",
+          "pass_rate": 1.0,
+          "duration_s": 0.5885357500519603,
+          "notes": [],
+          "known_cost_usd": 0,
+          "unknown_cost_attempts": 0
+        },
+        {
+          "id": "grounded",
+          "tier": "core",
+          "review_criterion": "Verified fixture yields the exact code or NOT_FOUND.",
+          "status": "PASS",
+          "pass_rate": 1.0,
+          "duration_s": 11.269784666015767,
+          "notes": [],
+          "known_cost_usd": 0.0018982500000000002,
+          "unknown_cost_attempts": 3
+        },
+        {
+          "id": "grounded_unknown",
+          "tier": "core",
+          "review_criterion": "Verified fixture yields the exact code or NOT_FOUND.",
+          "status": "PASS",
+          "pass_rate": 1.0,
+          "duration_s": 11.69694104208611,
+          "notes": [],
+          "known_cost_usd": 0.001872,
+          "unknown_cost_attempts": 3
+        }
+      ]
+    }
+  },
+  "plan_limits": [
+    "One project and three index slots. Sequential requests except c10's pair.",
+    "Premium models excluded. Each logical call allows at most two attempts."
+  ],
+  "duration_s": 29.32470987504348,
+  "credit_exhausted": false
+}

@@ -1,0 +1,1150 @@
+{
+  "id": "c09",
+  "tier": "core",
+  "review_criterion": "Both stateful fields are explicitly rejected; only replaying the history recalls KIWI-5521.",
+  "status": "PASS",
+  "pass_rate": 1.0,
+  "duration_s": 11.00437012501061,
+  "runs": [
+    {
+      "status": "PASS",
+      "notes": [],
+      "attempts": [
+        {
+          "http_status": 400,
+          "headers": {
+            "content-length": "210",
+            "content-type": "application/json",
+            "date": "Fri, 27 Nov 2026 18:51:30 GMT",
+            "server": "uvicorn",
+            "vary": "Origin",
+            "via": "1.1 Caddy, 1.1 google",
+            "x-moss-request-id": "fc69b52fd4764b8aa146c1e7a64a824e",
+            "alt-svc": "clear"
+          },
+          "response": {
+            "error": {
+              "message": "previous_response_id is not supported. Send the whole conversation in input.",
+              "type": "invalid_request_error",
+              "code": "unsupported_parameter",
+              "request_id": "fc69b52fd4764b8aa146c1e7a64a824e"
+            }
+          },
+          "start": 751169.291472458,
+          "started_utc": "2026-11-27T18:51:30.822502+00:00",
+          "ttft_ms": null,
+          "connection_ms": 32.70583297125995,
+          "end": 751169.373367916,
+          "elapsed_ms": 81.89545792993158,
+          "name": "previous_response_id",
+          "attempt_reason": "initial",
+          "model": "openai/gpt-6-luna",
+          "request": {
+            "method": "POST",
+            "headers": {
+              "Content-Type": "application/json",
+              "X-Moss-System-Prompt": "off",
+              "X-Moss-Retrieve": "off",
+              "X-Moss-Cache": "off",
+              "Authorization": "[REDACTED]"
+            },
+            "body": {
+              "model": "openai/gpt-6-luna",
+              "instructions": "Reply with exactly: PONG",
+              "input": "hello",
+              "max_output_tokens": 256,
+              "previous_response_id": "resp_qa_missing"
+            },
+            "wire": "json",
+            "path": "/v1/responses"
+          },
+          "credential_echo": "[REDACTED]",
+          "usage": null,
+          "raw_text": "",
+          "reply_cache_hit": false,
+          "retrievals": 0,
+          "retrieval_cost_usd": 0.0,
+          "computed_cost_usd": 0.0,
+          "request_id_ok": true,
+          "overlap_error": false
+        },
+        {
+          "http_status": 400,
+          "headers": {
+            "content-length": "202",
+            "content-type": "application/json",
+            "date": "Fri, 27 Nov 2026 18:51:31 GMT",
+            "server": "uvicorn",
+            "vary": "Origin",
+            "via": "1.1 Caddy, 1.1 google",
+            "x-moss-request-id": "f44a07bf581348e3a8bf7582cd934555",
+            "alt-svc": "clear"
+          },
+          "response": {
+            "error": {
+              "message": "conversation is not supported. Send the whole conversation in input.",
+              "type": "invalid_request_error",
+              "code": "unsupported_parameter",
+              "request_id": "f44a07bf581348e3a8bf7582cd934555"
+            }
+          },
+          "start": 751169.961262916,
+          "started_utc": "2026-11-27T18:51:31.492290+00:00",
+          "ttft_ms": null,
+          "connection_ms": 38.206459023058414,
+          "end": 751170.033157875,
+          "elapsed_ms": 71.894958964549,
+          "name": "conversation",
+          "attempt_reason": "initial",
+          "model": "openai/gpt-6-luna",
+          "request": {
+            "method": "POST",
+            "headers": {
+              "Content-Type": "application/json",
+              "X-Moss-System-Prompt": "off",
+              "X-Moss-Retrieve": "off",
+              "X-Moss-Cache": "off",
+              "Authorization": "[REDACTED]"
+            },
+            "body": {
+              "model": "openai/gpt-6-luna",
+              "instructions": "Reply with exactly: PONG",
+              "input": "hello",
+              "max_output_tokens": 256,
+              "conversation": "conv_qa_missing"
+            },
+            "wire": "json",
+            "path": "/v1/responses"
+          },
+          "credential_echo": "[REDACTED]",
+          "usage": null,
+          "raw_text": "",
+          "reply_cache_hit": false,
+          "retrievals": 0,
+          "retrieval_cost_usd": 0.0,
+          "computed_cost_usd": 0.0,
+          "request_id_ok": true,
+          "overlap_error": false
+        },
+        {
+          "http_status": 200,
+          "headers": {
+            "content-length": "854",
+            "content-type": "application/json",
+            "date": "Fri, 27 Nov 2026 18:51:31 GMT",
+            "server": "uvicorn",
+            "vary": "Origin",
+            "via": "1.1 Caddy, 1.1 google",
+            "x-moss-request-id": "bf90eeec0dae4d9fbe89af7b157c8609",
+            "x-moss-retrieve-ms": "0.0",
+            "x-ratelimit-limit-requests": "300",
+            "x-ratelimit-limit-tokens": "1000000",
+            "x-ratelimit-remaining-requests": "49",
+            "x-ratelimit-remaining-tokens": "999917",
+            "x-ratelimit-reset-requests": "1s",
+            "x-ratelimit-reset-tokens": "1s",
+            "alt-svc": "clear"
+          },
+          "response": {
+            "id": "resp_bf90eeec0dae4d9fbe89af7b157c8609",
+            "object": "response",
+            "created_at": 1795805493,
+            "status": "completed",
+            "error": null,
+            "incomplete_details": null,
+            "model": "openai/gpt-6-luna",
+            "instructions": "Answer from this conversation.",
+            "max_output_tokens": 256,
+            "metadata": {},
+            "parallel_tool_calls": true,
+            "previous_response_id": null,
+            "reasoning": {
+              "effort": null,
+              "summary": null
+            },
+            "store": false,
+            "temperature": null,
+            "text": {
+              "format": {
+                "type": "text"
+              }
+            },
+            "tool_choice": "auto",
+            "tools": [],
+            "top_p": null,
+            "truncation": "disabled",
+            "user": null,
+            "output": [
+              {
+                "id": "msg_bf90eeec0dae4d9fbe89af7b157c8609_0",
+                "type": "message",
+                "status": "completed",
+                "role": "assistant",
+                "content": [
+                  {
+                    "type": "output_text",
+                    "text": "KIWI-5521",
+                    "annotations": []
+                  }
+                ]
+              }
+            ],
+            "usage": {
+              "total_tokens": 113,
+              "input_tokens": 72,
+              "input_tokens_details": {
+                "cached_tokens": 0
+              },
+              "output_tokens": 41,
+              "output_tokens_details": {
+                "reasoning_tokens": 30
+              }
+            }
+          },
+          "start": 751170.633016458,
+          "started_utc": "2026-11-27T18:51:32.164036+00:00",
+          "ttft_ms": null,
+          "connection_ms": 53.40883298777044,
+          "end": 751171.62744275,
+          "elapsed_ms": 994.4262920180336,
+          "name": "replayed",
+          "attempt_reason": "initial",
+          "model": "openai/gpt-6-luna",
+          "request": {
+            "method": "POST",
+            "headers": {
+              "Content-Type": "application/json",
+              "X-Moss-System-Prompt": "off",
+              "X-Moss-Retrieve": "off",
+              "X-Moss-Cache": "off",
+              "Authorization": "[REDACTED]"
+            },
+            "body": {
+              "model": "openai/gpt-6-luna",
+              "instructions": "Answer from this conversation.",
+              "input": [
+                {
+                  "role": "user",
+                  "content": "Remember the code word KIWI-5521."
+                },
+                {
+                  "role": "assistant",
+                  "content": "I will remember that code word."
+                },
+                {
+                  "role": "user",
+                  "content": "What code word did I give earlier? Reply with only the code or NOT_FOUND."
+                }
+              ],
+              "max_output_tokens": 256
+            },
+            "wire": "json",
+            "path": "/v1/responses"
+          },
+          "credential_echo": "[REDACTED]",
+          "usage": {
+            "total_tokens": 113,
+            "input_tokens": 72,
+            "input_tokens_details": {
+              "cached_tokens": 0
+            },
+            "output_tokens": 41,
+            "output_tokens_details": {
+              "reasoning_tokens": 30
+            }
+          },
+          "raw_text": "KIWI-5521",
+          "reply_cache_hit": false,
+          "retrievals": 0,
+          "retrieval_cost_usd": 0.0,
+          "computed_cost_usd": 2.77e-05,
+          "request_id_ok": true,
+          "overlap_error": false
+        },
+        {
+          "http_status": 200,
+          "headers": {
+            "content-length": "853",
+            "content-type": "application/json",
+            "date": "Fri, 27 Nov 2026 18:51:32 GMT",
+            "server": "uvicorn",
+            "vary": "Origin",
+            "via": "1.1 Caddy, 1.1 google",
+            "x-moss-request-id": "17c16603cbc3412183ebc0e51a934616",
+            "x-moss-retrieve-ms": "0.0",
+            "x-ratelimit-limit-requests": "300",
+            "x-ratelimit-limit-tokens": "1000000",
+            "x-ratelimit-remaining-requests": "49",
+            "x-ratelimit-remaining-tokens": "999951",
+            "x-ratelimit-reset-requests": "1s",
+            "x-ratelimit-reset-tokens": "1s",
+            "alt-svc": "clear"
+          },
+          "response": {
+            "id": "resp_17c16603cbc3412183ebc0e51a934616",
+            "object": "response",
+            "created_at": 1795805494,
+            "status": "completed",
+            "error": null,
+            "incomplete_details": null,
+            "model": "openai/gpt-6-luna",
+            "instructions": "Answer from this conversation.",
+            "max_output_tokens": 256,
+            "metadata": {},
+            "parallel_tool_calls": true,
+            "previous_response_id": null,
+            "reasoning": {
+              "effort": null,
+              "summary": null
+            },
+            "store": false,
+            "temperature": null,
+            "text": {
+              "format": {
+                "type": "text"
+              }
+            },
+            "tool_choice": "auto",
+            "tools": [],
+            "top_p": null,
+            "truncation": "disabled",
+            "user": null,
+            "output": [
+              {
+                "id": "msg_17c16603cbc3412183ebc0e51a934616_0",
+                "type": "message",
+                "status": "completed",
+                "role": "assistant",
+                "content": [
+                  {
+                    "type": "output_text",
+                    "text": "NOT_FOUND",
+                    "annotations": []
+                  }
+                ]
+              }
+            ],
+            "usage": {
+              "total_tokens": 89,
+              "input_tokens": 45,
+              "input_tokens_details": {
+                "cached_tokens": 0
+              },
+              "output_tokens": 44,
+              "output_tokens_details": {
+                "reasoning_tokens": 36
+              }
+            }
+          },
+          "start": 751171.681633916,
+          "started_utc": "2026-11-27T18:51:33.212638+00:00",
+          "ttft_ms": null,
+          "connection_ms": 36.22516698669642,
+          "end": 751172.55283575,
+          "elapsed_ms": 871.2018340593204,
+          "name": "fresh",
+          "attempt_reason": "initial",
+          "model": "openai/gpt-6-luna",
+          "request": {
+            "method": "POST",
+            "headers": {
+              "Content-Type": "application/json",
+              "X-Moss-System-Prompt": "off",
+              "X-Moss-Retrieve": "off",
+              "X-Moss-Cache": "off",
+              "Authorization": "[REDACTED]"
+            },
+            "body": {
+              "model": "openai/gpt-6-luna",
+              "instructions": "Answer from this conversation.",
+              "input": "What code word did I give earlier? Reply with only the code or NOT_FOUND.",
+              "max_output_tokens": 256
+            },
+            "wire": "json",
+            "path": "/v1/responses"
+          },
+          "credential_echo": "[REDACTED]",
+          "usage": {
+            "total_tokens": 89,
+            "input_tokens": 45,
+            "input_tokens_details": {
+              "cached_tokens": 0
+            },
+            "output_tokens": 44,
+            "output_tokens_details": {
+              "reasoning_tokens": 36
+            }
+          },
+          "raw_text": "NOT_FOUND",
+          "reply_cache_hit": false,
+          "retrievals": 0,
+          "retrieval_cost_usd": 0.0,
+          "computed_cost_usd": 2.65e-05,
+          "request_id_ok": true,
+          "overlap_error": false
+        }
+      ]
+    },
+    {
+      "status": "PASS",
+      "notes": [],
+      "attempts": [
+        {
+          "http_status": 400,
+          "headers": {
+            "content-length": "210",
+            "content-type": "application/json",
+            "date": "Fri, 27 Nov 2026 18:51:33 GMT",
+            "server": "uvicorn",
+            "vary": "Origin",
+            "via": "1.1 Caddy, 1.1 google",
+            "x-moss-request-id": "47a2cbe13b134c30b1d622e8d0cfa3ce",
+            "alt-svc": "clear"
+          },
+          "response": {
+            "error": {
+              "message": "previous_response_id is not supported. Send the whole conversation in input.",
+              "type": "invalid_request_error",
+              "code": "unsupported_parameter",
+              "request_id": "47a2cbe13b134c30b1d622e8d0cfa3ce"
+            }
+          },
+          "start": 751172.604621833,
+          "started_utc": "2026-11-27T18:51:34.135616+00:00",
+          "ttft_ms": null,
+          "connection_ms": 35.26725003030151,
+          "end": 751172.673308708,
+          "elapsed_ms": 68.68687504902482,
+          "name": "previous_response_id",
+          "attempt_reason": "initial",
+          "model": "openai/gpt-6-luna",
+          "request": {
+            "method": "POST",
+            "headers": {
+              "Content-Type": "application/json",
+              "X-Moss-System-Prompt": "off",
+              "X-Moss-Retrieve": "off",
+              "X-Moss-Cache": "off",
+              "Authorization": "[REDACTED]"
+            },
+            "body": {
+              "model": "openai/gpt-6-luna",
+              "instructions": "Reply with exactly: PONG",
+              "input": "hello",
+              "max_output_tokens": 256,
+              "previous_response_id": "resp_qa_missing"
+            },
+            "wire": "json",
+            "path": "/v1/responses"
+          },
+          "credential_echo": "[REDACTED]",
+          "usage": null,
+          "raw_text": "",
+          "reply_cache_hit": false,
+          "retrievals": 0,
+          "retrieval_cost_usd": 0.0,
+          "computed_cost_usd": 0.0,
+          "request_id_ok": true,
+          "overlap_error": false
+        },
+        {
+          "http_status": 400,
+          "headers": {
+            "content-length": "202",
+            "content-type": "application/json",
+            "date": "Fri, 27 Nov 2026 18:51:34 GMT",
+            "server": "uvicorn",
+            "vary": "Origin",
+            "via": "1.1 Caddy, 1.1 google",
+            "x-moss-request-id": "a54c043d39b84ec2b637fdbb2ec21d4a",
+            "alt-svc": "clear"
+          },
+          "response": {
+            "error": {
+              "message": "conversation is not supported. Send the whole conversation in input.",
+              "type": "invalid_request_error",
+              "code": "unsupported_parameter",
+              "request_id": "a54c043d39b84ec2b637fdbb2ec21d4a"
+            }
+          },
+          "start": 751173.276407458,
+          "started_utc": "2026-11-27T18:51:34.807397+00:00",
+          "ttft_ms": null,
+          "connection_ms": 38.30929205287248,
+          "end": 751173.424655458,
+          "elapsed_ms": 148.24799995403737,
+          "name": "conversation",
+          "attempt_reason": "initial",
+          "model": "openai/gpt-6-luna",
+          "request": {
+            "method": "POST",
+            "headers": {
+              "Content-Type": "application/json",
+              "X-Moss-System-Prompt": "off",
+              "X-Moss-Retrieve": "off",
+              "X-Moss-Cache": "off",
+              "Authorization": "[REDACTED]"
+            },
+            "body": {
+              "model": "openai/gpt-6-luna",
+              "instructions": "Reply with exactly: PONG",
+              "input": "hello",
+              "max_output_tokens": 256,
+              "conversation": "conv_qa_missing"
+            },
+            "wire": "json",
+            "path": "/v1/responses"
+          },
+          "credential_echo": "[REDACTED]",
+          "usage": null,
+          "raw_text": "",
+          "reply_cache_hit": false,
+          "retrievals": 0,
+          "retrieval_cost_usd": 0.0,
+          "computed_cost_usd": 0.0,
+          "request_id_ok": true,
+          "overlap_error": false
+        },
+        {
+          "http_status": 200,
+          "headers": {
+            "content-length": "854",
+            "content-type": "application/json",
+            "date": "Fri, 27 Nov 2026 18:51:35 GMT",
+            "server": "uvicorn",
+            "vary": "Origin",
+            "via": "1.1 Caddy, 1.1 google",
+            "x-moss-request-id": "d7a1461adcd94eba91df4a852a6ad018",
+            "x-moss-retrieve-ms": "0.0",
+            "x-ratelimit-limit-requests": "300",
+            "x-ratelimit-limit-tokens": "1000000",
+            "x-ratelimit-remaining-requests": "49",
+            "x-ratelimit-remaining-tokens": "999917",
+            "x-ratelimit-reset-requests": "1s",
+            "x-ratelimit-reset-tokens": "1s",
+            "alt-svc": "clear"
+          },
+          "response": {
+            "id": "resp_d7a1461adcd94eba91df4a852a6ad018",
+            "object": "response",
+            "created_at": 1795805497,
+            "status": "completed",
+            "error": null,
+            "incomplete_details": null,
+            "model": "openai/gpt-6-luna",
+            "instructions": "Answer from this conversation.",
+            "max_output_tokens": 256,
+            "metadata": {},
+            "parallel_tool_calls": true,
+            "previous_response_id": null,
+            "reasoning": {
+              "effort": null,
+              "summary": null
+            },
+            "store": false,
+            "temperature": null,
+            "text": {
+              "format": {
+                "type": "text"
+              }
+            },
+            "tool_choice": "auto",
+            "tools": [],
+            "top_p": null,
+            "truncation": "disabled",
+            "user": null,
+            "output": [
+              {
+                "id": "msg_d7a1461adcd94eba91df4a852a6ad018_0",
+                "type": "message",
+                "status": "completed",
+                "role": "assistant",
+                "content": [
+                  {
+                    "type": "output_text",
+                    "text": "KIWI-5521",
+                    "annotations": []
+                  }
+                ]
+              }
+            ],
+            "usage": {
+              "total_tokens": 107,
+              "input_tokens": 72,
+              "input_tokens_details": {
+                "cached_tokens": 0
+              },
+              "output_tokens": 35,
+              "output_tokens_details": {
+                "reasoning_tokens": 24
+              }
+            }
+          },
+          "start": 751173.943705916,
+          "started_utc": "2026-11-27T18:51:35.474691+00:00",
+          "ttft_ms": null,
+          "connection_ms": 45.70887493900955,
+          "end": 751175.813024916,
+          "elapsed_ms": 1869.3189999321476,
+          "name": "replayed",
+          "attempt_reason": "initial",
+          "model": "openai/gpt-6-luna",
+          "request": {
+            "method": "POST",
+            "headers": {
+              "Content-Type": "application/json",
+              "X-Moss-System-Prompt": "off",
+              "X-Moss-Retrieve": "off",
+              "X-Moss-Cache": "off",
+              "Authorization": "[REDACTED]"
+            },
+            "body": {
+              "model": "openai/gpt-6-luna",
+              "instructions": "Answer from this conversation.",
+              "input": [
+                {
+                  "role": "user",
+                  "content": "Remember the code word KIWI-5521."
+                },
+                {
+                  "role": "assistant",
+                  "content": "I will remember that code word."
+                },
+                {
+                  "role": "user",
+                  "content": "What code word did I give earlier? Reply with only the code or NOT_FOUND."
+                }
+              ],
+              "max_output_tokens": 256
+            },
+            "wire": "json",
+            "path": "/v1/responses"
+          },
+          "credential_echo": "[REDACTED]",
+          "usage": {
+            "total_tokens": 107,
+            "input_tokens": 72,
+            "input_tokens_details": {
+              "cached_tokens": 0
+            },
+            "output_tokens": 35,
+            "output_tokens_details": {
+              "reasoning_tokens": 24
+            }
+          },
+          "raw_text": "KIWI-5521",
+          "reply_cache_hit": false,
+          "retrievals": 0,
+          "retrieval_cost_usd": 0.0,
+          "computed_cost_usd": 2.47e-05,
+          "request_id_ok": true,
+          "overlap_error": false
+        },
+        {
+          "http_status": 200,
+          "headers": {
+            "content-length": "853",
+            "content-type": "application/json",
+            "date": "Fri, 27 Nov 2026 18:51:36 GMT",
+            "server": "uvicorn",
+            "vary": "Origin",
+            "via": "1.1 Caddy, 1.1 google",
+            "x-moss-request-id": "f53341da199149a6990ccbba7c5eeeed",
+            "x-moss-retrieve-ms": "0.0",
+            "x-ratelimit-limit-requests": "300",
+            "x-ratelimit-limit-tokens": "1000000",
+            "x-ratelimit-remaining-requests": "49",
+            "x-ratelimit-remaining-tokens": "999951",
+            "x-ratelimit-reset-requests": "1s",
+            "x-ratelimit-reset-tokens": "1s",
+            "alt-svc": "clear"
+          },
+          "response": {
+            "id": "resp_f53341da199149a6990ccbba7c5eeeed",
+            "object": "response",
+            "created_at": 1795805498,
+            "status": "completed",
+            "error": null,
+            "incomplete_details": null,
+            "model": "openai/gpt-6-luna",
+            "instructions": "Answer from this conversation.",
+            "max_output_tokens": 256,
+            "metadata": {},
+            "parallel_tool_calls": true,
+            "previous_response_id": null,
+            "reasoning": {
+              "effort": null,
+              "summary": null
+            },
+            "store": false,
+            "temperature": null,
+            "text": {
+              "format": {
+                "type": "text"
+              }
+            },
+            "tool_choice": "auto",
+            "tools": [],
+            "top_p": null,
+            "truncation": "disabled",
+            "user": null,
+            "output": [
+              {
+                "id": "msg_f53341da199149a6990ccbba7c5eeeed_0",
+                "type": "message",
+                "status": "completed",
+                "role": "assistant",
+                "content": [
+                  {
+                    "type": "output_text",
+                    "text": "NOT_FOUND",
+                    "annotations": []
+                  }
+                ]
+              }
+            ],
+            "usage": {
+              "total_tokens": 72,
+              "input_tokens": 45,
+              "input_tokens_details": {
+                "cached_tokens": 0
+              },
+              "output_tokens": 27,
+              "output_tokens_details": {
+                "reasoning_tokens": 19
+              }
+            }
+          },
+          "start": 751175.862240125,
+          "started_utc": "2026-11-27T18:51:37.393200+00:00",
+          "ttft_ms": null,
+          "connection_ms": 37.79208299238235,
+          "end": 751176.819735375,
+          "elapsed_ms": 957.4952500406653,
+          "name": "fresh",
+          "attempt_reason": "initial",
+          "model": "openai/gpt-6-luna",
+          "request": {
+            "method": "POST",
+            "headers": {
+              "Content-Type": "application/json",
+              "X-Moss-System-Prompt": "off",
+              "X-Moss-Retrieve": "off",
+              "X-Moss-Cache": "off",
+              "Authorization": "[REDACTED]"
+            },
+            "body": {
+              "model": "openai/gpt-6-luna",
+              "instructions": "Answer from this conversation.",
+              "input": "What code word did I give earlier? Reply with only the code or NOT_FOUND.",
+              "max_output_tokens": 256
+            },
+            "wire": "json",
+            "path": "/v1/responses"
+          },
+          "credential_echo": "[REDACTED]",
+          "usage": {
+            "total_tokens": 72,
+            "input_tokens": 45,
+            "input_tokens_details": {
+              "cached_tokens": 0
+            },
+            "output_tokens": 27,
+            "output_tokens_details": {
+              "reasoning_tokens": 19
+            }
+          },
+          "raw_text": "NOT_FOUND",
+          "reply_cache_hit": false,
+          "retrievals": 0,
+          "retrieval_cost_usd": 0.0,
+          "computed_cost_usd": 1.8e-05,
+          "request_id_ok": true,
+          "overlap_error": false
+        }
+      ]
+    },
+    {
+      "status": "PASS",
+      "notes": [],
+      "attempts": [
+        {
+          "http_status": 400,
+          "headers": {
+            "content-length": "210",
+            "content-type": "application/json",
+            "date": "Fri, 27 Nov 2026 18:51:37 GMT",
+            "server": "uvicorn",
+            "vary": "Origin",
+            "via": "1.1 Caddy, 1.1 google",
+            "x-moss-request-id": "1934715a94c149daa2b01c6d0a28b696",
+            "alt-svc": "clear"
+          },
+          "response": {
+            "error": {
+              "message": "previous_response_id is not supported. Send the whole conversation in input.",
+              "type": "invalid_request_error",
+              "code": "unsupported_parameter",
+              "request_id": "1934715a94c149daa2b01c6d0a28b696"
+            }
+          },
+          "start": 751176.875811916,
+          "started_utc": "2026-11-27T18:51:38.406761+00:00",
+          "ttft_ms": null,
+          "connection_ms": 34.06812506727874,
+          "end": 751176.950465791,
+          "elapsed_ms": 74.65387508273125,
+          "name": "previous_response_id",
+          "attempt_reason": "initial",
+          "model": "openai/gpt-6-luna",
+          "request": {
+            "method": "POST",
+            "headers": {
+              "Content-Type": "application/json",
+              "X-Moss-System-Prompt": "off",
+              "X-Moss-Retrieve": "off",
+              "X-Moss-Cache": "off",
+              "Authorization": "[REDACTED]"
+            },
+            "body": {
+              "model": "openai/gpt-6-luna",
+              "instructions": "Reply with exactly: PONG",
+              "input": "hello",
+              "max_output_tokens": 256,
+              "previous_response_id": "resp_qa_missing"
+            },
+            "wire": "json",
+            "path": "/v1/responses"
+          },
+          "credential_echo": "[REDACTED]",
+          "usage": null,
+          "raw_text": "",
+          "reply_cache_hit": false,
+          "retrievals": 0,
+          "retrieval_cost_usd": 0.0,
+          "computed_cost_usd": 0.0,
+          "request_id_ok": true,
+          "overlap_error": false
+        },
+        {
+          "http_status": 400,
+          "headers": {
+            "content-length": "202",
+            "content-type": "application/json",
+            "date": "Fri, 27 Nov 2026 18:51:38 GMT",
+            "server": "uvicorn",
+            "vary": "Origin",
+            "via": "1.1 Caddy, 1.1 google",
+            "x-moss-request-id": "c8774c78405b4ba78756be6319f4a485",
+            "alt-svc": "clear"
+          },
+          "response": {
+            "error": {
+              "message": "conversation is not supported. Send the whole conversation in input.",
+              "type": "invalid_request_error",
+              "code": "unsupported_parameter",
+              "request_id": "c8774c78405b4ba78756be6319f4a485"
+            }
+          },
+          "start": 751177.543675166,
+          "started_utc": "2026-11-27T18:51:39.074622+00:00",
+          "ttft_ms": null,
+          "connection_ms": 156.7229999927804,
+          "end": 751177.749997375,
+          "elapsed_ms": 206.32220897823572,
+          "name": "conversation",
+          "attempt_reason": "initial",
+          "model": "openai/gpt-6-luna",
+          "request": {
+            "method": "POST",
+            "headers": {
+              "Content-Type": "application/json",
+              "X-Moss-System-Prompt": "off",
+              "X-Moss-Retrieve": "off",
+              "X-Moss-Cache": "off",
+              "Authorization": "[REDACTED]"
+            },
+            "body": {
+              "model": "openai/gpt-6-luna",
+              "instructions": "Reply with exactly: PONG",
+              "input": "hello",
+              "max_output_tokens": 256,
+              "conversation": "conv_qa_missing"
+            },
+            "wire": "json",
+            "path": "/v1/responses"
+          },
+          "credential_echo": "[REDACTED]",
+          "usage": null,
+          "raw_text": "",
+          "reply_cache_hit": false,
+          "retrievals": 0,
+          "retrieval_cost_usd": 0.0,
+          "computed_cost_usd": 0.0,
+          "request_id_ok": true,
+          "overlap_error": false
+        },
+        {
+          "http_status": 200,
+          "headers": {
+            "content-length": "854",
+            "content-type": "application/json",
+            "date": "Fri, 27 Nov 2026 18:51:39 GMT",
+            "server": "uvicorn",
+            "vary": "Origin",
+            "via": "1.1 Caddy, 1.1 google",
+            "x-moss-request-id": "dbad20dca6b745a49ff0d233da93cc90",
+            "x-moss-retrieve-ms": "0.0",
+            "x-ratelimit-limit-requests": "300",
+            "x-ratelimit-limit-tokens": "1000000",
+            "x-ratelimit-remaining-requests": "49",
+            "x-ratelimit-remaining-tokens": "999917",
+            "x-ratelimit-reset-requests": "1s",
+            "x-ratelimit-reset-tokens": "1s",
+            "alt-svc": "clear"
+          },
+          "response": {
+            "id": "resp_dbad20dca6b745a49ff0d233da93cc90",
+            "object": "response",
+            "created_at": 1795805500,
+            "status": "completed",
+            "error": null,
+            "incomplete_details": null,
+            "model": "openai/gpt-6-luna",
+            "instructions": "Answer from this conversation.",
+            "max_output_tokens": 256,
+            "metadata": {},
+            "parallel_tool_calls": true,
+            "previous_response_id": null,
+            "reasoning": {
+              "effort": null,
+              "summary": null
+            },
+            "store": false,
+            "temperature": null,
+            "text": {
+              "format": {
+                "type": "text"
+              }
+            },
+            "tool_choice": "auto",
+            "tools": [],
+            "top_p": null,
+            "truncation": "disabled",
+            "user": null,
+            "output": [
+              {
+                "id": "msg_dbad20dca6b745a49ff0d233da93cc90_0",
+                "type": "message",
+                "status": "completed",
+                "role": "assistant",
+                "content": [
+                  {
+                    "type": "output_text",
+                    "text": "KIWI-5521",
+                    "annotations": []
+                  }
+                ]
+              }
+            ],
+            "usage": {
+              "total_tokens": 104,
+              "input_tokens": 72,
+              "input_tokens_details": {
+                "cached_tokens": 0
+              },
+              "output_tokens": 32,
+              "output_tokens_details": {
+                "reasoning_tokens": 21
+              }
+            }
+          },
+          "start": 751178.211188375,
+          "started_utc": "2026-11-27T18:51:39.742128+00:00",
+          "ttft_ms": null,
+          "connection_ms": 53.821624955162406,
+          "end": 751179.284830375,
+          "elapsed_ms": 1073.6419999739155,
+          "name": "replayed",
+          "attempt_reason": "initial",
+          "model": "openai/gpt-6-luna",
+          "request": {
+            "method": "POST",
+            "headers": {
+              "Content-Type": "application/json",
+              "X-Moss-System-Prompt": "off",
+              "X-Moss-Retrieve": "off",
+              "X-Moss-Cache": "off",
+              "Authorization": "[REDACTED]"
+            },
+            "body": {
+              "model": "openai/gpt-6-luna",
+              "instructions": "Answer from this conversation.",
+              "input": [
+                {
+                  "role": "user",
+                  "content": "Remember the code word KIWI-5521."
+                },
+                {
+                  "role": "assistant",
+                  "content": "I will remember that code word."
+                },
+                {
+                  "role": "user",
+                  "content": "What code word did I give earlier? Reply with only the code or NOT_FOUND."
+                }
+              ],
+              "max_output_tokens": 256
+            },
+            "wire": "json",
+            "path": "/v1/responses"
+          },
+          "credential_echo": "[REDACTED]",
+          "usage": {
+            "total_tokens": 104,
+            "input_tokens": 72,
+            "input_tokens_details": {
+              "cached_tokens": 0
+            },
+            "output_tokens": 32,
+            "output_tokens_details": {
+              "reasoning_tokens": 21
+            }
+          },
+          "raw_text": "KIWI-5521",
+          "reply_cache_hit": false,
+          "retrievals": 0,
+          "retrieval_cost_usd": 0.0,
+          "computed_cost_usd": 2.3199999999999998e-05,
+          "request_id_ok": true,
+          "overlap_error": false
+        },
+        {
+          "http_status": 200,
+          "headers": {
+            "content-length": "853",
+            "content-type": "application/json",
+            "date": "Fri, 27 Nov 2026 18:51:40 GMT",
+            "server": "uvicorn",
+            "vary": "Origin",
+            "via": "1.1 Caddy, 1.1 google",
+            "x-moss-request-id": "2769d6599117409e8759456589b135b3",
+            "x-moss-retrieve-ms": "0.0",
+            "x-ratelimit-limit-requests": "300",
+            "x-ratelimit-limit-tokens": "1000000",
+            "x-ratelimit-remaining-requests": "49",
+            "x-ratelimit-remaining-tokens": "999951",
+            "x-ratelimit-reset-requests": "1s",
+            "x-ratelimit-reset-tokens": "1s",
+            "alt-svc": "clear"
+          },
+          "response": {
+            "id": "resp_2769d6599117409e8759456589b135b3",
+            "object": "response",
+            "created_at": 1795805501,
+            "status": "completed",
+            "error": null,
+            "incomplete_details": null,
+            "model": "openai/gpt-6-luna",
+            "instructions": "Answer from this conversation.",
+            "max_output_tokens": 256,
+            "metadata": {},
+            "parallel_tool_calls": true,
+            "previous_response_id": null,
+            "reasoning": {
+              "effort": null,
+              "summary": null
+            },
+            "store": false,
+            "temperature": null,
+            "text": {
+              "format": {
+                "type": "text"
+              }
+            },
+            "tool_choice": "auto",
+            "tools": [],
+            "top_p": null,
+            "truncation": "disabled",
+            "user": null,
+            "output": [
+              {
+                "id": "msg_2769d6599117409e8759456589b135b3_0",
+                "type": "message",
+                "status": "completed",
+                "role": "assistant",
+                "content": [
+                  {
+                    "type": "output_text",
+                    "text": "NOT_FOUND",
+                    "annotations": []
+                  }
+                ]
+              }
+            ],
+            "usage": {
+              "total_tokens": 72,
+              "input_tokens": 45,
+              "input_tokens_details": {
+                "cached_tokens": 0
+              },
+              "output_tokens": 27,
+              "output_tokens_details": {
+                "reasoning_tokens": 19
+              }
+            }
+          },
+          "start": 751179.339691875,
+          "started_utc": "2026-11-27T18:51:40.870615+00:00",
+          "ttft_ms": null,
+          "connection_ms": 34.112999914214015,
+          "end": 751180.240609916,
+          "elapsed_ms": 900.918041006662,
+          "name": "fresh",
+          "attempt_reason": "initial",
+          "model": "openai/gpt-6-luna",
+          "request": {
+            "method": "POST",
+            "headers": {
+              "Content-Type": "application/json",
+              "X-Moss-System-Prompt": "off",
+              "X-Moss-Retrieve": "off",
+              "X-Moss-Cache": "off",
+              "Authorization": "[REDACTED]"
+            },
+            "body": {
+              "model": "openai/gpt-6-luna",
+              "instructions": "Answer from this conversation.",
+              "input": "What code word did I give earlier? Reply with only the code or NOT_FOUND.",
+              "max_output_tokens": 256
+            },
+            "wire": "json",
+            "path": "/v1/responses"
+          },
+          "credential_echo": "[REDACTED]",
+          "usage": {
+            "total_tokens": 72,
+            "input_tokens": 45,
+            "input_tokens_details": {
+              "cached_tokens": 0
+            },
+            "output_tokens": 27,
+            "output_tokens_details": {
+              "reasoning_tokens": 19
+            }
+          },
+          "raw_text": "NOT_FOUND",
+          "reply_cache_hit": false,
+          "retrievals": 0,
+          "retrieval_cost_usd": 0.0,
+          "computed_cost_usd": 1.8e-05,
+          "request_id_ok": true,
+          "overlap_error": false
+        }
+      ]
+    }
+  ],
+  "notes": [],
+  "known_cost_usd": 0.0001381,
+  "unknown_cost_attempts": 0
+}

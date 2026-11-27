@@ -1,0 +1,1021 @@
+{
+  "id": "stream",
+  "tier": "core",
+  "review_criterion": "Valid complete SSE reconstructs hello.",
+  "status": "PASS",
+  "pass_rate": 1.0,
+  "duration_s": 4.7279024589806795,
+  "runs": [
+    {
+      "status": "PASS",
+      "notes": [],
+      "attempts": [
+        {
+          "http_status": 200,
+          "headers": {
+            "content-type": "text/event-stream; charset=utf-8",
+            "date": "Fri, 27 Nov 2026 18:41:14 GMT",
+            "server": "uvicorn",
+            "vary": "Origin",
+            "via": "1.1 Caddy, 1.1 google",
+            "x-moss-request-id": "9dec6192832c4d1d89e2e8c630914865",
+            "x-moss-retrieve-ms": "0.0",
+            "x-ratelimit-limit-requests": "300",
+            "x-ratelimit-limit-tokens": "1000000",
+            "x-ratelimit-remaining-requests": "49",
+            "x-ratelimit-remaining-tokens": "999969",
+            "x-ratelimit-reset-requests": "1s",
+            "x-ratelimit-reset-tokens": "1s",
+            "alt-svc": "clear",
+            "transfer-encoding": "chunked"
+          },
+          "response": {
+            "id": "resp_9dec6192832c4d1d89e2e8c630914865",
+            "object": "response",
+            "created_at": 1795804875,
+            "status": "completed",
+            "error": null,
+            "incomplete_details": null,
+            "model": "minimax/minimax-m3.1-flash",
+            "instructions": "Reply with exactly: hello",
+            "max_output_tokens": 64,
+            "metadata": {},
+            "parallel_tool_calls": true,
+            "previous_response_id": null,
+            "reasoning": {
+              "effort": null,
+              "summary": null
+            },
+            "store": false,
+            "temperature": null,
+            "text": {
+              "format": {
+                "type": "text"
+              }
+            },
+            "tool_choice": "auto",
+            "tools": [],
+            "top_p": null,
+            "truncation": "disabled",
+            "user": null,
+            "output": [
+              {
+                "id": "msg_9dec6192832c4d1d89e2e8c630914865_0",
+                "type": "message",
+                "status": "completed",
+                "role": "assistant",
+                "content": [
+                  {
+                    "type": "output_text",
+                    "text": "hello",
+                    "annotations": []
+                  }
+                ]
+              }
+            ],
+            "usage": {
+              "total_tokens": 217,
+              "input_tokens": 201,
+              "input_tokens_details": {
+                "cached_tokens": 0
+              },
+              "output_tokens": 16,
+              "output_tokens_details": {
+                "reasoning_tokens": 12
+              }
+            }
+          },
+          "start": 750552.7042615,
+          "started_utc": "2026-11-27T18:41:14.240692+00:00",
+          "ttft_ms": 1541.4546249667183,
+          "connection_ms": 349.8329999856651,
+          "response_sse": "event: response.created\ndata: {\"type\": \"response.created\", \"sequence_number\": 0, \"response\": {\"id\": \"resp_9dec6192832c4d1d89e2e8c630914865\", \"object\": \"response\", \"created_at\": 1795804875, \"status\": \"in_progress\", \"error\": null, \"incomplete_details\": null, \"model\": \"minimax/minimax-m3.1-flash\", \"instructions\": \"Reply with exactly: hello\", \"max_output_tokens\": 64, \"metadata\": {}, \"parallel_tool_calls\": true, \"previous_response_id\": null, \"reasoning\": {\"effort\": null, \"summary\": null}, \"store\": false, \"temperature\": null, \"text\": {\"format\": {\"type\": \"text\"}}, \"tool_choice\": \"auto\", \"tools\": [], \"top_p\": null, \"truncation\": \"disabled\", \"user\": null, \"output\": [], \"usage\": null}}\n\nevent: response.in_progress\ndata: {\"type\": \"response.in_progress\", \"sequence_number\": 1, \"response\": {\"id\": \"resp_9dec6192832c4d1d89e2e8c630914865\", \"object\": \"response\", \"created_at\": 1795804875, \"status\": \"in_progress\", \"error\": null, \"incomplete_details\": null, \"model\": \"minimax/minimax-m3.1-flash\", \"instructions\": \"Reply with exactly: hello\", \"max_output_tokens\": 64, \"metadata\": {}, \"parallel_tool_calls\": true, \"previous_response_id\": null, \"reasoning\": {\"effort\": null, \"summary\": null}, \"store\": false, \"temperature\": null, \"text\": {\"format\": {\"type\": \"text\"}}, \"tool_choice\": \"auto\", \"tools\": [], \"top_p\": null, \"truncation\": \"disabled\", \"user\": null, \"output\": [], \"usage\": null}}\n\nevent: response.output_item.added\ndata: {\"type\": \"response.output_item.added\", \"sequence_number\": 2, \"output_index\": 0, \"item\": {\"id\": \"msg_9dec6192832c4d1d89e2e8c630914865_0\", \"type\": \"message\", \"status\": \"in_progress\", \"role\": \"assistant\", \"content\": []}}\n\nevent: response.content_part.added\ndata: {\"type\": \"response.content_part.added\", \"sequence_number\": 3, \"item_id\": \"msg_9dec6192832c4d1d89e2e8c630914865_0\", \"output_index\": 0, \"content_index\": 0, \"part\": {\"type\": \"output_text\", \"text\": \"\", \"annotations\": []}}\n\nevent: response.output_text.delta\ndata: {\"type\": \"response.output_text.delta\", \"sequence_number\": 4, \"item_id\": \"msg_9dec6192832c4d1d89e2e8c630914865_0\", \"output_index\": 0, \"content_index\": 0, \"delta\": \"hello\"}\n\nevent: response.output_text.done\ndata: {\"type\": \"response.output_text.done\", \"sequence_number\": 5, \"item_id\": \"msg_9dec6192832c4d1d89e2e8c630914865_0\", \"output_index\": 0, \"content_index\": 0, \"text\": \"hello\"}\n\nevent: response.content_part.done\ndata: {\"type\": \"response.content_part.done\", \"sequence_number\": 6, \"item_id\": \"msg_9dec6192832c4d1d89e2e8c630914865_0\", \"output_index\": 0, \"content_index\": 0, \"part\": {\"type\": \"output_text\", \"text\": \"hello\", \"annotations\": []}}\n\nevent: response.output_item.done\ndata: {\"type\": \"response.output_item.done\", \"sequence_number\": 7, \"output_index\": 0, \"item\": {\"id\": \"msg_9dec6192832c4d1d89e2e8c630914865_0\", \"type\": \"message\", \"status\": \"completed\", \"role\": \"assistant\", \"content\": [{\"type\": \"output_text\", \"text\": \"hello\", \"annotations\": []}]}}\n\nevent: response.completed\ndata: {\"type\": \"response.completed\", \"sequence_number\": 8, \"response\": {\"id\": \"resp_9dec6192832c4d1d89e2e8c630914865\", \"object\": \"response\", \"created_at\": 1795804875, \"status\": \"completed\", \"error\": null, \"incomplete_details\": null, \"model\": \"minimax/minimax-m3.1-flash\", \"instructions\": \"Reply with exactly: hello\", \"max_output_tokens\": 64, \"metadata\": {}, \"parallel_tool_calls\": true, \"previous_response_id\": null, \"reasoning\": {\"effort\": null, \"summary\": null}, \"store\": false, \"temperature\": null, \"text\": {\"format\": {\"type\": \"text\"}}, \"tool_choice\": \"auto\", \"tools\": [], \"top_p\": null, \"truncation\": \"disabled\", \"user\": null, \"output\": [{\"id\": \"msg_9dec6192832c4d1d89e2e8c630914865_0\", \"type\": \"message\", \"status\": \"completed\", \"role\": \"assistant\", \"content\": [{\"type\": \"output_text\", \"text\": \"hello\", \"annotations\": []}]}], \"usage\": {\"total_tokens\": 217, \"input_tokens\": 201, \"input_tokens_details\": {\"cached_tokens\": 0}, \"output_tokens\": 16, \"output_tokens_details\": {\"reasoning_tokens\": 12}}}}\n",
+          "events": [
+            {
+              "type": "response.created",
+              "sequence_number": 0,
+              "response": {
+                "id": "resp_9dec6192832c4d1d89e2e8c630914865",
+                "object": "response",
+                "created_at": 1795804875,
+                "status": "in_progress",
+                "error": null,
+                "incomplete_details": null,
+                "model": "minimax/minimax-m3.1-flash",
+                "instructions": "Reply with exactly: hello",
+                "max_output_tokens": 64,
+                "metadata": {},
+                "parallel_tool_calls": true,
+                "previous_response_id": null,
+                "reasoning": {
+                  "effort": null,
+                  "summary": null
+                },
+                "store": false,
+                "temperature": null,
+                "text": {
+                  "format": {
+                    "type": "text"
+                  }
+                },
+                "tool_choice": "auto",
+                "tools": [],
+                "top_p": null,
+                "truncation": "disabled",
+                "user": null,
+                "output": [],
+                "usage": null
+              }
+            },
+            {
+              "type": "response.in_progress",
+              "sequence_number": 1,
+              "response": {
+                "id": "resp_9dec6192832c4d1d89e2e8c630914865",
+                "object": "response",
+                "created_at": 1795804875,
+                "status": "in_progress",
+                "error": null,
+                "incomplete_details": null,
+                "model": "minimax/minimax-m3.1-flash",
+                "instructions": "Reply with exactly: hello",
+                "max_output_tokens": 64,
+                "metadata": {},
+                "parallel_tool_calls": true,
+                "previous_response_id": null,
+                "reasoning": {
+                  "effort": null,
+                  "summary": null
+                },
+                "store": false,
+                "temperature": null,
+                "text": {
+                  "format": {
+                    "type": "text"
+                  }
+                },
+                "tool_choice": "auto",
+                "tools": [],
+                "top_p": null,
+                "truncation": "disabled",
+                "user": null,
+                "output": [],
+                "usage": null
+              }
+            },
+            {
+              "type": "response.output_item.added",
+              "sequence_number": 2,
+              "output_index": 0,
+              "item": {
+                "id": "msg_9dec6192832c4d1d89e2e8c630914865_0",
+                "type": "message",
+                "status": "in_progress",
+                "role": "assistant",
+                "content": []
+              }
+            },
+            {
+              "type": "response.content_part.added",
+              "sequence_number": 3,
+              "item_id": "msg_9dec6192832c4d1d89e2e8c630914865_0",
+              "output_index": 0,
+              "content_index": 0,
+              "part": {
+                "type": "output_text",
+                "text": "",
+                "annotations": []
+              }
+            },
+            {
+              "type": "response.output_text.delta",
+              "sequence_number": 4,
+              "item_id": "msg_9dec6192832c4d1d89e2e8c630914865_0",
+              "output_index": 0,
+              "content_index": 0,
+              "delta": "hello"
+            },
+            {
+              "type": "response.output_text.done",
+              "sequence_number": 5,
+              "item_id": "msg_9dec6192832c4d1d89e2e8c630914865_0",
+              "output_index": 0,
+              "content_index": 0,
+              "text": "hello"
+            },
+            {
+              "type": "response.content_part.done",
+              "sequence_number": 6,
+              "item_id": "msg_9dec6192832c4d1d89e2e8c630914865_0",
+              "output_index": 0,
+              "content_index": 0,
+              "part": {
+                "type": "output_text",
+                "text": "hello",
+                "annotations": []
+              }
+            },
+            {
+              "type": "response.output_item.done",
+              "sequence_number": 7,
+              "output_index": 0,
+              "item": {
+                "id": "msg_9dec6192832c4d1d89e2e8c630914865_0",
+                "type": "message",
+                "status": "completed",
+                "role": "assistant",
+                "content": [
+                  {
+                    "type": "output_text",
+                    "text": "hello",
+                    "annotations": []
+                  }
+                ]
+              }
+            },
+            {
+              "type": "response.completed",
+              "sequence_number": 8,
+              "response": {
+                "id": "resp_9dec6192832c4d1d89e2e8c630914865",
+                "object": "response",
+                "created_at": 1795804875,
+                "status": "completed",
+                "error": null,
+                "incomplete_details": null,
+                "model": "minimax/minimax-m3.1-flash",
+                "instructions": "Reply with exactly: hello",
+                "max_output_tokens": 64,
+                "metadata": {},
+                "parallel_tool_calls": true,
+                "previous_response_id": null,
+                "reasoning": {
+                  "effort": null,
+                  "summary": null
+                },
+                "store": false,
+                "temperature": null,
+                "text": {
+                  "format": {
+                    "type": "text"
+                  }
+                },
+                "tool_choice": "auto",
+                "tools": [],
+                "top_p": null,
+                "truncation": "disabled",
+                "user": null,
+                "output": [
+                  {
+                    "id": "msg_9dec6192832c4d1d89e2e8c630914865_0",
+                    "type": "message",
+                    "status": "completed",
+                    "role": "assistant",
+                    "content": [
+                      {
+                        "type": "output_text",
+                        "text": "hello",
+                        "annotations": []
+                      }
+                    ]
+                  }
+                ],
+                "usage": {
+                  "total_tokens": 217,
+                  "input_tokens": 201,
+                  "input_tokens_details": {
+                    "cached_tokens": 0
+                  },
+                  "output_tokens": 16,
+                  "output_tokens_details": {
+                    "reasoning_tokens": 12
+                  }
+                }
+              }
+            }
+          ],
+          "sse_errors": [],
+          "delta_text": "hello",
+          "end": 750554.246380041,
+          "elapsed_ms": 1542.1185409650207,
+          "name": "stream",
+          "attempt_reason": "initial",
+          "model": "minimax/minimax-m3.1-flash",
+          "request": {
+            "method": "POST",
+            "headers": {
+              "Content-Type": "application/json",
+              "X-Moss-System-Prompt": "off",
+              "X-Moss-Retrieve": "off",
+              "X-Moss-Cache": "off",
+              "Authorization": "[REDACTED]"
+            },
+            "body": {
+              "model": "minimax/minimax-m3.1-flash",
+              "instructions": "Reply with exactly: hello",
+              "input": "hello",
+              "max_output_tokens": 64,
+              "stream": true
+            },
+            "wire": "json",
+            "path": "/v1/responses"
+          },
+          "credential_echo": "[REDACTED]",
+          "usage": {
+            "total_tokens": 217,
+            "input_tokens": 201,
+            "input_tokens_details": {
+              "cached_tokens": 0
+            },
+            "output_tokens": 16,
+            "output_tokens_details": {
+              "reasoning_tokens": 12
+            }
+          },
+          "raw_text": "hello",
+          "reply_cache_hit": false,
+          "retrievals": 0,
+          "retrieval_cost_usd": 0.0,
+          "computed_cost_usd": 4.77e-05,
+          "request_id_ok": true,
+          "overlap_error": false
+        }
+      ]
+    },
+    {
+      "status": "PASS",
+      "notes": [],
+      "attempts": [
+        {
+          "http_status": 200,
+          "headers": {
+            "content-type": "text/event-stream; charset=utf-8",
+            "date": "Fri, 27 Nov 2026 18:41:16 GMT",
+            "server": "uvicorn",
+            "vary": "Origin",
+            "via": "1.1 Caddy, 1.1 google",
+            "x-moss-request-id": "8833dcf378664a71a20c16c3b2589b3e",
+            "x-moss-retrieve-ms": "0.0",
+            "x-ratelimit-limit-requests": "300",
+            "x-ratelimit-limit-tokens": "1000000",
+            "x-ratelimit-remaining-requests": "49",
+            "x-ratelimit-remaining-tokens": "999969",
+            "x-ratelimit-reset-requests": "1s",
+            "x-ratelimit-reset-tokens": "1s",
+            "alt-svc": "clear",
+            "transfer-encoding": "chunked"
+          },
+          "response": {
+            "id": "resp_8833dcf378664a71a20c16c3b2589b3e",
+            "object": "response",
+            "created_at": 1795804877,
+            "status": "completed",
+            "error": null,
+            "incomplete_details": null,
+            "model": "minimax/minimax-m3.1-flash",
+            "instructions": "Reply with exactly: hello",
+            "max_output_tokens": 64,
+            "metadata": {},
+            "parallel_tool_calls": true,
+            "previous_response_id": null,
+            "reasoning": {
+              "effort": null,
+              "summary": null
+            },
+            "store": false,
+            "temperature": null,
+            "text": {
+              "format": {
+                "type": "text"
+              }
+            },
+            "tool_choice": "auto",
+            "tools": [],
+            "top_p": null,
+            "truncation": "disabled",
+            "user": null,
+            "output": [
+              {
+                "id": "msg_8833dcf378664a71a20c16c3b2589b3e_0",
+                "type": "message",
+                "status": "completed",
+                "role": "assistant",
+                "content": [
+                  {
+                    "type": "output_text",
+                    "text": "hello",
+                    "annotations": []
+                  }
+                ]
+              }
+            ],
+            "usage": {
+              "total_tokens": 232,
+              "input_tokens": 201,
+              "input_tokens_details": {
+                "cached_tokens": 0
+              },
+              "output_tokens": 31,
+              "output_tokens_details": {
+                "reasoning_tokens": 27
+              }
+            }
+          },
+          "start": 750554.273567375,
+          "started_utc": "2026-11-27T18:41:15.810092+00:00",
+          "ttft_ms": 1644.4025409873575,
+          "connection_ms": 791.9882499845698,
+          "response_sse": "event: response.created\ndata: {\"type\": \"response.created\", \"sequence_number\": 0, \"response\": {\"id\": \"resp_8833dcf378664a71a20c16c3b2589b3e\", \"object\": \"response\", \"created_at\": 1795804877, \"status\": \"in_progress\", \"error\": null, \"incomplete_details\": null, \"model\": \"minimax/minimax-m3.1-flash\", \"instructions\": \"Reply with exactly: hello\", \"max_output_tokens\": 64, \"metadata\": {}, \"parallel_tool_calls\": true, \"previous_response_id\": null, \"reasoning\": {\"effort\": null, \"summary\": null}, \"store\": false, \"temperature\": null, \"text\": {\"format\": {\"type\": \"text\"}}, \"tool_choice\": \"auto\", \"tools\": [], \"top_p\": null, \"truncation\": \"disabled\", \"user\": null, \"output\": [], \"usage\": null}}\n\nevent: response.in_progress\ndata: {\"type\": \"response.in_progress\", \"sequence_number\": 1, \"response\": {\"id\": \"resp_8833dcf378664a71a20c16c3b2589b3e\", \"object\": \"response\", \"created_at\": 1795804877, \"status\": \"in_progress\", \"error\": null, \"incomplete_details\": null, \"model\": \"minimax/minimax-m3.1-flash\", \"instructions\": \"Reply with exactly: hello\", \"max_output_tokens\": 64, \"metadata\": {}, \"parallel_tool_calls\": true, \"previous_response_id\": null, \"reasoning\": {\"effort\": null, \"summary\": null}, \"store\": false, \"temperature\": null, \"text\": {\"format\": {\"type\": \"text\"}}, \"tool_choice\": \"auto\", \"tools\": [], \"top_p\": null, \"truncation\": \"disabled\", \"user\": null, \"output\": [], \"usage\": null}}\n\nevent: response.output_item.added\ndata: {\"type\": \"response.output_item.added\", \"sequence_number\": 2, \"output_index\": 0, \"item\": {\"id\": \"msg_8833dcf378664a71a20c16c3b2589b3e_0\", \"type\": \"message\", \"status\": \"in_progress\", \"role\": \"assistant\", \"content\": []}}\n\nevent: response.content_part.added\ndata: {\"type\": \"response.content_part.added\", \"sequence_number\": 3, \"item_id\": \"msg_8833dcf378664a71a20c16c3b2589b3e_0\", \"output_index\": 0, \"content_index\": 0, \"part\": {\"type\": \"output_text\", \"text\": \"\", \"annotations\": []}}\n\nevent: response.output_text.delta\ndata: {\"type\": \"response.output_text.delta\", \"sequence_number\": 4, \"item_id\": \"msg_8833dcf378664a71a20c16c3b2589b3e_0\", \"output_index\": 0, \"content_index\": 0, \"delta\": \"hello\"}\n\nevent: response.output_text.done\ndata: {\"type\": \"response.output_text.done\", \"sequence_number\": 5, \"item_id\": \"msg_8833dcf378664a71a20c16c3b2589b3e_0\", \"output_index\": 0, \"content_index\": 0, \"text\": \"hello\"}\n\nevent: response.content_part.done\ndata: {\"type\": \"response.content_part.done\", \"sequence_number\": 6, \"item_id\": \"msg_8833dcf378664a71a20c16c3b2589b3e_0\", \"output_index\": 0, \"content_index\": 0, \"part\": {\"type\": \"output_text\", \"text\": \"hello\", \"annotations\": []}}\n\nevent: response.output_item.done\ndata: {\"type\": \"response.output_item.done\", \"sequence_number\": 7, \"output_index\": 0, \"item\": {\"id\": \"msg_8833dcf378664a71a20c16c3b2589b3e_0\", \"type\": \"message\", \"status\": \"completed\", \"role\": \"assistant\", \"content\": [{\"type\": \"output_text\", \"text\": \"hello\", \"annotations\": []}]}}\n\nevent: response.completed\ndata: {\"type\": \"response.completed\", \"sequence_number\": 8, \"response\": {\"id\": \"resp_8833dcf378664a71a20c16c3b2589b3e\", \"object\": \"response\", \"created_at\": 1795804877, \"status\": \"completed\", \"error\": null, \"incomplete_details\": null, \"model\": \"minimax/minimax-m3.1-flash\", \"instructions\": \"Reply with exactly: hello\", \"max_output_tokens\": 64, \"metadata\": {}, \"parallel_tool_calls\": true, \"previous_response_id\": null, \"reasoning\": {\"effort\": null, \"summary\": null}, \"store\": false, \"temperature\": null, \"text\": {\"format\": {\"type\": \"text\"}}, \"tool_choice\": \"auto\", \"tools\": [], \"top_p\": null, \"truncation\": \"disabled\", \"user\": null, \"output\": [{\"id\": \"msg_8833dcf378664a71a20c16c3b2589b3e_0\", \"type\": \"message\", \"status\": \"completed\", \"role\": \"assistant\", \"content\": [{\"type\": \"output_text\", \"text\": \"hello\", \"annotations\": []}]}], \"usage\": {\"total_tokens\": 232, \"input_tokens\": 201, \"input_tokens_details\": {\"cached_tokens\": 0}, \"output_tokens\": 31, \"output_tokens_details\": {\"reasoning_tokens\": 27}}}}\n",
+          "events": [
+            {
+              "type": "response.created",
+              "sequence_number": 0,
+              "response": {
+                "id": "resp_8833dcf378664a71a20c16c3b2589b3e",
+                "object": "response",
+                "created_at": 1795804877,
+                "status": "in_progress",
+                "error": null,
+                "incomplete_details": null,
+                "model": "minimax/minimax-m3.1-flash",
+                "instructions": "Reply with exactly: hello",
+                "max_output_tokens": 64,
+                "metadata": {},
+                "parallel_tool_calls": true,
+                "previous_response_id": null,
+                "reasoning": {
+                  "effort": null,
+                  "summary": null
+                },
+                "store": false,
+                "temperature": null,
+                "text": {
+                  "format": {
+                    "type": "text"
+                  }
+                },
+                "tool_choice": "auto",
+                "tools": [],
+                "top_p": null,
+                "truncation": "disabled",
+                "user": null,
+                "output": [],
+                "usage": null
+              }
+            },
+            {
+              "type": "response.in_progress",
+              "sequence_number": 1,
+              "response": {
+                "id": "resp_8833dcf378664a71a20c16c3b2589b3e",
+                "object": "response",
+                "created_at": 1795804877,
+                "status": "in_progress",
+                "error": null,
+                "incomplete_details": null,
+                "model": "minimax/minimax-m3.1-flash",
+                "instructions": "Reply with exactly: hello",
+                "max_output_tokens": 64,
+                "metadata": {},
+                "parallel_tool_calls": true,
+                "previous_response_id": null,
+                "reasoning": {
+                  "effort": null,
+                  "summary": null
+                },
+                "store": false,
+                "temperature": null,
+                "text": {
+                  "format": {
+                    "type": "text"
+                  }
+                },
+                "tool_choice": "auto",
+                "tools": [],
+                "top_p": null,
+                "truncation": "disabled",
+                "user": null,
+                "output": [],
+                "usage": null
+              }
+            },
+            {
+              "type": "response.output_item.added",
+              "sequence_number": 2,
+              "output_index": 0,
+              "item": {
+                "id": "msg_8833dcf378664a71a20c16c3b2589b3e_0",
+                "type": "message",
+                "status": "in_progress",
+                "role": "assistant",
+                "content": []
+              }
+            },
+            {
+              "type": "response.content_part.added",
+              "sequence_number": 3,
+              "item_id": "msg_8833dcf378664a71a20c16c3b2589b3e_0",
+              "output_index": 0,
+              "content_index": 0,
+              "part": {
+                "type": "output_text",
+                "text": "",
+                "annotations": []
+              }
+            },
+            {
+              "type": "response.output_text.delta",
+              "sequence_number": 4,
+              "item_id": "msg_8833dcf378664a71a20c16c3b2589b3e_0",
+              "output_index": 0,
+              "content_index": 0,
+              "delta": "hello"
+            },
+            {
+              "type": "response.output_text.done",
+              "sequence_number": 5,
+              "item_id": "msg_8833dcf378664a71a20c16c3b2589b3e_0",
+              "output_index": 0,
+              "content_index": 0,
+              "text": "hello"
+            },
+            {
+              "type": "response.content_part.done",
+              "sequence_number": 6,
+              "item_id": "msg_8833dcf378664a71a20c16c3b2589b3e_0",
+              "output_index": 0,
+              "content_index": 0,
+              "part": {
+                "type": "output_text",
+                "text": "hello",
+                "annotations": []
+              }
+            },
+            {
+              "type": "response.output_item.done",
+              "sequence_number": 7,
+              "output_index": 0,
+              "item": {
+                "id": "msg_8833dcf378664a71a20c16c3b2589b3e_0",
+                "type": "message",
+                "status": "completed",
+                "role": "assistant",
+                "content": [
+                  {
+                    "type": "output_text",
+                    "text": "hello",
+                    "annotations": []
+                  }
+                ]
+              }
+            },
+            {
+              "type": "response.completed",
+              "sequence_number": 8,
+              "response": {
+                "id": "resp_8833dcf378664a71a20c16c3b2589b3e",
+                "object": "response",
+                "created_at": 1795804877,
+                "status": "completed",
+                "error": null,
+                "incomplete_details": null,
+                "model": "minimax/minimax-m3.1-flash",
+                "instructions": "Reply with exactly: hello",
+                "max_output_tokens": 64,
+                "metadata": {},
+                "parallel_tool_calls": true,
+                "previous_response_id": null,
+                "reasoning": {
+                  "effort": null,
+                  "summary": null
+                },
+                "store": false,
+                "temperature": null,
+                "text": {
+                  "format": {
+                    "type": "text"
+                  }
+                },
+                "tool_choice": "auto",
+                "tools": [],
+                "top_p": null,
+                "truncation": "disabled",
+                "user": null,
+                "output": [
+                  {
+                    "id": "msg_8833dcf378664a71a20c16c3b2589b3e_0",
+                    "type": "message",
+                    "status": "completed",
+                    "role": "assistant",
+                    "content": [
+                      {
+                        "type": "output_text",
+                        "text": "hello",
+                        "annotations": []
+                      }
+                    ]
+                  }
+                ],
+                "usage": {
+                  "total_tokens": 232,
+                  "input_tokens": 201,
+                  "input_tokens_details": {
+                    "cached_tokens": 0
+                  },
+                  "output_tokens": 31,
+                  "output_tokens_details": {
+                    "reasoning_tokens": 27
+                  }
+                }
+              }
+            }
+          ],
+          "sse_errors": [],
+          "delta_text": "hello",
+          "end": 750555.918398375,
+          "elapsed_ms": 1644.8310000123456,
+          "name": "stream",
+          "attempt_reason": "initial",
+          "model": "minimax/minimax-m3.1-flash",
+          "request": {
+            "method": "POST",
+            "headers": {
+              "Content-Type": "application/json",
+              "X-Moss-System-Prompt": "off",
+              "X-Moss-Retrieve": "off",
+              "X-Moss-Cache": "off",
+              "Authorization": "[REDACTED]"
+            },
+            "body": {
+              "model": "minimax/minimax-m3.1-flash",
+              "instructions": "Reply with exactly: hello",
+              "input": "hello",
+              "max_output_tokens": 64,
+              "stream": true
+            },
+            "wire": "json",
+            "path": "/v1/responses"
+          },
+          "credential_echo": "[REDACTED]",
+          "usage": {
+            "total_tokens": 232,
+            "input_tokens": 201,
+            "input_tokens_details": {
+              "cached_tokens": 0
+            },
+            "output_tokens": 31,
+            "output_tokens_details": {
+              "reasoning_tokens": 27
+            }
+          },
+          "raw_text": "hello",
+          "reply_cache_hit": false,
+          "retrievals": 0,
+          "retrieval_cost_usd": 0.0,
+          "computed_cost_usd": 5.85e-05,
+          "request_id_ok": true,
+          "overlap_error": false
+        }
+      ]
+    },
+    {
+      "status": "PASS",
+      "notes": [],
+      "attempts": [
+        {
+          "http_status": 200,
+          "headers": {
+            "content-type": "text/event-stream; charset=utf-8",
+            "date": "Fri, 27 Nov 2026 18:41:17 GMT",
+            "server": "uvicorn",
+            "vary": "Origin",
+            "via": "1.1 Caddy, 1.1 google",
+            "x-moss-request-id": "825594051f1e4e7cbe740661d6793615",
+            "x-moss-retrieve-ms": "0.0",
+            "x-ratelimit-limit-requests": "300",
+            "x-ratelimit-limit-tokens": "1000000",
+            "x-ratelimit-remaining-requests": "49",
+            "x-ratelimit-remaining-tokens": "999969",
+            "x-ratelimit-reset-requests": "1s",
+            "x-ratelimit-reset-tokens": "1s",
+            "alt-svc": "clear",
+            "transfer-encoding": "chunked"
+          },
+          "response": {
+            "id": "resp_825594051f1e4e7cbe740661d6793615",
+            "object": "response",
+            "created_at": 1795804878,
+            "status": "completed",
+            "error": null,
+            "incomplete_details": null,
+            "model": "minimax/minimax-m3.1-flash",
+            "instructions": "Reply with exactly: hello",
+            "max_output_tokens": 64,
+            "metadata": {},
+            "parallel_tool_calls": true,
+            "previous_response_id": null,
+            "reasoning": {
+              "effort": null,
+              "summary": null
+            },
+            "store": false,
+            "temperature": null,
+            "text": {
+              "format": {
+                "type": "text"
+              }
+            },
+            "tool_choice": "auto",
+            "tools": [],
+            "top_p": null,
+            "truncation": "disabled",
+            "user": null,
+            "output": [
+              {
+                "id": "msg_825594051f1e4e7cbe740661d6793615_0",
+                "type": "message",
+                "status": "completed",
+                "role": "assistant",
+                "content": [
+                  {
+                    "type": "output_text",
+                    "text": "hello",
+                    "annotations": []
+                  }
+                ]
+              }
+            ],
+            "usage": {
+              "total_tokens": 223,
+              "input_tokens": 201,
+              "input_tokens_details": {
+                "cached_tokens": 0
+              },
+              "output_tokens": 22,
+              "output_tokens_details": {
+                "reasoning_tokens": 18
+              }
+            }
+          },
+          "start": 750555.956663,
+          "started_utc": "2026-11-27T18:41:17.493276+00:00",
+          "ttft_ms": 1439.0089579392225,
+          "connection_ms": 543.5493749100715,
+          "response_sse": "event: response.created\ndata: {\"type\": \"response.created\", \"sequence_number\": 0, \"response\": {\"id\": \"resp_825594051f1e4e7cbe740661d6793615\", \"object\": \"response\", \"created_at\": 1795804878, \"status\": \"in_progress\", \"error\": null, \"incomplete_details\": null, \"model\": \"minimax/minimax-m3.1-flash\", \"instructions\": \"Reply with exactly: hello\", \"max_output_tokens\": 64, \"metadata\": {}, \"parallel_tool_calls\": true, \"previous_response_id\": null, \"reasoning\": {\"effort\": null, \"summary\": null}, \"store\": false, \"temperature\": null, \"text\": {\"format\": {\"type\": \"text\"}}, \"tool_choice\": \"auto\", \"tools\": [], \"top_p\": null, \"truncation\": \"disabled\", \"user\": null, \"output\": [], \"usage\": null}}\n\nevent: response.in_progress\ndata: {\"type\": \"response.in_progress\", \"sequence_number\": 1, \"response\": {\"id\": \"resp_825594051f1e4e7cbe740661d6793615\", \"object\": \"response\", \"created_at\": 1795804878, \"status\": \"in_progress\", \"error\": null, \"incomplete_details\": null, \"model\": \"minimax/minimax-m3.1-flash\", \"instructions\": \"Reply with exactly: hello\", \"max_output_tokens\": 64, \"metadata\": {}, \"parallel_tool_calls\": true, \"previous_response_id\": null, \"reasoning\": {\"effort\": null, \"summary\": null}, \"store\": false, \"temperature\": null, \"text\": {\"format\": {\"type\": \"text\"}}, \"tool_choice\": \"auto\", \"tools\": [], \"top_p\": null, \"truncation\": \"disabled\", \"user\": null, \"output\": [], \"usage\": null}}\n\nevent: response.output_item.added\ndata: {\"type\": \"response.output_item.added\", \"sequence_number\": 2, \"output_index\": 0, \"item\": {\"id\": \"msg_825594051f1e4e7cbe740661d6793615_0\", \"type\": \"message\", \"status\": \"in_progress\", \"role\": \"assistant\", \"content\": []}}\n\nevent: response.content_part.added\ndata: {\"type\": \"response.content_part.added\", \"sequence_number\": 3, \"item_id\": \"msg_825594051f1e4e7cbe740661d6793615_0\", \"output_index\": 0, \"content_index\": 0, \"part\": {\"type\": \"output_text\", \"text\": \"\", \"annotations\": []}}\n\nevent: response.output_text.delta\ndata: {\"type\": \"response.output_text.delta\", \"sequence_number\": 4, \"item_id\": \"msg_825594051f1e4e7cbe740661d6793615_0\", \"output_index\": 0, \"content_index\": 0, \"delta\": \"hello\"}\n\nevent: response.output_text.done\ndata: {\"type\": \"response.output_text.done\", \"sequence_number\": 5, \"item_id\": \"msg_825594051f1e4e7cbe740661d6793615_0\", \"output_index\": 0, \"content_index\": 0, \"text\": \"hello\"}\n\nevent: response.content_part.done\ndata: {\"type\": \"response.content_part.done\", \"sequence_number\": 6, \"item_id\": \"msg_825594051f1e4e7cbe740661d6793615_0\", \"output_index\": 0, \"content_index\": 0, \"part\": {\"type\": \"output_text\", \"text\": \"hello\", \"annotations\": []}}\n\nevent: response.output_item.done\ndata: {\"type\": \"response.output_item.done\", \"sequence_number\": 7, \"output_index\": 0, \"item\": {\"id\": \"msg_825594051f1e4e7cbe740661d6793615_0\", \"type\": \"message\", \"status\": \"completed\", \"role\": \"assistant\", \"content\": [{\"type\": \"output_text\", \"text\": \"hello\", \"annotations\": []}]}}\n\nevent: response.completed\ndata: {\"type\": \"response.completed\", \"sequence_number\": 8, \"response\": {\"id\": \"resp_825594051f1e4e7cbe740661d6793615\", \"object\": \"response\", \"created_at\": 1795804878, \"status\": \"completed\", \"error\": null, \"incomplete_details\": null, \"model\": \"minimax/minimax-m3.1-flash\", \"instructions\": \"Reply with exactly: hello\", \"max_output_tokens\": 64, \"metadata\": {}, \"parallel_tool_calls\": true, \"previous_response_id\": null, \"reasoning\": {\"effort\": null, \"summary\": null}, \"store\": false, \"temperature\": null, \"text\": {\"format\": {\"type\": \"text\"}}, \"tool_choice\": \"auto\", \"tools\": [], \"top_p\": null, \"truncation\": \"disabled\", \"user\": null, \"output\": [{\"id\": \"msg_825594051f1e4e7cbe740661d6793615_0\", \"type\": \"message\", \"status\": \"completed\", \"role\": \"assistant\", \"content\": [{\"type\": \"output_text\", \"text\": \"hello\", \"annotations\": []}]}], \"usage\": {\"total_tokens\": 223, \"input_tokens\": 201, \"input_tokens_details\": {\"cached_tokens\": 0}, \"output_tokens\": 22, \"output_tokens_details\": {\"reasoning_tokens\": 18}}}}\n",
+          "events": [
+            {
+              "type": "response.created",
+              "sequence_number": 0,
+              "response": {
+                "id": "resp_825594051f1e4e7cbe740661d6793615",
+                "object": "response",
+                "created_at": 1795804878,
+                "status": "in_progress",
+                "error": null,
+                "incomplete_details": null,
+                "model": "minimax/minimax-m3.1-flash",
+                "instructions": "Reply with exactly: hello",
+                "max_output_tokens": 64,
+                "metadata": {},
+                "parallel_tool_calls": true,
+                "previous_response_id": null,
+                "reasoning": {
+                  "effort": null,
+                  "summary": null
+                },
+                "store": false,
+                "temperature": null,
+                "text": {
+                  "format": {
+                    "type": "text"
+                  }
+                },
+                "tool_choice": "auto",
+                "tools": [],
+                "top_p": null,
+                "truncation": "disabled",
+                "user": null,
+                "output": [],
+                "usage": null
+              }
+            },
+            {
+              "type": "response.in_progress",
+              "sequence_number": 1,
+              "response": {
+                "id": "resp_825594051f1e4e7cbe740661d6793615",
+                "object": "response",
+                "created_at": 1795804878,
+                "status": "in_progress",
+                "error": null,
+                "incomplete_details": null,
+                "model": "minimax/minimax-m3.1-flash",
+                "instructions": "Reply with exactly: hello",
+                "max_output_tokens": 64,
+                "metadata": {},
+                "parallel_tool_calls": true,
+                "previous_response_id": null,
+                "reasoning": {
+                  "effort": null,
+                  "summary": null
+                },
+                "store": false,
+                "temperature": null,
+                "text": {
+                  "format": {
+                    "type": "text"
+                  }
+                },
+                "tool_choice": "auto",
+                "tools": [],
+                "top_p": null,
+                "truncation": "disabled",
+                "user": null,
+                "output": [],
+                "usage": null
+              }
+            },
+            {
+              "type": "response.output_item.added",
+              "sequence_number": 2,
+              "output_index": 0,
+              "item": {
+                "id": "msg_825594051f1e4e7cbe740661d6793615_0",
+                "type": "message",
+                "status": "in_progress",
+                "role": "assistant",
+                "content": []
+              }
+            },
+            {
+              "type": "response.content_part.added",
+              "sequence_number": 3,
+              "item_id": "msg_825594051f1e4e7cbe740661d6793615_0",
+              "output_index": 0,
+              "content_index": 0,
+              "part": {
+                "type": "output_text",
+                "text": "",
+                "annotations": []
+              }
+            },
+            {
+              "type": "response.output_text.delta",
+              "sequence_number": 4,
+              "item_id": "msg_825594051f1e4e7cbe740661d6793615_0",
+              "output_index": 0,
+              "content_index": 0,
+              "delta": "hello"
+            },
+            {
+              "type": "response.output_text.done",
+              "sequence_number": 5,
+              "item_id": "msg_825594051f1e4e7cbe740661d6793615_0",
+              "output_index": 0,
+              "content_index": 0,
+              "text": "hello"
+            },
+            {
+              "type": "response.content_part.done",
+              "sequence_number": 6,
+              "item_id": "msg_825594051f1e4e7cbe740661d6793615_0",
+              "output_index": 0,
+              "content_index": 0,
+              "part": {
+                "type": "output_text",
+                "text": "hello",
+                "annotations": []
+              }
+            },
+            {
+              "type": "response.output_item.done",
+              "sequence_number": 7,
+              "output_index": 0,
+              "item": {
+                "id": "msg_825594051f1e4e7cbe740661d6793615_0",
+                "type": "message",
+                "status": "completed",
+                "role": "assistant",
+                "content": [
+                  {
+                    "type": "output_text",
+                    "text": "hello",
+                    "annotations": []
+                  }
+                ]
+              }
+            },
+            {
+              "type": "response.completed",
+              "sequence_number": 8,
+              "response": {
+                "id": "resp_825594051f1e4e7cbe740661d6793615",
+                "object": "response",
+                "created_at": 1795804878,
+                "status": "completed",
+                "error": null,
+                "incomplete_details": null,
+                "model": "minimax/minimax-m3.1-flash",
+                "instructions": "Reply with exactly: hello",
+                "max_output_tokens": 64,
+                "metadata": {},
+                "parallel_tool_calls": true,
+                "previous_response_id": null,
+                "reasoning": {
+                  "effort": null,
+                  "summary": null
+                },
+                "store": false,
+                "temperature": null,
+                "text": {
+                  "format": {
+                    "type": "text"
+                  }
+                },
+                "tool_choice": "auto",
+                "tools": [],
+                "top_p": null,
+                "truncation": "disabled",
+                "user": null,
+                "output": [
+                  {
+                    "id": "msg_825594051f1e4e7cbe740661d6793615_0",
+                    "type": "message",
+                    "status": "completed",
+                    "role": "assistant",
+                    "content": [
+                      {
+                        "type": "output_text",
+                        "text": "hello",
+                        "annotations": []
+                      }
+                    ]
+                  }
+                ],
+                "usage": {
+                  "total_tokens": 223,
+                  "input_tokens": 201,
+                  "input_tokens_details": {
+                    "cached_tokens": 0
+                  },
+                  "output_tokens": 22,
+                  "output_tokens_details": {
+                    "reasoning_tokens": 18
+                  }
+                }
+              }
+            }
+          ],
+          "sse_errors": [],
+          "delta_text": "hello",
+          "end": 750557.39644425,
+          "elapsed_ms": 1439.7812499664724,
+          "name": "stream",
+          "attempt_reason": "initial",
+          "model": "minimax/minimax-m3.1-flash",
+          "request": {
+            "method": "POST",
+            "headers": {
+              "Content-Type": "application/json",
+              "X-Moss-System-Prompt": "off",
+              "X-Moss-Retrieve": "off",
+              "X-Moss-Cache": "off",
+              "Authorization": "[REDACTED]"
+            },
+            "body": {
+              "model": "minimax/minimax-m3.1-flash",
+              "instructions": "Reply with exactly: hello",
+              "input": "hello",
+              "max_output_tokens": 64,
+              "stream": true
+            },
+            "wire": "json",
+            "path": "/v1/responses"
+          },
+          "credential_echo": "[REDACTED]",
+          "usage": {
+            "total_tokens": 223,
+            "input_tokens": 201,
+            "input_tokens_details": {
+              "cached_tokens": 0
+            },
+            "output_tokens": 22,
+            "output_tokens_details": {
+              "reasoning_tokens": 18
+            }
+          },
+          "raw_text": "hello",
+          "reply_cache_hit": false,
+          "retrievals": 0,
+          "retrieval_cost_usd": 0.0,
+          "computed_cost_usd": 5.201999999999999e-05,
+          "request_id_ok": true,
+          "overlap_error": false
+        }
+      ]
+    }
+  ],
+  "notes": [],
+  "known_cost_usd": 0.00015821999999999999,
+  "unknown_cost_attempts": 0
+}

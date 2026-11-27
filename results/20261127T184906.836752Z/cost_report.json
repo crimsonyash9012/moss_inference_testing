@@ -1,0 +1,25 @@
+{
+  "models": {
+    "minimax/minimax-m3.1-flash": {
+      "attempts": 70,
+      "known_cost_usd": 0.00245061,
+      "retrievals": 0,
+      "retrieval_cost_usd": 0,
+      "unknown_cost_attempts": 2
+    },
+    "moss/fastlane-1": {
+      "attempts": 3,
+      "known_cost_usd": 0.00010424999999999999,
+      "retrievals": 0,
+      "retrieval_cost_usd": 0,
+      "unknown_cost_attempts": 0
+    }
+  },
+  "total": {
+    "attempts": 73,
+    "known_cost_usd": 0.0025548600000000004,
+    "retrievals": 0,
+    "retrieval_cost_usd": 0,
+    "unknown_cost_attempts": 2
+  }
+}

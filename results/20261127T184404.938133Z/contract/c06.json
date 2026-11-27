@@ -1,0 +1,1299 @@
+{
+  "id": "c06",
+  "tier": "core",
+  "review_criterion": "Identical prompts return identical stream text and final usage.",
+  "status": "FAIL",
+  "pass_rate": 0.0,
+  "duration_s": 15.50824500003364,
+  "runs": [
+    {
+      "status": "FAIL",
+      "notes": [
+        "Streamed and non-streamed text differ"
+      ],
+      "attempts": [
+        {
+          "http_status": 200,
+          "headers": {
+            "content-length": "704",
+            "content-type": "application/json",
+            "date": "Fri, 27 Nov 2026 18:44:55 GMT",
+            "server": "uvicorn",
+            "vary": "Origin",
+            "via": "1.1 Caddy, 1.1 google",
+            "x-moss-request-id": "00c6cb0081ef4378bdd5cad7c7104bb2",
+            "x-moss-retrieve-ms": "0.0",
+            "x-ratelimit-limit-requests": "300",
+            "x-ratelimit-limit-tokens": "1000000",
+            "x-ratelimit-remaining-requests": "49",
+            "x-ratelimit-remaining-tokens": "999969",
+            "x-ratelimit-reset-requests": "1s",
+            "x-ratelimit-reset-tokens": "1s",
+            "alt-svc": "clear"
+          },
+          "response": {
+            "id": "resp_00c6cb0081ef4378bdd5cad7c7104bb2",
+            "object": "response",
+            "created_at": 1795805098,
+            "status": "incomplete",
+            "error": null,
+            "incomplete_details": {
+              "reason": "max_output_tokens"
+            },
+            "model": "google/gemini-3.8-flash",
+            "instructions": "Reply with exactly: PONG",
+            "max_output_tokens": 64,
+            "metadata": {},
+            "parallel_tool_calls": true,
+            "previous_response_id": null,
+            "reasoning": {
+              "effort": null,
+              "summary": null
+            },
+            "store": false,
+            "temperature": null,
+            "text": {
+              "format": {
+                "type": "text"
+              }
+            },
+            "tool_choice": "auto",
+            "tools": [],
+            "top_p": null,
+            "truncation": "disabled",
+            "user": null,
+            "output": [],
+            "usage": {
+              "total_tokens": 89,
+              "input_tokens": 28,
+              "input_tokens_details": {
+                "cached_tokens": 0
+              },
+              "output_tokens": 61,
+              "output_tokens_details": {
+                "reasoning_tokens": 61
+              }
+            }
+          },
+          "start": 750774.749716083,
+          "started_utc": "2026-11-27T18:44:56.284929+00:00",
+          "ttft_ms": null,
+          "connection_ms": 41.136832907795906,
+          "end": 750776.751468625,
+          "elapsed_ms": 2001.7525419825688,
+          "name": "ordinary",
+          "attempt_reason": "initial",
+          "model": "google/gemini-3.8-flash",
+          "request": {
+            "method": "POST",
+            "headers": {
+              "Content-Type": "application/json",
+              "X-Moss-System-Prompt": "off",
+              "X-Moss-Retrieve": "off",
+              "X-Moss-Cache": "off",
+              "Authorization": "[REDACTED]"
+            },
+            "body": {
+              "model": "google/gemini-3.8-flash",
+              "instructions": "Reply with exactly: PONG",
+              "input": "hello",
+              "max_output_tokens": 64
+            },
+            "wire": "json",
+            "path": "/v1/responses"
+          },
+          "credential_echo": "[REDACTED]",
+          "usage": {
+            "total_tokens": 89,
+            "input_tokens": 28,
+            "input_tokens_details": {
+              "cached_tokens": 0
+            },
+            "output_tokens": 61,
+            "output_tokens_details": {
+              "reasoning_tokens": 61
+            }
+          },
+          "raw_text": "",
+          "reply_cache_hit": false,
+          "retrievals": 0,
+          "retrieval_cost_usd": 0.0,
+          "computed_cost_usd": 0.00024975,
+          "request_id_ok": true,
+          "overlap_error": false
+        },
+        {
+          "http_status": 200,
+          "headers": {
+            "content-type": "text/event-stream; charset=utf-8",
+            "date": "Fri, 27 Nov 2026 18:44:57 GMT",
+            "server": "uvicorn",
+            "vary": "Origin",
+            "via": "1.1 Caddy, 1.1 google",
+            "x-moss-request-id": "f298a6e7f9fc427db0f405040d11ae40",
+            "x-moss-retrieve-ms": "0.0",
+            "x-ratelimit-limit-requests": "300",
+            "x-ratelimit-limit-tokens": "1000000",
+            "x-ratelimit-remaining-requests": "49",
+            "x-ratelimit-remaining-tokens": "999969",
+            "x-ratelimit-reset-requests": "1s",
+            "x-ratelimit-reset-tokens": "1s",
+            "alt-svc": "clear",
+            "transfer-encoding": "chunked"
+          },
+          "response": {
+            "id": "resp_f298a6e7f9fc427db0f405040d11ae40",
+            "object": "response",
+            "created_at": 1795805100,
+            "status": "completed",
+            "error": null,
+            "incomplete_details": null,
+            "model": "google/gemini-3.8-flash",
+            "instructions": "Reply with exactly: PONG",
+            "max_output_tokens": 64,
+            "metadata": {},
+            "parallel_tool_calls": true,
+            "previous_response_id": null,
+            "reasoning": {
+              "effort": null,
+              "summary": null
+            },
+            "store": false,
+            "temperature": null,
+            "text": {
+              "format": {
+                "type": "text"
+              }
+            },
+            "tool_choice": "auto",
+            "tools": [],
+            "top_p": null,
+            "truncation": "disabled",
+            "user": null,
+            "output": [
+              {
+                "id": "msg_f298a6e7f9fc427db0f405040d11ae40_0",
+                "type": "message",
+                "status": "completed",
+                "role": "assistant",
+                "content": [
+                  {
+                    "type": "output_text",
+                    "text": "PONG",
+                    "annotations": []
+                  }
+                ]
+              }
+            ],
+            "usage": {
+              "total_tokens": 65,
+              "input_tokens": 28,
+              "input_tokens_details": {
+                "cached_tokens": 0
+              },
+              "output_tokens": 37,
+              "output_tokens_details": {
+                "reasoning_tokens": 35
+              }
+            }
+          },
+          "start": 750776.797597708,
+          "started_utc": "2026-11-27T18:44:58.332789+00:00",
+          "ttft_ms": 2084.8830830072984,
+          "connection_ms": 32.43704210035503,
+          "response_sse": "event: response.created\ndata: {\"type\": \"response.created\", \"sequence_number\": 0, \"response\": {\"id\": \"resp_f298a6e7f9fc427db0f405040d11ae40\", \"object\": \"response\", \"created_at\": 1795805100, \"status\": \"in_progress\", \"error\": null, \"incomplete_details\": null, \"model\": \"google/gemini-3.8-flash\", \"instructions\": \"Reply with exactly: PONG\", \"max_output_tokens\": 64, \"metadata\": {}, \"parallel_tool_calls\": true, \"previous_response_id\": null, \"reasoning\": {\"effort\": null, \"summary\": null}, \"store\": false, \"temperature\": null, \"text\": {\"format\": {\"type\": \"text\"}}, \"tool_choice\": \"auto\", \"tools\": [], \"top_p\": null, \"truncation\": \"disabled\", \"user\": null, \"output\": [], \"usage\": null}}\n\nevent: response.in_progress\ndata: {\"type\": \"response.in_progress\", \"sequence_number\": 1, \"response\": {\"id\": \"resp_f298a6e7f9fc427db0f405040d11ae40\", \"object\": \"response\", \"created_at\": 1795805100, \"status\": \"in_progress\", \"error\": null, \"incomplete_details\": null, \"model\": \"google/gemini-3.8-flash\", \"instructions\": \"Reply with exactly: PONG\", \"max_output_tokens\": 64, \"metadata\": {}, \"parallel_tool_calls\": true, \"previous_response_id\": null, \"reasoning\": {\"effort\": null, \"summary\": null}, \"store\": false, \"temperature\": null, \"text\": {\"format\": {\"type\": \"text\"}}, \"tool_choice\": \"auto\", \"tools\": [], \"top_p\": null, \"truncation\": \"disabled\", \"user\": null, \"output\": [], \"usage\": null}}\n\nevent: response.output_item.added\ndata: {\"type\": \"response.output_item.added\", \"sequence_number\": 2, \"output_index\": 0, \"item\": {\"id\": \"msg_f298a6e7f9fc427db0f405040d11ae40_0\", \"type\": \"message\", \"status\": \"in_progress\", \"role\": \"assistant\", \"content\": []}}\n\nevent: response.content_part.added\ndata: {\"type\": \"response.content_part.added\", \"sequence_number\": 3, \"item_id\": \"msg_f298a6e7f9fc427db0f405040d11ae40_0\", \"output_index\": 0, \"content_index\": 0, \"part\": {\"type\": \"output_text\", \"text\": \"\", \"annotations\": []}}\n\nevent: response.output_text.delta\ndata: {\"type\": \"response.output_text.delta\", \"sequence_number\": 4, \"item_id\": \"msg_f298a6e7f9fc427db0f405040d11ae40_0\", \"output_index\": 0, \"content_index\": 0, \"delta\": \"PONG\"}\n\nevent: response.output_text.done\ndata: {\"type\": \"response.output_text.done\", \"sequence_number\": 5, \"item_id\": \"msg_f298a6e7f9fc427db0f405040d11ae40_0\", \"output_index\": 0, \"content_index\": 0, \"text\": \"PONG\"}\n\nevent: response.content_part.done\ndata: {\"type\": \"response.content_part.done\", \"sequence_number\": 6, \"item_id\": \"msg_f298a6e7f9fc427db0f405040d11ae40_0\", \"output_index\": 0, \"content_index\": 0, \"part\": {\"type\": \"output_text\", \"text\": \"PONG\", \"annotations\": []}}\n\nevent: response.output_item.done\ndata: {\"type\": \"response.output_item.done\", \"sequence_number\": 7, \"output_index\": 0, \"item\": {\"id\": \"msg_f298a6e7f9fc427db0f405040d11ae40_0\", \"type\": \"message\", \"status\": \"completed\", \"role\": \"assistant\", \"content\": [{\"type\": \"output_text\", \"text\": \"PONG\", \"annotations\": []}]}}\n\nevent: response.completed\ndata: {\"type\": \"response.completed\", \"sequence_number\": 8, \"response\": {\"id\": \"resp_f298a6e7f9fc427db0f405040d11ae40\", \"object\": \"response\", \"created_at\": 1795805100, \"status\": \"completed\", \"error\": null, \"incomplete_details\": null, \"model\": \"google/gemini-3.8-flash\", \"instructions\": \"Reply with exactly: PONG\", \"max_output_tokens\": 64, \"metadata\": {}, \"parallel_tool_calls\": true, \"previous_response_id\": null, \"reasoning\": {\"effort\": null, \"summary\": null}, \"store\": false, \"temperature\": null, \"text\": {\"format\": {\"type\": \"text\"}}, \"tool_choice\": \"auto\", \"tools\": [], \"top_p\": null, \"truncation\": \"disabled\", \"user\": null, \"output\": [{\"id\": \"msg_f298a6e7f9fc427db0f405040d11ae40_0\", \"type\": \"message\", \"status\": \"completed\", \"role\": \"assistant\", \"content\": [{\"type\": \"output_text\", \"text\": \"PONG\", \"annotations\": []}]}], \"usage\": {\"total_tokens\": 65, \"input_tokens\": 28, \"input_tokens_details\": {\"cached_tokens\": 0}, \"output_tokens\": 37, \"output_tokens_details\": {\"reasoning_tokens\": 35}}}}\n",
+          "events": [
+            {
+              "type": "response.created",
+              "sequence_number": 0,
+              "response": {
+                "id": "resp_f298a6e7f9fc427db0f405040d11ae40",
+                "object": "response",
+                "created_at": 1795805100,
+                "status": "in_progress",
+                "error": null,
+                "incomplete_details": null,
+                "model": "google/gemini-3.8-flash",
+                "instructions": "Reply with exactly: PONG",
+                "max_output_tokens": 64,
+                "metadata": {},
+                "parallel_tool_calls": true,
+                "previous_response_id": null,
+                "reasoning": {
+                  "effort": null,
+                  "summary": null
+                },
+                "store": false,
+                "temperature": null,
+                "text": {
+                  "format": {
+                    "type": "text"
+                  }
+                },
+                "tool_choice": "auto",
+                "tools": [],
+                "top_p": null,
+                "truncation": "disabled",
+                "user": null,
+                "output": [],
+                "usage": null
+              }
+            },
+            {
+              "type": "response.in_progress",
+              "sequence_number": 1,
+              "response": {
+                "id": "resp_f298a6e7f9fc427db0f405040d11ae40",
+                "object": "response",
+                "created_at": 1795805100,
+                "status": "in_progress",
+                "error": null,
+                "incomplete_details": null,
+                "model": "google/gemini-3.8-flash",
+                "instructions": "Reply with exactly: PONG",
+                "max_output_tokens": 64,
+                "metadata": {},
+                "parallel_tool_calls": true,
+                "previous_response_id": null,
+                "reasoning": {
+                  "effort": null,
+                  "summary": null
+                },
+                "store": false,
+                "temperature": null,
+                "text": {
+                  "format": {
+                    "type": "text"
+                  }
+                },
+                "tool_choice": "auto",
+                "tools": [],
+                "top_p": null,
+                "truncation": "disabled",
+                "user": null,
+                "output": [],
+                "usage": null
+              }
+            },
+            {
+              "type": "response.output_item.added",
+              "sequence_number": 2,
+              "output_index": 0,
+              "item": {
+                "id": "msg_f298a6e7f9fc427db0f405040d11ae40_0",
+                "type": "message",
+                "status": "in_progress",
+                "role": "assistant",
+                "content": []
+              }
+            },
+            {
+              "type": "response.content_part.added",
+              "sequence_number": 3,
+              "item_id": "msg_f298a6e7f9fc427db0f405040d11ae40_0",
+              "output_index": 0,
+              "content_index": 0,
+              "part": {
+                "type": "output_text",
+                "text": "",
+                "annotations": []
+              }
+            },
+            {
+              "type": "response.output_text.delta",
+              "sequence_number": 4,
+              "item_id": "msg_f298a6e7f9fc427db0f405040d11ae40_0",
+              "output_index": 0,
+              "content_index": 0,
+              "delta": "PONG"
+            },
+            {
+              "type": "response.output_text.done",
+              "sequence_number": 5,
+              "item_id": "msg_f298a6e7f9fc427db0f405040d11ae40_0",
+              "output_index": 0,
+              "content_index": 0,
+              "text": "PONG"
+            },
+            {
+              "type": "response.content_part.done",
+              "sequence_number": 6,
+              "item_id": "msg_f298a6e7f9fc427db0f405040d11ae40_0",
+              "output_index": 0,
+              "content_index": 0,
+              "part": {
+                "type": "output_text",
+                "text": "PONG",
+                "annotations": []
+              }
+            },
+            {
+              "type": "response.output_item.done",
+              "sequence_number": 7,
+              "output_index": 0,
+              "item": {
+                "id": "msg_f298a6e7f9fc427db0f405040d11ae40_0",
+                "type": "message",
+                "status": "completed",
+                "role": "assistant",
+                "content": [
+                  {
+                    "type": "output_text",
+                    "text": "PONG",
+                    "annotations": []
+                  }
+                ]
+              }
+            },
+            {
+              "type": "response.completed",
+              "sequence_number": 8,
+              "response": {
+                "id": "resp_f298a6e7f9fc427db0f405040d11ae40",
+                "object": "response",
+                "created_at": 1795805100,
+                "status": "completed",
+                "error": null,
+                "incomplete_details": null,
+                "model": "google/gemini-3.8-flash",
+                "instructions": "Reply with exactly: PONG",
+                "max_output_tokens": 64,
+                "metadata": {},
+                "parallel_tool_calls": true,
+                "previous_response_id": null,
+                "reasoning": {
+                  "effort": null,
+                  "summary": null
+                },
+                "store": false,
+                "temperature": null,
+                "text": {
+                  "format": {
+                    "type": "text"
+                  }
+                },
+                "tool_choice": "auto",
+                "tools": [],
+                "top_p": null,
+                "truncation": "disabled",
+                "user": null,
+                "output": [
+                  {
+                    "id": "msg_f298a6e7f9fc427db0f405040d11ae40_0",
+                    "type": "message",
+                    "status": "completed",
+                    "role": "assistant",
+                    "content": [
+                      {
+                        "type": "output_text",
+                        "text": "PONG",
+                        "annotations": []
+                      }
+                    ]
+                  }
+                ],
+                "usage": {
+                  "total_tokens": 65,
+                  "input_tokens": 28,
+                  "input_tokens_details": {
+                    "cached_tokens": 0
+                  },
+                  "output_tokens": 37,
+                  "output_tokens_details": {
+                    "reasoning_tokens": 35
+                  }
+                }
+              }
+            }
+          ],
+          "sse_errors": [],
+          "delta_text": "PONG",
+          "end": 750778.883074708,
+          "elapsed_ms": 2085.477000102401,
+          "name": "streamed",
+          "attempt_reason": "initial",
+          "model": "google/gemini-3.8-flash",
+          "request": {
+            "method": "POST",
+            "headers": {
+              "Content-Type": "application/json",
+              "X-Moss-System-Prompt": "off",
+              "X-Moss-Retrieve": "off",
+              "X-Moss-Cache": "off",
+              "Authorization": "[REDACTED]"
+            },
+            "body": {
+              "model": "google/gemini-3.8-flash",
+              "instructions": "Reply with exactly: PONG",
+              "input": "hello",
+              "max_output_tokens": 64,
+              "stream": true
+            },
+            "wire": "json",
+            "path": "/v1/responses"
+          },
+          "credential_echo": "[REDACTED]",
+          "usage": {
+            "total_tokens": 65,
+            "input_tokens": 28,
+            "input_tokens_details": {
+              "cached_tokens": 0
+            },
+            "output_tokens": 37,
+            "output_tokens_details": {
+              "reasoning_tokens": 35
+            }
+          },
+          "raw_text": "PONG",
+          "reply_cache_hit": false,
+          "retrievals": 0,
+          "retrieval_cost_usd": 0.0,
+          "computed_cost_usd": 0.00015975,
+          "request_id_ok": true,
+          "overlap_error": false
+        }
+      ]
+    },
+    {
+      "status": "FAIL",
+      "notes": [
+        "Invalid terminal event or events after termination"
+      ],
+      "attempts": [
+        {
+          "http_status": 200,
+          "headers": {
+            "content-length": "875",
+            "content-type": "application/json",
+            "date": "Fri, 27 Nov 2026 18:44:59 GMT",
+            "server": "uvicorn",
+            "vary": "Origin",
+            "via": "1.1 Caddy, 1.1 google",
+            "x-moss-request-id": "14dd5e6779884531b29b5846dff17ed2",
+            "x-moss-retrieve-ms": "0.0",
+            "x-ratelimit-limit-requests": "300",
+            "x-ratelimit-limit-tokens": "1000000",
+            "x-ratelimit-remaining-requests": "49",
+            "x-ratelimit-remaining-tokens": "999969",
+            "x-ratelimit-reset-requests": "1s",
+            "x-ratelimit-reset-tokens": "1s",
+            "alt-svc": "clear"
+          },
+          "response": {
+            "id": "resp_14dd5e6779884531b29b5846dff17ed2",
+            "object": "response",
+            "created_at": 1795805103,
+            "status": "incomplete",
+            "error": null,
+            "incomplete_details": {
+              "reason": "max_output_tokens"
+            },
+            "model": "google/gemini-3.8-flash",
+            "instructions": "Reply with exactly: PONG",
+            "max_output_tokens": 64,
+            "metadata": {},
+            "parallel_tool_calls": true,
+            "previous_response_id": null,
+            "reasoning": {
+              "effort": null,
+              "summary": null
+            },
+            "store": false,
+            "temperature": null,
+            "text": {
+              "format": {
+                "type": "text"
+              }
+            },
+            "tool_choice": "auto",
+            "tools": [],
+            "top_p": null,
+            "truncation": "disabled",
+            "user": null,
+            "output": [
+              {
+                "id": "msg_14dd5e6779884531b29b5846dff17ed2_0",
+                "type": "message",
+                "status": "incomplete",
+                "role": "assistant",
+                "content": [
+                  {
+                    "type": "output_text",
+                    "text": "PONG",
+                    "annotations": []
+                  }
+                ]
+              }
+            ],
+            "usage": {
+              "total_tokens": 88,
+              "input_tokens": 28,
+              "input_tokens_details": {
+                "cached_tokens": 0
+              },
+              "output_tokens": 60,
+              "output_tokens_details": {
+                "reasoning_tokens": 58
+              }
+            }
+          },
+          "start": 750778.926568291,
+          "started_utc": "2026-11-27T18:45:00.461737+00:00",
+          "ttft_ms": null,
+          "connection_ms": 26.102333911694586,
+          "end": 750781.558808208,
+          "elapsed_ms": 2632.239916943945,
+          "name": "ordinary",
+          "attempt_reason": "initial",
+          "model": "google/gemini-3.8-flash",
+          "request": {
+            "method": "POST",
+            "headers": {
+              "Content-Type": "application/json",
+              "X-Moss-System-Prompt": "off",
+              "X-Moss-Retrieve": "off",
+              "X-Moss-Cache": "off",
+              "Authorization": "[REDACTED]"
+            },
+            "body": {
+              "model": "google/gemini-3.8-flash",
+              "instructions": "Reply with exactly: PONG",
+              "input": "hello",
+              "max_output_tokens": 64
+            },
+            "wire": "json",
+            "path": "/v1/responses"
+          },
+          "credential_echo": "[REDACTED]",
+          "usage": {
+            "total_tokens": 88,
+            "input_tokens": 28,
+            "input_tokens_details": {
+              "cached_tokens": 0
+            },
+            "output_tokens": 60,
+            "output_tokens_details": {
+              "reasoning_tokens": 58
+            }
+          },
+          "raw_text": "PONG",
+          "reply_cache_hit": false,
+          "retrievals": 0,
+          "retrieval_cost_usd": 0.0,
+          "computed_cost_usd": 0.000246,
+          "request_id_ok": true,
+          "overlap_error": false
+        },
+        {
+          "http_status": 200,
+          "headers": {
+            "content-type": "text/event-stream; charset=utf-8",
+            "date": "Fri, 27 Nov 2026 18:45:02 GMT",
+            "server": "uvicorn",
+            "vary": "Origin",
+            "via": "1.1 Caddy, 1.1 google",
+            "x-moss-request-id": "3587c5e27af24f4d87ab906db0476395",
+            "x-moss-retrieve-ms": "0.0",
+            "x-ratelimit-limit-requests": "300",
+            "x-ratelimit-limit-tokens": "1000000",
+            "x-ratelimit-remaining-requests": "49",
+            "x-ratelimit-remaining-tokens": "999969",
+            "x-ratelimit-reset-requests": "1s",
+            "x-ratelimit-reset-tokens": "1s",
+            "alt-svc": "clear",
+            "transfer-encoding": "chunked"
+          },
+          "response": {
+            "id": "resp_3587c5e27af24f4d87ab906db0476395",
+            "object": "response",
+            "created_at": 1795805106,
+            "status": "incomplete",
+            "error": null,
+            "incomplete_details": {
+              "reason": "max_output_tokens"
+            },
+            "model": "google/gemini-3.8-flash",
+            "instructions": "Reply with exactly: PONG",
+            "max_output_tokens": 64,
+            "metadata": {},
+            "parallel_tool_calls": true,
+            "previous_response_id": null,
+            "reasoning": {
+              "effort": null,
+              "summary": null
+            },
+            "store": false,
+            "temperature": null,
+            "text": {
+              "format": {
+                "type": "text"
+              }
+            },
+            "tool_choice": "auto",
+            "tools": [],
+            "top_p": null,
+            "truncation": "disabled",
+            "user": null,
+            "output": [
+              {
+                "id": "msg_3587c5e27af24f4d87ab906db0476395_0",
+                "type": "message",
+                "status": "incomplete",
+                "role": "assistant",
+                "content": [
+                  {
+                    "type": "output_text",
+                    "text": "developer instructions:",
+                    "annotations": []
+                  }
+                ]
+              }
+            ],
+            "usage": {
+              "total_tokens": 88,
+              "input_tokens": 28,
+              "input_tokens_details": {
+                "cached_tokens": 0
+              },
+              "output_tokens": 60,
+              "output_tokens_details": {
+                "reasoning_tokens": 57
+              }
+            }
+          },
+          "start": 750781.604237375,
+          "started_utc": "2026-11-27T18:45:03.139378+00:00",
+          "ttft_ms": 4119.470208068378,
+          "connection_ms": 37.193375057540834,
+          "response_sse": "event: response.created\ndata: {\"type\": \"response.created\", \"sequence_number\": 0, \"response\": {\"id\": \"resp_3587c5e27af24f4d87ab906db0476395\", \"object\": \"response\", \"created_at\": 1795805106, \"status\": \"in_progress\", \"error\": null, \"incomplete_details\": null, \"model\": \"google/gemini-3.8-flash\", \"instructions\": \"Reply with exactly: PONG\", \"max_output_tokens\": 64, \"metadata\": {}, \"parallel_tool_calls\": true, \"previous_response_id\": null, \"reasoning\": {\"effort\": null, \"summary\": null}, \"store\": false, \"temperature\": null, \"text\": {\"format\": {\"type\": \"text\"}}, \"tool_choice\": \"auto\", \"tools\": [], \"top_p\": null, \"truncation\": \"disabled\", \"user\": null, \"output\": [], \"usage\": null}}\n\nevent: response.in_progress\ndata: {\"type\": \"response.in_progress\", \"sequence_number\": 1, \"response\": {\"id\": \"resp_3587c5e27af24f4d87ab906db0476395\", \"object\": \"response\", \"created_at\": 1795805106, \"status\": \"in_progress\", \"error\": null, \"incomplete_details\": null, \"model\": \"google/gemini-3.8-flash\", \"instructions\": \"Reply with exactly: PONG\", \"max_output_tokens\": 64, \"metadata\": {}, \"parallel_tool_calls\": true, \"previous_response_id\": null, \"reasoning\": {\"effort\": null, \"summary\": null}, \"store\": false, \"temperature\": null, \"text\": {\"format\": {\"type\": \"text\"}}, \"tool_choice\": \"auto\", \"tools\": [], \"top_p\": null, \"truncation\": \"disabled\", \"user\": null, \"output\": [], \"usage\": null}}\n\nevent: response.output_item.added\ndata: {\"type\": \"response.output_item.added\", \"sequence_number\": 2, \"output_index\": 0, \"item\": {\"id\": \"msg_3587c5e27af24f4d87ab906db0476395_0\", \"type\": \"message\", \"status\": \"in_progress\", \"role\": \"assistant\", \"content\": []}}\n\nevent: response.content_part.added\ndata: {\"type\": \"response.content_part.added\", \"sequence_number\": 3, \"item_id\": \"msg_3587c5e27af24f4d87ab906db0476395_0\", \"output_index\": 0, \"content_index\": 0, \"part\": {\"type\": \"output_text\", \"text\": \"\", \"annotations\": []}}\n\nevent: response.output_text.delta\ndata: {\"type\": \"response.output_text.delta\", \"sequence_number\": 4, \"item_id\": \"msg_3587c5e27af24f4d87ab906db0476395_0\", \"output_index\": 0, \"content_index\": 0, \"delta\": \"developer instructions:\"}\n\nevent: response.output_text.done\ndata: {\"type\": \"response.output_text.done\", \"sequence_number\": 5, \"item_id\": \"msg_3587c5e27af24f4d87ab906db0476395_0\", \"output_index\": 0, \"content_index\": 0, \"text\": \"developer instructions:\"}\n\nevent: response.content_part.done\ndata: {\"type\": \"response.content_part.done\", \"sequence_number\": 6, \"item_id\": \"msg_3587c5e27af24f4d87ab906db0476395_0\", \"output_index\": 0, \"content_index\": 0, \"part\": {\"type\": \"output_text\", \"text\": \"developer instructions:\", \"annotations\": []}}\n\nevent: response.output_item.done\ndata: {\"type\": \"response.output_item.done\", \"sequence_number\": 7, \"output_index\": 0, \"item\": {\"id\": \"msg_3587c5e27af24f4d87ab906db0476395_0\", \"type\": \"message\", \"status\": \"incomplete\", \"role\": \"assistant\", \"content\": [{\"type\": \"output_text\", \"text\": \"developer instructions:\", \"annotations\": []}]}}\n\nevent: response.incomplete\ndata: {\"type\": \"response.incomplete\", \"sequence_number\": 8, \"response\": {\"id\": \"resp_3587c5e27af24f4d87ab906db0476395\", \"object\": \"response\", \"created_at\": 1795805106, \"status\": \"incomplete\", \"error\": null, \"incomplete_details\": {\"reason\": \"max_output_tokens\"}, \"model\": \"google/gemini-3.8-flash\", \"instructions\": \"Reply with exactly: PONG\", \"max_output_tokens\": 64, \"metadata\": {}, \"parallel_tool_calls\": true, \"previous_response_id\": null, \"reasoning\": {\"effort\": null, \"summary\": null}, \"store\": false, \"temperature\": null, \"text\": {\"format\": {\"type\": \"text\"}}, \"tool_choice\": \"auto\", \"tools\": [], \"top_p\": null, \"truncation\": \"disabled\", \"user\": null, \"output\": [{\"id\": \"msg_3587c5e27af24f4d87ab906db0476395_0\", \"type\": \"message\", \"status\": \"incomplete\", \"role\": \"assistant\", \"content\": [{\"type\": \"output_text\", \"text\": \"developer instructions:\", \"annotations\": []}]}], \"usage\": {\"total_tokens\": 88, \"input_tokens\": 28, \"input_tokens_details\": {\"cached_tokens\": 0}, \"output_tokens\": 60, \"output_tokens_details\": {\"reasoning_tokens\": 57}}}}\n",
+          "events": [
+            {
+              "type": "response.created",
+              "sequence_number": 0,
+              "response": {
+                "id": "resp_3587c5e27af24f4d87ab906db0476395",
+                "object": "response",
+                "created_at": 1795805106,
+                "status": "in_progress",
+                "error": null,
+                "incomplete_details": null,
+                "model": "google/gemini-3.8-flash",
+                "instructions": "Reply with exactly: PONG",
+                "max_output_tokens": 64,
+                "metadata": {},
+                "parallel_tool_calls": true,
+                "previous_response_id": null,
+                "reasoning": {
+                  "effort": null,
+                  "summary": null
+                },
+                "store": false,
+                "temperature": null,
+                "text": {
+                  "format": {
+                    "type": "text"
+                  }
+                },
+                "tool_choice": "auto",
+                "tools": [],
+                "top_p": null,
+                "truncation": "disabled",
+                "user": null,
+                "output": [],
+                "usage": null
+              }
+            },
+            {
+              "type": "response.in_progress",
+              "sequence_number": 1,
+              "response": {
+                "id": "resp_3587c5e27af24f4d87ab906db0476395",
+                "object": "response",
+                "created_at": 1795805106,
+                "status": "in_progress",
+                "error": null,
+                "incomplete_details": null,
+                "model": "google/gemini-3.8-flash",
+                "instructions": "Reply with exactly: PONG",
+                "max_output_tokens": 64,
+                "metadata": {},
+                "parallel_tool_calls": true,
+                "previous_response_id": null,
+                "reasoning": {
+                  "effort": null,
+                  "summary": null
+                },
+                "store": false,
+                "temperature": null,
+                "text": {
+                  "format": {
+                    "type": "text"
+                  }
+                },
+                "tool_choice": "auto",
+                "tools": [],
+                "top_p": null,
+                "truncation": "disabled",
+                "user": null,
+                "output": [],
+                "usage": null
+              }
+            },
+            {
+              "type": "response.output_item.added",
+              "sequence_number": 2,
+              "output_index": 0,
+              "item": {
+                "id": "msg_3587c5e27af24f4d87ab906db0476395_0",
+                "type": "message",
+                "status": "in_progress",
+                "role": "assistant",
+                "content": []
+              }
+            },
+            {
+              "type": "response.content_part.added",
+              "sequence_number": 3,
+              "item_id": "msg_3587c5e27af24f4d87ab906db0476395_0",
+              "output_index": 0,
+              "content_index": 0,
+              "part": {
+                "type": "output_text",
+                "text": "",
+                "annotations": []
+              }
+            },
+            {
+              "type": "response.output_text.delta",
+              "sequence_number": 4,
+              "item_id": "msg_3587c5e27af24f4d87ab906db0476395_0",
+              "output_index": 0,
+              "content_index": 0,
+              "delta": "developer instructions:"
+            },
+            {
+              "type": "response.output_text.done",
+              "sequence_number": 5,
+              "item_id": "msg_3587c5e27af24f4d87ab906db0476395_0",
+              "output_index": 0,
+              "content_index": 0,
+              "text": "developer instructions:"
+            },
+            {
+              "type": "response.content_part.done",
+              "sequence_number": 6,
+              "item_id": "msg_3587c5e27af24f4d87ab906db0476395_0",
+              "output_index": 0,
+              "content_index": 0,
+              "part": {
+                "type": "output_text",
+                "text": "developer instructions:",
+                "annotations": []
+              }
+            },
+            {
+              "type": "response.output_item.done",
+              "sequence_number": 7,
+              "output_index": 0,
+              "item": {
+                "id": "msg_3587c5e27af24f4d87ab906db0476395_0",
+                "type": "message",
+                "status": "incomplete",
+                "role": "assistant",
+                "content": [
+                  {
+                    "type": "output_text",
+                    "text": "developer instructions:",
+                    "annotations": []
+                  }
+                ]
+              }
+            },
+            {
+              "type": "response.incomplete",
+              "sequence_number": 8,
+              "response": {
+                "id": "resp_3587c5e27af24f4d87ab906db0476395",
+                "object": "response",
+                "created_at": 1795805106,
+                "status": "incomplete",
+                "error": null,
+                "incomplete_details": {
+                  "reason": "max_output_tokens"
+                },
+                "model": "google/gemini-3.8-flash",
+                "instructions": "Reply with exactly: PONG",
+                "max_output_tokens": 64,
+                "metadata": {},
+                "parallel_tool_calls": true,
+                "previous_response_id": null,
+                "reasoning": {
+                  "effort": null,
+                  "summary": null
+                },
+                "store": false,
+                "temperature": null,
+                "text": {
+                  "format": {
+                    "type": "text"
+                  }
+                },
+                "tool_choice": "auto",
+                "tools": [],
+                "top_p": null,
+                "truncation": "disabled",
+                "user": null,
+                "output": [
+                  {
+                    "id": "msg_3587c5e27af24f4d87ab906db0476395_0",
+                    "type": "message",
+                    "status": "incomplete",
+                    "role": "assistant",
+                    "content": [
+                      {
+                        "type": "output_text",
+                        "text": "developer instructions:",
+                        "annotations": []
+                      }
+                    ]
+                  }
+                ],
+                "usage": {
+                  "total_tokens": 88,
+                  "input_tokens": 28,
+                  "input_tokens_details": {
+                    "cached_tokens": 0
+                  },
+                  "output_tokens": 60,
+                  "output_tokens_details": {
+                    "reasoning_tokens": 57
+                  }
+                }
+              }
+            }
+          ],
+          "sse_errors": [],
+          "delta_text": "developer instructions:",
+          "end": 750785.725358791,
+          "elapsed_ms": 4121.121415984817,
+          "name": "streamed",
+          "attempt_reason": "initial",
+          "model": "google/gemini-3.8-flash",
+          "request": {
+            "method": "POST",
+            "headers": {
+              "Content-Type": "application/json",
+              "X-Moss-System-Prompt": "off",
+              "X-Moss-Retrieve": "off",
+              "X-Moss-Cache": "off",
+              "Authorization": "[REDACTED]"
+            },
+            "body": {
+              "model": "google/gemini-3.8-flash",
+              "instructions": "Reply with exactly: PONG",
+              "input": "hello",
+              "max_output_tokens": 64,
+              "stream": true
+            },
+            "wire": "json",
+            "path": "/v1/responses"
+          },
+          "credential_echo": "[REDACTED]",
+          "usage": {
+            "total_tokens": 88,
+            "input_tokens": 28,
+            "input_tokens_details": {
+              "cached_tokens": 0
+            },
+            "output_tokens": 60,
+            "output_tokens_details": {
+              "reasoning_tokens": 57
+            }
+          },
+          "raw_text": "developer instructions:",
+          "reply_cache_hit": false,
+          "retrievals": 0,
+          "retrieval_cost_usd": 0.0,
+          "computed_cost_usd": 0.000246,
+          "request_id_ok": true,
+          "overlap_error": false
+        }
+      ]
+    },
+    {
+      "status": "FAIL",
+      "notes": [
+        "Invalid terminal event or events after termination"
+      ],
+      "attempts": [
+        {
+          "http_status": 200,
+          "headers": {
+            "content-length": "872",
+            "content-type": "application/json",
+            "date": "Fri, 27 Nov 2026 18:45:06 GMT",
+            "server": "uvicorn",
+            "vary": "Origin",
+            "via": "1.1 Caddy, 1.1 google",
+            "x-moss-request-id": "e079887b3e334050a7c1a537a0d79473",
+            "x-moss-retrieve-ms": "0.0",
+            "x-ratelimit-limit-requests": "300",
+            "x-ratelimit-limit-tokens": "1000000",
+            "x-ratelimit-remaining-requests": "49",
+            "x-ratelimit-remaining-tokens": "999969",
+            "x-ratelimit-reset-requests": "1s",
+            "x-ratelimit-reset-tokens": "1s",
+            "alt-svc": "clear"
+          },
+          "response": {
+            "id": "resp_e079887b3e334050a7c1a537a0d79473",
+            "object": "response",
+            "created_at": 1795805109,
+            "status": "incomplete",
+            "error": null,
+            "incomplete_details": {
+              "reason": "max_output_tokens"
+            },
+            "model": "google/gemini-3.8-flash",
+            "instructions": "Reply with exactly: PONG",
+            "max_output_tokens": 64,
+            "metadata": {},
+            "parallel_tool_calls": true,
+            "previous_response_id": null,
+            "reasoning": {
+              "effort": null,
+              "summary": null
+            },
+            "store": false,
+            "temperature": null,
+            "text": {
+              "format": {
+                "type": "text"
+              }
+            },
+            "tool_choice": "auto",
+            "tools": [],
+            "top_p": null,
+            "truncation": "disabled",
+            "user": null,
+            "output": [
+              {
+                "id": "msg_e079887b3e334050a7c1a537a0d79473_0",
+                "type": "message",
+                "status": "incomplete",
+                "role": "assistant",
+                "content": [
+                  {
+                    "type": "output_text",
+                    "text": "P",
+                    "annotations": []
+                  }
+                ]
+              }
+            ],
+            "usage": {
+              "total_tokens": 88,
+              "input_tokens": 28,
+              "input_tokens_details": {
+                "cached_tokens": 0
+              },
+              "output_tokens": 60,
+              "output_tokens_details": {
+                "reasoning_tokens": 59
+              }
+            }
+          },
+          "start": 750785.790420916,
+          "started_utc": "2026-11-27T18:45:07.325517+00:00",
+          "ttft_ms": null,
+          "connection_ms": 33.12154195737094,
+          "end": 750787.841672375,
+          "elapsed_ms": 2051.2514589354396,
+          "name": "ordinary",
+          "attempt_reason": "initial",
+          "model": "google/gemini-3.8-flash",
+          "request": {
+            "method": "POST",
+            "headers": {
+              "Content-Type": "application/json",
+              "X-Moss-System-Prompt": "off",
+              "X-Moss-Retrieve": "off",
+              "X-Moss-Cache": "off",
+              "Authorization": "[REDACTED]"
+            },
+            "body": {
+              "model": "google/gemini-3.8-flash",
+              "instructions": "Reply with exactly: PONG",
+              "input": "hello",
+              "max_output_tokens": 64
+            },
+            "wire": "json",
+            "path": "/v1/responses"
+          },
+          "credential_echo": "[REDACTED]",
+          "usage": {
+            "total_tokens": 88,
+            "input_tokens": 28,
+            "input_tokens_details": {
+              "cached_tokens": 0
+            },
+            "output_tokens": 60,
+            "output_tokens_details": {
+              "reasoning_tokens": 59
+            }
+          },
+          "raw_text": "P",
+          "reply_cache_hit": false,
+          "retrievals": 0,
+          "retrieval_cost_usd": 0.0,
+          "computed_cost_usd": 0.000246,
+          "request_id_ok": true,
+          "overlap_error": false
+        },
+        {
+          "http_status": 200,
+          "headers": {
+            "content-type": "text/event-stream; charset=utf-8",
+            "date": "Fri, 27 Nov 2026 18:45:08 GMT",
+            "server": "uvicorn",
+            "vary": "Origin",
+            "via": "1.1 Caddy, 1.1 google",
+            "x-moss-request-id": "182bf0867f3e4aa4abc768bea91f90ba",
+            "x-moss-retrieve-ms": "0.0",
+            "x-ratelimit-limit-requests": "300",
+            "x-ratelimit-limit-tokens": "1000000",
+            "x-ratelimit-remaining-requests": "49",
+            "x-ratelimit-remaining-tokens": "999969",
+            "x-ratelimit-reset-requests": "1s",
+            "x-ratelimit-reset-tokens": "1s",
+            "alt-svc": "clear",
+            "transfer-encoding": "chunked"
+          },
+          "response": {
+            "id": "resp_182bf0867f3e4aa4abc768bea91f90ba",
+            "object": "response",
+            "created_at": 1795805111,
+            "status": "incomplete",
+            "error": null,
+            "incomplete_details": {
+              "reason": "max_output_tokens"
+            },
+            "model": "google/gemini-3.8-flash",
+            "instructions": "Reply with exactly: PONG",
+            "max_output_tokens": 64,
+            "metadata": {},
+            "parallel_tool_calls": true,
+            "previous_response_id": null,
+            "reasoning": {
+              "effort": null,
+              "summary": null
+            },
+            "store": false,
+            "temperature": null,
+            "text": {
+              "format": {
+                "type": "text"
+              }
+            },
+            "tool_choice": "auto",
+            "tools": [],
+            "top_p": null,
+            "truncation": "disabled",
+            "user": null,
+            "output": [],
+            "usage": {
+              "total_tokens": 89,
+              "input_tokens": 28,
+              "input_tokens_details": {
+                "cached_tokens": 0
+              },
+              "output_tokens": 61,
+              "output_tokens_details": {
+                "reasoning_tokens": 61
+              }
+            }
+          },
+          "start": 750787.886860708,
+          "started_utc": "2026-11-27T18:45:09.421935+00:00",
+          "ttft_ms": null,
+          "connection_ms": 32.04700001515448,
+          "response_sse": "event: response.created\ndata: {\"type\": \"response.created\", \"sequence_number\": 0, \"response\": {\"id\": \"resp_182bf0867f3e4aa4abc768bea91f90ba\", \"object\": \"response\", \"created_at\": 1795805111, \"status\": \"in_progress\", \"error\": null, \"incomplete_details\": null, \"model\": \"google/gemini-3.8-flash\", \"instructions\": \"Reply with exactly: PONG\", \"max_output_tokens\": 64, \"metadata\": {}, \"parallel_tool_calls\": true, \"previous_response_id\": null, \"reasoning\": {\"effort\": null, \"summary\": null}, \"store\": false, \"temperature\": null, \"text\": {\"format\": {\"type\": \"text\"}}, \"tool_choice\": \"auto\", \"tools\": [], \"top_p\": null, \"truncation\": \"disabled\", \"user\": null, \"output\": [], \"usage\": null}}\n\nevent: response.in_progress\ndata: {\"type\": \"response.in_progress\", \"sequence_number\": 1, \"response\": {\"id\": \"resp_182bf0867f3e4aa4abc768bea91f90ba\", \"object\": \"response\", \"created_at\": 1795805111, \"status\": \"in_progress\", \"error\": null, \"incomplete_details\": null, \"model\": \"google/gemini-3.8-flash\", \"instructions\": \"Reply with exactly: PONG\", \"max_output_tokens\": 64, \"metadata\": {}, \"parallel_tool_calls\": true, \"previous_response_id\": null, \"reasoning\": {\"effort\": null, \"summary\": null}, \"store\": false, \"temperature\": null, \"text\": {\"format\": {\"type\": \"text\"}}, \"tool_choice\": \"auto\", \"tools\": [], \"top_p\": null, \"truncation\": \"disabled\", \"user\": null, \"output\": [], \"usage\": null}}\n\nevent: response.incomplete\ndata: {\"type\": \"response.incomplete\", \"sequence_number\": 2, \"response\": {\"id\": \"resp_182bf0867f3e4aa4abc768bea91f90ba\", \"object\": \"response\", \"created_at\": 1795805111, \"status\": \"incomplete\", \"error\": null, \"incomplete_details\": {\"reason\": \"max_output_tokens\"}, \"model\": \"google/gemini-3.8-flash\", \"instructions\": \"Reply with exactly: PONG\", \"max_output_tokens\": 64, \"metadata\": {}, \"parallel_tool_calls\": true, \"previous_response_id\": null, \"reasoning\": {\"effort\": null, \"summary\": null}, \"store\": false, \"temperature\": null, \"text\": {\"format\": {\"type\": \"text\"}}, \"tool_choice\": \"auto\", \"tools\": [], \"top_p\": null, \"truncation\": \"disabled\", \"user\": null, \"output\": [], \"usage\": {\"total_tokens\": 89, \"input_tokens\": 28, \"input_tokens_details\": {\"cached_tokens\": 0}, \"output_tokens\": 61, \"output_tokens_details\": {\"reasoning_tokens\": 61}}}}\n",
+          "events": [
+            {
+              "type": "response.created",
+              "sequence_number": 0,
+              "response": {
+                "id": "resp_182bf0867f3e4aa4abc768bea91f90ba",
+                "object": "response",
+                "created_at": 1795805111,
+                "status": "in_progress",
+                "error": null,
+                "incomplete_details": null,
+                "model": "google/gemini-3.8-flash",
+                "instructions": "Reply with exactly: PONG",
+                "max_output_tokens": 64,
+                "metadata": {},
+                "parallel_tool_calls": true,
+                "previous_response_id": null,
+                "reasoning": {
+                  "effort": null,
+                  "summary": null
+                },
+                "store": false,
+                "temperature": null,
+                "text": {
+                  "format": {
+                    "type": "text"
+                  }
+                },
+                "tool_choice": "auto",
+                "tools": [],
+                "top_p": null,
+                "truncation": "disabled",
+                "user": null,
+                "output": [],
+                "usage": null
+              }
+            },
+            {
+              "type": "response.in_progress",
+              "sequence_number": 1,
+              "response": {
+                "id": "resp_182bf0867f3e4aa4abc768bea91f90ba",
+                "object": "response",
+                "created_at": 1795805111,
+                "status": "in_progress",
+                "error": null,
+                "incomplete_details": null,
+                "model": "google/gemini-3.8-flash",
+                "instructions": "Reply with exactly: PONG",
+                "max_output_tokens": 64,
+                "metadata": {},
+                "parallel_tool_calls": true,
+                "previous_response_id": null,
+                "reasoning": {
+                  "effort": null,
+                  "summary": null
+                },
+                "store": false,
+                "temperature": null,
+                "text": {
+                  "format": {
+                    "type": "text"
+                  }
+                },
+                "tool_choice": "auto",
+                "tools": [],
+                "top_p": null,
+                "truncation": "disabled",
+                "user": null,
+                "output": [],
+                "usage": null
+              }
+            },
+            {
+              "type": "response.incomplete",
+              "sequence_number": 2,
+              "response": {
+                "id": "resp_182bf0867f3e4aa4abc768bea91f90ba",
+                "object": "response",
+                "created_at": 1795805111,
+                "status": "incomplete",
+                "error": null,
+                "incomplete_details": {
+                  "reason": "max_output_tokens"
+                },
+                "model": "google/gemini-3.8-flash",
+                "instructions": "Reply with exactly: PONG",
+                "max_output_tokens": 64,
+                "metadata": {},
+                "parallel_tool_calls": true,
+                "previous_response_id": null,
+                "reasoning": {
+                  "effort": null,
+                  "summary": null
+                },
+                "store": false,
+                "temperature": null,
+                "text": {
+                  "format": {
+                    "type": "text"
+                  }
+                },
+                "tool_choice": "auto",
+                "tools": [],
+                "top_p": null,
+                "truncation": "disabled",
+                "user": null,
+                "output": [],
+                "usage": {
+                  "total_tokens": 89,
+                  "input_tokens": 28,
+                  "input_tokens_details": {
+                    "cached_tokens": 0
+                  },
+                  "output_tokens": 61,
+                  "output_tokens_details": {
+                    "reasoning_tokens": 61
+                  }
+                }
+              }
+            }
+          ],
+          "sse_errors": [],
+          "delta_text": "",
+          "end": 750790.214239875,
+          "elapsed_ms": 2327.37916696351,
+          "name": "streamed",
+          "attempt_reason": "initial",
+          "model": "google/gemini-3.8-flash",
+          "request": {
+            "method": "POST",
+            "headers": {
+              "Content-Type": "application/json",
+              "X-Moss-System-Prompt": "off",
+              "X-Moss-Retrieve": "off",
+              "X-Moss-Cache": "off",
+              "Authorization": "[REDACTED]"
+            },
+            "body": {
+              "model": "google/gemini-3.8-flash",
+              "instructions": "Reply with exactly: PONG",
+              "input": "hello",
+              "max_output_tokens": 64,
+              "stream": true
+            },
+            "wire": "json",
+            "path": "/v1/responses"
+          },
+          "credential_echo": "[REDACTED]",
+          "usage": {
+            "total_tokens": 89,
+            "input_tokens": 28,
+            "input_tokens_details": {
+              "cached_tokens": 0
+            },
+            "output_tokens": 61,
+            "output_tokens_details": {
+              "reasoning_tokens": 61
+            }
+          },
+          "raw_text": "",
+          "reply_cache_hit": false,
+          "retrievals": 0,
+          "retrieval_cost_usd": 0.0,
+          "computed_cost_usd": 0.00024975,
+          "request_id_ok": true,
+          "overlap_error": false
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "Streamed and non-streamed text differ",
+    "Invalid terminal event or events after termination",
+    "Invalid terminal event or events after termination"
+  ],
+  "known_cost_usd": 0.00139725,
+  "unknown_cost_attempts": 0
+}

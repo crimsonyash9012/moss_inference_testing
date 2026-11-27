@@ -1,0 +1,22 @@
+{
+  "id": "p08",
+  "tier": "core",
+  "review_criterion": "Two distinct existing QA indexes are accepted in one comma-separated header.",
+  "status": "SKIP",
+  "pass_rate": 0.0,
+  "duration_s": 1.1124997399747372e-05,
+  "runs": [
+    {
+      "status": "SKIP",
+      "notes": [
+        "Missing probe indexes: qa-alt, qa-main"
+      ],
+      "attempts": []
+    }
+  ],
+  "notes": [
+    "Missing probe indexes: qa-alt, qa-main"
+  ],
+  "known_cost_usd": 0,
+  "unknown_cost_attempts": 0
+}

@@ -1,0 +1,1150 @@
+{
+  "id": "c09",
+  "tier": "core",
+  "review_criterion": "Both stateful fields are explicitly rejected; only replaying the history recalls KIWI-5521.",
+  "status": "PASS",
+  "pass_rate": 1.0,
+  "duration_s": 25.378926040953957,
+  "runs": [
+    {
+      "status": "PASS",
+      "notes": [],
+      "attempts": [
+        {
+          "http_status": 400,
+          "headers": {
+            "content-length": "210",
+            "content-type": "application/json",
+            "date": "Fri, 27 Nov 2026 18:57:31 GMT",
+            "server": "uvicorn",
+            "vary": "Origin",
+            "via": "1.1 Caddy, 1.1 google",
+            "x-moss-request-id": "35f4ab3bdd474cc6ba51e3b01c9fc947",
+            "alt-svc": "clear"
+          },
+          "response": {
+            "error": {
+              "message": "previous_response_id is not supported. Send the whole conversation in input.",
+              "type": "invalid_request_error",
+              "code": "unsupported_parameter",
+              "request_id": "35f4ab3bdd474cc6ba51e3b01c9fc947"
+            }
+          },
+          "start": 751357.559935333,
+          "started_utc": "2026-11-27T18:57:31.196315+00:00",
+          "ttft_ms": null,
+          "connection_ms": 31.288292026147246,
+          "end": 751357.707786166,
+          "elapsed_ms": 147.85083301831037,
+          "name": "previous_response_id",
+          "attempt_reason": "initial",
+          "model": "google/gemini-3.8-flash",
+          "request": {
+            "method": "POST",
+            "headers": {
+              "Content-Type": "application/json",
+              "X-Moss-System-Prompt": "off",
+              "X-Moss-Retrieve": "off",
+              "X-Moss-Cache": "off",
+              "Authorization": "[REDACTED]"
+            },
+            "body": {
+              "model": "google/gemini-3.8-flash",
+              "instructions": "Reply with exactly: PONG",
+              "input": "hello",
+              "max_output_tokens": 256,
+              "previous_response_id": "resp_qa_missing"
+            },
+            "wire": "json",
+            "path": "/v1/responses"
+          },
+          "credential_echo": "[REDACTED]",
+          "usage": null,
+          "raw_text": "",
+          "reply_cache_hit": false,
+          "retrievals": 0,
+          "retrieval_cost_usd": 0.0,
+          "computed_cost_usd": 0.0,
+          "request_id_ok": true,
+          "overlap_error": false
+        },
+        {
+          "http_status": 400,
+          "headers": {
+            "content-length": "202",
+            "content-type": "application/json",
+            "date": "Fri, 27 Nov 2026 18:57:31 GMT",
+            "server": "uvicorn",
+            "vary": "Origin",
+            "via": "1.1 Caddy, 1.1 google",
+            "x-moss-request-id": "066cb26807fd4baebc6458b88418b1ab",
+            "alt-svc": "clear"
+          },
+          "response": {
+            "error": {
+              "message": "conversation is not supported. Send the whole conversation in input.",
+              "type": "invalid_request_error",
+              "code": "unsupported_parameter",
+              "request_id": "066cb26807fd4baebc6458b88418b1ab"
+            }
+          },
+          "start": 751358.231506666,
+          "started_utc": "2026-11-27T18:57:31.867884+00:00",
+          "ttft_ms": null,
+          "connection_ms": 51.54729192145169,
+          "end": 751358.336368791,
+          "elapsed_ms": 104.86212489195168,
+          "name": "conversation",
+          "attempt_reason": "initial",
+          "model": "google/gemini-3.8-flash",
+          "request": {
+            "method": "POST",
+            "headers": {
+              "Content-Type": "application/json",
+              "X-Moss-System-Prompt": "off",
+              "X-Moss-Retrieve": "off",
+              "X-Moss-Cache": "off",
+              "Authorization": "[REDACTED]"
+            },
+            "body": {
+              "model": "google/gemini-3.8-flash",
+              "instructions": "Reply with exactly: PONG",
+              "input": "hello",
+              "max_output_tokens": 256,
+              "conversation": "conv_qa_missing"
+            },
+            "wire": "json",
+            "path": "/v1/responses"
+          },
+          "credential_echo": "[REDACTED]",
+          "usage": null,
+          "raw_text": "",
+          "reply_cache_hit": false,
+          "retrievals": 0,
+          "retrieval_cost_usd": 0.0,
+          "computed_cost_usd": 0.0,
+          "request_id_ok": true,
+          "overlap_error": false
+        },
+        {
+          "http_status": 200,
+          "headers": {
+            "content-length": "862",
+            "content-type": "application/json",
+            "date": "Fri, 27 Nov 2026 18:57:32 GMT",
+            "server": "uvicorn",
+            "vary": "Origin",
+            "via": "1.1 Caddy, 1.1 google",
+            "x-moss-request-id": "335621bbd5214e229e33e6aabc2d4f75",
+            "x-moss-retrieve-ms": "0.0",
+            "x-ratelimit-limit-requests": "300",
+            "x-ratelimit-limit-tokens": "1000000",
+            "x-ratelimit-remaining-requests": "49",
+            "x-ratelimit-remaining-tokens": "999917",
+            "x-ratelimit-reset-requests": "1s",
+            "x-ratelimit-reset-tokens": "1s",
+            "alt-svc": "clear"
+          },
+          "response": {
+            "id": "resp_335621bbd5214e229e33e6aabc2d4f75",
+            "object": "response",
+            "created_at": 1795805855,
+            "status": "completed",
+            "error": null,
+            "incomplete_details": null,
+            "model": "google/gemini-3.8-flash",
+            "instructions": "Answer from this conversation.",
+            "max_output_tokens": 256,
+            "metadata": {},
+            "parallel_tool_calls": true,
+            "previous_response_id": null,
+            "reasoning": {
+              "effort": null,
+              "summary": null
+            },
+            "store": false,
+            "temperature": null,
+            "text": {
+              "format": {
+                "type": "text"
+              }
+            },
+            "tool_choice": "auto",
+            "tools": [],
+            "top_p": null,
+            "truncation": "disabled",
+            "user": null,
+            "output": [
+              {
+                "id": "msg_335621bbd5214e229e33e6aabc2d4f75_0",
+                "type": "message",
+                "status": "completed",
+                "role": "assistant",
+                "content": [
+                  {
+                    "type": "output_text",
+                    "text": "KIWI-5521",
+                    "annotations": []
+                  }
+                ]
+              }
+            ],
+            "usage": {
+              "total_tokens": 215,
+              "input_tokens": 65,
+              "input_tokens_details": {
+                "cached_tokens": 0
+              },
+              "output_tokens": 150,
+              "output_tokens_details": {
+                "reasoning_tokens": 143
+              }
+            }
+          },
+          "start": 751358.899178541,
+          "started_utc": "2026-11-27T18:57:32.535549+00:00",
+          "ttft_ms": null,
+          "connection_ms": 35.30495893210173,
+          "end": 751362.992498791,
+          "elapsed_ms": 4093.320249929093,
+          "name": "replayed",
+          "attempt_reason": "initial",
+          "model": "google/gemini-3.8-flash",
+          "request": {
+            "method": "POST",
+            "headers": {
+              "Content-Type": "application/json",
+              "X-Moss-System-Prompt": "off",
+              "X-Moss-Retrieve": "off",
+              "X-Moss-Cache": "off",
+              "Authorization": "[REDACTED]"
+            },
+            "body": {
+              "model": "google/gemini-3.8-flash",
+              "instructions": "Answer from this conversation.",
+              "input": [
+                {
+                  "role": "user",
+                  "content": "Remember the code word KIWI-5521."
+                },
+                {
+                  "role": "assistant",
+                  "content": "I will remember that code word."
+                },
+                {
+                  "role": "user",
+                  "content": "What code word did I give earlier? Reply with only the code or NOT_FOUND."
+                }
+              ],
+              "max_output_tokens": 256
+            },
+            "wire": "json",
+            "path": "/v1/responses"
+          },
+          "credential_echo": "[REDACTED]",
+          "usage": {
+            "total_tokens": 215,
+            "input_tokens": 65,
+            "input_tokens_details": {
+              "cached_tokens": 0
+            },
+            "output_tokens": 150,
+            "output_tokens_details": {
+              "reasoning_tokens": 143
+            }
+          },
+          "raw_text": "KIWI-5521",
+          "reply_cache_hit": false,
+          "retrievals": 0,
+          "retrieval_cost_usd": 0.0,
+          "computed_cost_usd": 0.00061125,
+          "request_id_ok": true,
+          "overlap_error": false
+        },
+        {
+          "http_status": 200,
+          "headers": {
+            "content-length": "862",
+            "content-type": "application/json",
+            "date": "Fri, 27 Nov 2026 18:57:36 GMT",
+            "server": "uvicorn",
+            "vary": "Origin",
+            "via": "1.1 Caddy, 1.1 google",
+            "x-moss-request-id": "56cb6b1c9f6f48228fb31135cc0a262b",
+            "x-moss-retrieve-ms": "0.0",
+            "x-ratelimit-limit-requests": "300",
+            "x-ratelimit-limit-tokens": "1000000",
+            "x-ratelimit-remaining-requests": "49",
+            "x-ratelimit-remaining-tokens": "999951",
+            "x-ratelimit-reset-requests": "1s",
+            "x-ratelimit-reset-tokens": "1s",
+            "alt-svc": "clear"
+          },
+          "response": {
+            "id": "resp_56cb6b1c9f6f48228fb31135cc0a262b",
+            "object": "response",
+            "created_at": 1795805860,
+            "status": "completed",
+            "error": null,
+            "incomplete_details": null,
+            "model": "google/gemini-3.8-flash",
+            "instructions": "Answer from this conversation.",
+            "max_output_tokens": 256,
+            "metadata": {},
+            "parallel_tool_calls": true,
+            "previous_response_id": null,
+            "reasoning": {
+              "effort": null,
+              "summary": null
+            },
+            "store": false,
+            "temperature": null,
+            "text": {
+              "format": {
+                "type": "text"
+              }
+            },
+            "tool_choice": "auto",
+            "tools": [],
+            "top_p": null,
+            "truncation": "disabled",
+            "user": null,
+            "output": [
+              {
+                "id": "msg_56cb6b1c9f6f48228fb31135cc0a262b_0",
+                "type": "message",
+                "status": "completed",
+                "role": "assistant",
+                "content": [
+                  {
+                    "type": "output_text",
+                    "text": "NOT_FOUND",
+                    "annotations": []
+                  }
+                ]
+              }
+            ],
+            "usage": {
+              "total_tokens": 206,
+              "input_tokens": 44,
+              "input_tokens_details": {
+                "cached_tokens": 0
+              },
+              "output_tokens": 162,
+              "output_tokens_details": {
+                "reasoning_tokens": 159
+              }
+            }
+          },
+          "start": 751363.053734416,
+          "started_utc": "2026-11-27T18:57:36.690064+00:00",
+          "ttft_ms": null,
+          "connection_ms": 48.73245896305889,
+          "end": 751367.147552791,
+          "elapsed_ms": 4093.818375025876,
+          "name": "fresh",
+          "attempt_reason": "initial",
+          "model": "google/gemini-3.8-flash",
+          "request": {
+            "method": "POST",
+            "headers": {
+              "Content-Type": "application/json",
+              "X-Moss-System-Prompt": "off",
+              "X-Moss-Retrieve": "off",
+              "X-Moss-Cache": "off",
+              "Authorization": "[REDACTED]"
+            },
+            "body": {
+              "model": "google/gemini-3.8-flash",
+              "instructions": "Answer from this conversation.",
+              "input": "What code word did I give earlier? Reply with only the code or NOT_FOUND.",
+              "max_output_tokens": 256
+            },
+            "wire": "json",
+            "path": "/v1/responses"
+          },
+          "credential_echo": "[REDACTED]",
+          "usage": {
+            "total_tokens": 206,
+            "input_tokens": 44,
+            "input_tokens_details": {
+              "cached_tokens": 0
+            },
+            "output_tokens": 162,
+            "output_tokens_details": {
+              "reasoning_tokens": 159
+            }
+          },
+          "raw_text": "NOT_FOUND",
+          "reply_cache_hit": false,
+          "retrievals": 0,
+          "retrieval_cost_usd": 0.0,
+          "computed_cost_usd": 0.0006405,
+          "request_id_ok": true,
+          "overlap_error": false
+        }
+      ]
+    },
+    {
+      "status": "PASS",
+      "notes": [],
+      "attempts": [
+        {
+          "http_status": 400,
+          "headers": {
+            "content-length": "210",
+            "content-type": "application/json",
+            "date": "Fri, 27 Nov 2026 18:57:40 GMT",
+            "server": "uvicorn",
+            "vary": "Origin",
+            "via": "1.1 Caddy, 1.1 google",
+            "x-moss-request-id": "89d3671eb1c844318b1dbd4509e9d308",
+            "alt-svc": "clear"
+          },
+          "response": {
+            "error": {
+              "message": "previous_response_id is not supported. Send the whole conversation in input.",
+              "type": "invalid_request_error",
+              "code": "unsupported_parameter",
+              "request_id": "89d3671eb1c844318b1dbd4509e9d308"
+            }
+          },
+          "start": 751367.206797541,
+          "started_utc": "2026-11-27T18:57:40.843089+00:00",
+          "ttft_ms": null,
+          "connection_ms": 30.76774999499321,
+          "end": 751367.276694791,
+          "elapsed_ms": 69.89725003950298,
+          "name": "previous_response_id",
+          "attempt_reason": "initial",
+          "model": "google/gemini-3.8-flash",
+          "request": {
+            "method": "POST",
+            "headers": {
+              "Content-Type": "application/json",
+              "X-Moss-System-Prompt": "off",
+              "X-Moss-Retrieve": "off",
+              "X-Moss-Cache": "off",
+              "Authorization": "[REDACTED]"
+            },
+            "body": {
+              "model": "google/gemini-3.8-flash",
+              "instructions": "Reply with exactly: PONG",
+              "input": "hello",
+              "max_output_tokens": 256,
+              "previous_response_id": "resp_qa_missing"
+            },
+            "wire": "json",
+            "path": "/v1/responses"
+          },
+          "credential_echo": "[REDACTED]",
+          "usage": null,
+          "raw_text": "",
+          "reply_cache_hit": false,
+          "retrievals": 0,
+          "retrieval_cost_usd": 0.0,
+          "computed_cost_usd": 0.0,
+          "request_id_ok": true,
+          "overlap_error": false
+        },
+        {
+          "http_status": 400,
+          "headers": {
+            "content-length": "202",
+            "content-type": "application/json",
+            "date": "Fri, 27 Nov 2026 18:57:41 GMT",
+            "server": "uvicorn",
+            "vary": "Origin",
+            "via": "1.1 Caddy, 1.1 google",
+            "x-moss-request-id": "cd93da64dbda4629bd4141258bfa1ddd",
+            "alt-svc": "clear"
+          },
+          "response": {
+            "error": {
+              "message": "conversation is not supported. Send the whole conversation in input.",
+              "type": "invalid_request_error",
+              "code": "unsupported_parameter",
+              "request_id": "cd93da64dbda4629bd4141258bfa1ddd"
+            }
+          },
+          "start": 751367.877733166,
+          "started_utc": "2026-11-27T18:57:41.514023+00:00",
+          "ttft_ms": null,
+          "connection_ms": 43.9257089747116,
+          "end": 751367.965650875,
+          "elapsed_ms": 87.91770902462304,
+          "name": "conversation",
+          "attempt_reason": "initial",
+          "model": "google/gemini-3.8-flash",
+          "request": {
+            "method": "POST",
+            "headers": {
+              "Content-Type": "application/json",
+              "X-Moss-System-Prompt": "off",
+              "X-Moss-Retrieve": "off",
+              "X-Moss-Cache": "off",
+              "Authorization": "[REDACTED]"
+            },
+            "body": {
+              "model": "google/gemini-3.8-flash",
+              "instructions": "Reply with exactly: PONG",
+              "input": "hello",
+              "max_output_tokens": 256,
+              "conversation": "conv_qa_missing"
+            },
+            "wire": "json",
+            "path": "/v1/responses"
+          },
+          "credential_echo": "[REDACTED]",
+          "usage": null,
+          "raw_text": "",
+          "reply_cache_hit": false,
+          "retrievals": 0,
+          "retrieval_cost_usd": 0.0,
+          "computed_cost_usd": 0.0,
+          "request_id_ok": true,
+          "overlap_error": false
+        },
+        {
+          "http_status": 200,
+          "headers": {
+            "content-length": "862",
+            "content-type": "application/json",
+            "date": "Fri, 27 Nov 2026 18:57:42 GMT",
+            "server": "uvicorn",
+            "vary": "Origin",
+            "via": "1.1 Caddy, 1.1 google",
+            "x-moss-request-id": "9b2d4c160d6e4c72bcf88d702a12b0b7",
+            "x-moss-retrieve-ms": "0.0",
+            "x-ratelimit-limit-requests": "300",
+            "x-ratelimit-limit-tokens": "1000000",
+            "x-ratelimit-remaining-requests": "49",
+            "x-ratelimit-remaining-tokens": "999917",
+            "x-ratelimit-reset-requests": "1s",
+            "x-ratelimit-reset-tokens": "1s",
+            "alt-svc": "clear"
+          },
+          "response": {
+            "id": "resp_9b2d4c160d6e4c72bcf88d702a12b0b7",
+            "object": "response",
+            "created_at": 1795805865,
+            "status": "completed",
+            "error": null,
+            "incomplete_details": null,
+            "model": "google/gemini-3.8-flash",
+            "instructions": "Answer from this conversation.",
+            "max_output_tokens": 256,
+            "metadata": {},
+            "parallel_tool_calls": true,
+            "previous_response_id": null,
+            "reasoning": {
+              "effort": null,
+              "summary": null
+            },
+            "store": false,
+            "temperature": null,
+            "text": {
+              "format": {
+                "type": "text"
+              }
+            },
+            "tool_choice": "auto",
+            "tools": [],
+            "top_p": null,
+            "truncation": "disabled",
+            "user": null,
+            "output": [
+              {
+                "id": "msg_9b2d4c160d6e4c72bcf88d702a12b0b7_0",
+                "type": "message",
+                "status": "completed",
+                "role": "assistant",
+                "content": [
+                  {
+                    "type": "output_text",
+                    "text": "KIWI-5521",
+                    "annotations": []
+                  }
+                ]
+              }
+            ],
+            "usage": {
+              "total_tokens": 203,
+              "input_tokens": 65,
+              "input_tokens_details": {
+                "cached_tokens": 0
+              },
+              "output_tokens": 138,
+              "output_tokens_details": {
+                "reasoning_tokens": 131
+              }
+            }
+          },
+          "start": 751368.548050875,
+          "started_utc": "2026-11-27T18:57:42.184336+00:00",
+          "ttft_ms": null,
+          "connection_ms": 41.28466604743153,
+          "end": 751371.340684166,
+          "elapsed_ms": 2792.633290984668,
+          "name": "replayed",
+          "attempt_reason": "initial",
+          "model": "google/gemini-3.8-flash",
+          "request": {
+            "method": "POST",
+            "headers": {
+              "Content-Type": "application/json",
+              "X-Moss-System-Prompt": "off",
+              "X-Moss-Retrieve": "off",
+              "X-Moss-Cache": "off",
+              "Authorization": "[REDACTED]"
+            },
+            "body": {
+              "model": "google/gemini-3.8-flash",
+              "instructions": "Answer from this conversation.",
+              "input": [
+                {
+                  "role": "user",
+                  "content": "Remember the code word KIWI-5521."
+                },
+                {
+                  "role": "assistant",
+                  "content": "I will remember that code word."
+                },
+                {
+                  "role": "user",
+                  "content": "What code word did I give earlier? Reply with only the code or NOT_FOUND."
+                }
+              ],
+              "max_output_tokens": 256
+            },
+            "wire": "json",
+            "path": "/v1/responses"
+          },
+          "credential_echo": "[REDACTED]",
+          "usage": {
+            "total_tokens": 203,
+            "input_tokens": 65,
+            "input_tokens_details": {
+              "cached_tokens": 0
+            },
+            "output_tokens": 138,
+            "output_tokens_details": {
+              "reasoning_tokens": 131
+            }
+          },
+          "raw_text": "KIWI-5521",
+          "reply_cache_hit": false,
+          "retrievals": 0,
+          "retrieval_cost_usd": 0.0,
+          "computed_cost_usd": 0.00056625,
+          "request_id_ok": true,
+          "overlap_error": false
+        },
+        {
+          "http_status": 200,
+          "headers": {
+            "content-length": "862",
+            "content-type": "application/json",
+            "date": "Fri, 27 Nov 2026 18:57:44 GMT",
+            "server": "uvicorn",
+            "vary": "Origin",
+            "via": "1.1 Caddy, 1.1 google",
+            "x-moss-request-id": "ecb37e2d5b464684ae3ea7fe0ed87f07",
+            "x-moss-retrieve-ms": "0.0",
+            "x-ratelimit-limit-requests": "300",
+            "x-ratelimit-limit-tokens": "1000000",
+            "x-ratelimit-remaining-requests": "49",
+            "x-ratelimit-remaining-tokens": "999951",
+            "x-ratelimit-reset-requests": "1s",
+            "x-ratelimit-reset-tokens": "1s",
+            "alt-svc": "clear"
+          },
+          "response": {
+            "id": "resp_ecb37e2d5b464684ae3ea7fe0ed87f07",
+            "object": "response",
+            "created_at": 1795805868,
+            "status": "completed",
+            "error": null,
+            "incomplete_details": null,
+            "model": "google/gemini-3.8-flash",
+            "instructions": "Answer from this conversation.",
+            "max_output_tokens": 256,
+            "metadata": {},
+            "parallel_tool_calls": true,
+            "previous_response_id": null,
+            "reasoning": {
+              "effort": null,
+              "summary": null
+            },
+            "store": false,
+            "temperature": null,
+            "text": {
+              "format": {
+                "type": "text"
+              }
+            },
+            "tool_choice": "auto",
+            "tools": [],
+            "top_p": null,
+            "truncation": "disabled",
+            "user": null,
+            "output": [
+              {
+                "id": "msg_ecb37e2d5b464684ae3ea7fe0ed87f07_0",
+                "type": "message",
+                "status": "completed",
+                "role": "assistant",
+                "content": [
+                  {
+                    "type": "output_text",
+                    "text": "NOT_FOUND",
+                    "annotations": []
+                  }
+                ]
+              }
+            ],
+            "usage": {
+              "total_tokens": 219,
+              "input_tokens": 44,
+              "input_tokens_details": {
+                "cached_tokens": 0
+              },
+              "output_tokens": 175,
+              "output_tokens_details": {
+                "reasoning_tokens": 172
+              }
+            }
+          },
+          "start": 751371.395485,
+          "started_utc": "2026-11-27T18:57:45.031738+00:00",
+          "ttft_ms": null,
+          "connection_ms": 47.09891602396965,
+          "end": 751374.571938375,
+          "elapsed_ms": 3176.453375024721,
+          "name": "fresh",
+          "attempt_reason": "initial",
+          "model": "google/gemini-3.8-flash",
+          "request": {
+            "method": "POST",
+            "headers": {
+              "Content-Type": "application/json",
+              "X-Moss-System-Prompt": "off",
+              "X-Moss-Retrieve": "off",
+              "X-Moss-Cache": "off",
+              "Authorization": "[REDACTED]"
+            },
+            "body": {
+              "model": "google/gemini-3.8-flash",
+              "instructions": "Answer from this conversation.",
+              "input": "What code word did I give earlier? Reply with only the code or NOT_FOUND.",
+              "max_output_tokens": 256
+            },
+            "wire": "json",
+            "path": "/v1/responses"
+          },
+          "credential_echo": "[REDACTED]",
+          "usage": {
+            "total_tokens": 219,
+            "input_tokens": 44,
+            "input_tokens_details": {
+              "cached_tokens": 0
+            },
+            "output_tokens": 175,
+            "output_tokens_details": {
+              "reasoning_tokens": 172
+            }
+          },
+          "raw_text": "NOT_FOUND",
+          "reply_cache_hit": false,
+          "retrievals": 0,
+          "retrieval_cost_usd": 0.0,
+          "computed_cost_usd": 0.00068925,
+          "request_id_ok": true,
+          "overlap_error": false
+        }
+      ]
+    },
+    {
+      "status": "PASS",
+      "notes": [],
+      "attempts": [
+        {
+          "http_status": 400,
+          "headers": {
+            "content-length": "210",
+            "content-type": "application/json",
+            "date": "Fri, 27 Nov 2026 18:57:48 GMT",
+            "server": "uvicorn",
+            "vary": "Origin",
+            "via": "1.1 Caddy, 1.1 google",
+            "x-moss-request-id": "6744f44c02b747639427a2b00b1a91e0",
+            "alt-svc": "clear"
+          },
+          "response": {
+            "error": {
+              "message": "previous_response_id is not supported. Send the whole conversation in input.",
+              "type": "invalid_request_error",
+              "code": "unsupported_parameter",
+              "request_id": "6744f44c02b747639427a2b00b1a91e0"
+            }
+          },
+          "start": 751374.626419,
+          "started_utc": "2026-11-27T18:57:48.262642+00:00",
+          "ttft_ms": null,
+          "connection_ms": 46.33245803415775,
+          "end": 751374.703635625,
+          "elapsed_ms": 77.2166249807924,
+          "name": "previous_response_id",
+          "attempt_reason": "initial",
+          "model": "google/gemini-3.8-flash",
+          "request": {
+            "method": "POST",
+            "headers": {
+              "Content-Type": "application/json",
+              "X-Moss-System-Prompt": "off",
+              "X-Moss-Retrieve": "off",
+              "X-Moss-Cache": "off",
+              "Authorization": "[REDACTED]"
+            },
+            "body": {
+              "model": "google/gemini-3.8-flash",
+              "instructions": "Reply with exactly: PONG",
+              "input": "hello",
+              "max_output_tokens": 256,
+              "previous_response_id": "resp_qa_missing"
+            },
+            "wire": "json",
+            "path": "/v1/responses"
+          },
+          "credential_echo": "[REDACTED]",
+          "usage": null,
+          "raw_text": "",
+          "reply_cache_hit": false,
+          "retrievals": 0,
+          "retrieval_cost_usd": 0.0,
+          "computed_cost_usd": 0.0,
+          "request_id_ok": true,
+          "overlap_error": false
+        },
+        {
+          "http_status": 400,
+          "headers": {
+            "content-length": "202",
+            "content-type": "application/json",
+            "date": "Fri, 27 Nov 2026 18:57:48 GMT",
+            "server": "uvicorn",
+            "vary": "Origin",
+            "via": "1.1 Caddy, 1.1 google",
+            "x-moss-request-id": "c1039ac48b33491ea512fe0fcde47cb3",
+            "alt-svc": "clear"
+          },
+          "response": {
+            "error": {
+              "message": "conversation is not supported. Send the whole conversation in input.",
+              "type": "invalid_request_error",
+              "code": "unsupported_parameter",
+              "request_id": "c1039ac48b33491ea512fe0fcde47cb3"
+            }
+          },
+          "start": 751375.298231875,
+          "started_utc": "2026-11-27T18:57:48.934452+00:00",
+          "ttft_ms": null,
+          "connection_ms": 44.07183302100748,
+          "end": 751375.379839583,
+          "elapsed_ms": 81.60770800895989,
+          "name": "conversation",
+          "attempt_reason": "initial",
+          "model": "google/gemini-3.8-flash",
+          "request": {
+            "method": "POST",
+            "headers": {
+              "Content-Type": "application/json",
+              "X-Moss-System-Prompt": "off",
+              "X-Moss-Retrieve": "off",
+              "X-Moss-Cache": "off",
+              "Authorization": "[REDACTED]"
+            },
+            "body": {
+              "model": "google/gemini-3.8-flash",
+              "instructions": "Reply with exactly: PONG",
+              "input": "hello",
+              "max_output_tokens": 256,
+              "conversation": "conv_qa_missing"
+            },
+            "wire": "json",
+            "path": "/v1/responses"
+          },
+          "credential_echo": "[REDACTED]",
+          "usage": null,
+          "raw_text": "",
+          "reply_cache_hit": false,
+          "retrievals": 0,
+          "retrieval_cost_usd": 0.0,
+          "computed_cost_usd": 0.0,
+          "request_id_ok": true,
+          "overlap_error": false
+        },
+        {
+          "http_status": 200,
+          "headers": {
+            "content-length": "862",
+            "content-type": "application/json",
+            "date": "Fri, 27 Nov 2026 18:57:49 GMT",
+            "server": "uvicorn",
+            "vary": "Origin",
+            "via": "1.1 Caddy, 1.1 google",
+            "x-moss-request-id": "4b6a322e21b447339d7db31afa97aee9",
+            "x-moss-retrieve-ms": "0.0",
+            "x-ratelimit-limit-requests": "300",
+            "x-ratelimit-limit-tokens": "1000000",
+            "x-ratelimit-remaining-requests": "49",
+            "x-ratelimit-remaining-tokens": "999917",
+            "x-ratelimit-reset-requests": "1s",
+            "x-ratelimit-reset-tokens": "1s",
+            "alt-svc": "clear"
+          },
+          "response": {
+            "id": "resp_4b6a322e21b447339d7db31afa97aee9",
+            "object": "response",
+            "created_at": 1795805873,
+            "status": "completed",
+            "error": null,
+            "incomplete_details": null,
+            "model": "google/gemini-3.8-flash",
+            "instructions": "Answer from this conversation.",
+            "max_output_tokens": 256,
+            "metadata": {},
+            "parallel_tool_calls": true,
+            "previous_response_id": null,
+            "reasoning": {
+              "effort": null,
+              "summary": null
+            },
+            "store": false,
+            "temperature": null,
+            "text": {
+              "format": {
+                "type": "text"
+              }
+            },
+            "tool_choice": "auto",
+            "tools": [],
+            "top_p": null,
+            "truncation": "disabled",
+            "user": null,
+            "output": [
+              {
+                "id": "msg_4b6a322e21b447339d7db31afa97aee9_0",
+                "type": "message",
+                "status": "completed",
+                "role": "assistant",
+                "content": [
+                  {
+                    "type": "output_text",
+                    "text": "KIWI-5521",
+                    "annotations": []
+                  }
+                ]
+              }
+            ],
+            "usage": {
+              "total_tokens": 204,
+              "input_tokens": 65,
+              "input_tokens_details": {
+                "cached_tokens": 0
+              },
+              "output_tokens": 139,
+              "output_tokens_details": {
+                "reasoning_tokens": 132
+              }
+            }
+          },
+          "start": 751375.969999416,
+          "started_utc": "2026-11-27T18:57:49.606213+00:00",
+          "ttft_ms": null,
+          "connection_ms": 116.215749992989,
+          "end": 751379.742807875,
+          "elapsed_ms": 3772.8084590053186,
+          "name": "replayed",
+          "attempt_reason": "initial",
+          "model": "google/gemini-3.8-flash",
+          "request": {
+            "method": "POST",
+            "headers": {
+              "Content-Type": "application/json",
+              "X-Moss-System-Prompt": "off",
+              "X-Moss-Retrieve": "off",
+              "X-Moss-Cache": "off",
+              "Authorization": "[REDACTED]"
+            },
+            "body": {
+              "model": "google/gemini-3.8-flash",
+              "instructions": "Answer from this conversation.",
+              "input": [
+                {
+                  "role": "user",
+                  "content": "Remember the code word KIWI-5521."
+                },
+                {
+                  "role": "assistant",
+                  "content": "I will remember that code word."
+                },
+                {
+                  "role": "user",
+                  "content": "What code word did I give earlier? Reply with only the code or NOT_FOUND."
+                }
+              ],
+              "max_output_tokens": 256
+            },
+            "wire": "json",
+            "path": "/v1/responses"
+          },
+          "credential_echo": "[REDACTED]",
+          "usage": {
+            "total_tokens": 204,
+            "input_tokens": 65,
+            "input_tokens_details": {
+              "cached_tokens": 0
+            },
+            "output_tokens": 139,
+            "output_tokens_details": {
+              "reasoning_tokens": 132
+            }
+          },
+          "raw_text": "KIWI-5521",
+          "reply_cache_hit": false,
+          "retrievals": 0,
+          "retrieval_cost_usd": 0.0,
+          "computed_cost_usd": 0.00057,
+          "request_id_ok": true,
+          "overlap_error": false
+        },
+        {
+          "http_status": 200,
+          "headers": {
+            "content-length": "862",
+            "content-type": "application/json",
+            "date": "Fri, 27 Nov 2026 18:57:53 GMT",
+            "server": "uvicorn",
+            "vary": "Origin",
+            "via": "1.1 Caddy, 1.1 google",
+            "x-moss-request-id": "03507d5e7f8e43ba833940efa6527588",
+            "x-moss-retrieve-ms": "0.0",
+            "x-ratelimit-limit-requests": "300",
+            "x-ratelimit-limit-tokens": "1000000",
+            "x-ratelimit-remaining-requests": "49",
+            "x-ratelimit-remaining-tokens": "999951",
+            "x-ratelimit-reset-requests": "1s",
+            "x-ratelimit-reset-tokens": "1s",
+            "alt-svc": "clear"
+          },
+          "response": {
+            "id": "resp_03507d5e7f8e43ba833940efa6527588",
+            "object": "response",
+            "created_at": 1795805876,
+            "status": "completed",
+            "error": null,
+            "incomplete_details": null,
+            "model": "google/gemini-3.8-flash",
+            "instructions": "Answer from this conversation.",
+            "max_output_tokens": 256,
+            "metadata": {},
+            "parallel_tool_calls": true,
+            "previous_response_id": null,
+            "reasoning": {
+              "effort": null,
+              "summary": null
+            },
+            "store": false,
+            "temperature": null,
+            "text": {
+              "format": {
+                "type": "text"
+              }
+            },
+            "tool_choice": "auto",
+            "tools": [],
+            "top_p": null,
+            "truncation": "disabled",
+            "user": null,
+            "output": [
+              {
+                "id": "msg_03507d5e7f8e43ba833940efa6527588_0",
+                "type": "message",
+                "status": "completed",
+                "role": "assistant",
+                "content": [
+                  {
+                    "type": "output_text",
+                    "text": "NOT_FOUND",
+                    "annotations": []
+                  }
+                ]
+              }
+            ],
+            "usage": {
+              "total_tokens": 229,
+              "input_tokens": 44,
+              "input_tokens_details": {
+                "cached_tokens": 0
+              },
+              "output_tokens": 185,
+              "output_tokens_details": {
+                "reasoning_tokens": 182
+              }
+            }
+          },
+          "start": 751379.802149666,
+          "started_utc": "2026-11-27T18:57:53.438324+00:00",
+          "ttft_ms": null,
+          "connection_ms": 29.94233404751867,
+          "end": 751382.882851041,
+          "elapsed_ms": 3080.7013750309125,
+          "name": "fresh",
+          "attempt_reason": "initial",
+          "model": "google/gemini-3.8-flash",
+          "request": {
+            "method": "POST",
+            "headers": {
+              "Content-Type": "application/json",
+              "X-Moss-System-Prompt": "off",
+              "X-Moss-Retrieve": "off",
+              "X-Moss-Cache": "off",
+              "Authorization": "[REDACTED]"
+            },
+            "body": {
+              "model": "google/gemini-3.8-flash",
+              "instructions": "Answer from this conversation.",
+              "input": "What code word did I give earlier? Reply with only the code or NOT_FOUND.",
+              "max_output_tokens": 256
+            },
+            "wire": "json",
+            "path": "/v1/responses"
+          },
+          "credential_echo": "[REDACTED]",
+          "usage": {
+            "total_tokens": 229,
+            "input_tokens": 44,
+            "input_tokens_details": {
+              "cached_tokens": 0
+            },
+            "output_tokens": 185,
+            "output_tokens_details": {
+              "reasoning_tokens": 182
+            }
+          },
+          "raw_text": "NOT_FOUND",
+          "reply_cache_hit": false,
+          "retrievals": 0,
+          "retrieval_cost_usd": 0.0,
+          "computed_cost_usd": 0.00072675,
+          "request_id_ok": true,
+          "overlap_error": false
+        }
+      ]
+    }
+  ],
+  "notes": [],
+  "known_cost_usd": 0.003804,
+  "unknown_cost_attempts": 0
+}

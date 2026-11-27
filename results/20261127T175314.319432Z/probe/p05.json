@@ -1,0 +1,79 @@
+{
+  "id": "p05",
+  "tier": "core",
+  "review_criterion": "Record previous_response_id acceptance or its field-specific rejection.",
+  "status": "PASS",
+  "pass_rate": 1.0,
+  "duration_s": 0.7296673749806359,
+  "runs": [
+    {
+      "status": "PASS",
+      "notes": [],
+      "attempts": [
+        {
+          "http_status": 400,
+          "headers": {
+            "content-length": "210",
+            "content-type": "application/json",
+            "date": "Fri, 27 Nov 2026 17:53:21 GMT",
+            "server": "uvicorn",
+            "vary": "Origin, Origin",
+            "via": "1.1 Caddy,1.1 Caddy,1.1 Caddy, 1.1 google",
+            "x-envoy-upstream-service-time": "220",
+            "x-moss-box": "gh014",
+            "x-moss-request-id": "c28e7cb48f964981be193694f8a1b8fb",
+            "alt-svc": "clear"
+          },
+          "response": {
+            "error": {
+              "message": "previous_response_id is not supported. Send the whole conversation in input.",
+              "type": "invalid_request_error",
+              "code": "unsupported_parameter",
+              "request_id": "c28e7cb48f964981be193694f8a1b8fb"
+            }
+          },
+          "start": 747680.241120875,
+          "started_utc": "2026-11-27T17:53:21.810653+00:00",
+          "ttft_ms": null,
+          "connection_ms": 33.8597500231117,
+          "end": 747680.9676665,
+          "elapsed_ms": 726.5456250170246,
+          "name": "previous_response_id",
+          "attempt_reason": "initial",
+          "model": "moss/fastlane-1",
+          "request": {
+            "method": "POST",
+            "headers": {
+              "Content-Type": "application/json",
+              "X-Moss-System-Prompt": "off",
+              "X-Moss-Retrieve": "off",
+              "X-Moss-Cache": "off",
+              "Authorization": "[REDACTED]"
+            },
+            "body": {
+              "model": "moss/fastlane-1",
+              "instructions": "Reply with exactly: PONG",
+              "input": "hello",
+              "max_output_tokens": 16,
+              "previous_response_id": "resp_qa_missing"
+            },
+            "wire": "json",
+            "path": "/v1/responses"
+          },
+          "credential_echo": "[REDACTED]",
+          "usage": null,
+          "raw_text": "",
+          "reply_cache_hit": false,
+          "retrievals": 0,
+          "retrieval_cost_usd": 0.0,
+          "computed_cost_usd": 0.0,
+          "request_id_ok": true,
+          "overlap_error": false
+        }
+      ]
+    }
+  ],
+  "notes": [],
+  "known_cost_usd": 0,
+  "unknown_cost_attempts": 0
+}

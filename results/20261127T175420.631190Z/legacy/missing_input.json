@@ -1,0 +1,78 @@
+{
+  "id": "missing_input",
+  "tier": "core",
+  "review_criterion": "HTTP 400, JSON invalid_request_error and no credential echo.",
+  "status": "PASS",
+  "pass_rate": 1.0,
+  "duration_s": 0.582169207977131,
+  "runs": [
+    {
+      "status": "PASS",
+      "notes": [],
+      "attempts": [
+        {
+          "http_status": 400,
+          "headers": {
+            "content-length": "175",
+            "content-type": "application/json",
+            "date": "Fri, 27 Nov 2026 17:54:27 GMT",
+            "server": "uvicorn",
+            "vary": "Origin, Origin",
+            "via": "1.1 Caddy,1.1 Caddy,1.1 Caddy, 1.1 google",
+            "x-envoy-upstream-service-time": "220",
+            "x-moss-box": "gh014",
+            "x-moss-request-id": "16d37bcdecf441cbaf58b100b4cd63d6",
+            "alt-svc": "clear"
+          },
+          "response": {
+            "error": {
+              "message": "input must be a string or a list of items",
+              "type": "invalid_request_error",
+              "code": "invalid_request_error",
+              "request_id": "16d37bcdecf441cbaf58b100b4cd63d6"
+            }
+          },
+          "start": 747746.567961125,
+          "started_utc": "2026-11-27T17:54:28.136802+00:00",
+          "ttft_ms": null,
+          "connection_ms": 45.76699994504452,
+          "end": 747746.882025458,
+          "elapsed_ms": 314.06433298252523,
+          "name": "missing_input",
+          "attempt_reason": "initial",
+          "model": "moss/fastlane-1",
+          "request": {
+            "method": "POST",
+            "headers": {
+              "Content-Type": "application/json",
+              "X-Moss-System-Prompt": "off",
+              "X-Moss-Retrieve": "off",
+              "X-Moss-Cache": "off",
+              "Authorization": "[REDACTED]"
+            },
+            "body": {
+              "model": "moss/fastlane-1",
+              "instructions": "Reply with exactly: PONG",
+              "max_output_tokens": 64,
+              "temperature": 0
+            },
+            "wire": "json",
+            "path": "/v1/responses"
+          },
+          "credential_echo": "[REDACTED]",
+          "usage": null,
+          "raw_text": "",
+          "reply_cache_hit": false,
+          "retrievals": 0,
+          "retrieval_cost_usd": 0.0,
+          "computed_cost_usd": 0.0,
+          "request_id_ok": true,
+          "overlap_error": false
+        }
+      ]
+    }
+  ],
+  "notes": [],
+  "known_cost_usd": 0,
+  "unknown_cost_attempts": 0
+}

@@ -1,0 +1,13 @@
+﻿{
+    "case":  "invalid_input_type",
+    "utc":  "2026-11-25T19:14:54.2760216Z",
+    "request":  {
+                    "instructions":  "You are the support agent for Acme.",
+                    "input":  42,
+                    "model":  "moss/fastlane-1"
+                },
+    "index":  null,
+    "status":  400,
+    "response":  "",
+    "elapsed_ms":  150.17
+}

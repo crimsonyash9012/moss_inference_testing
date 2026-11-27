@@ -1,0 +1,124 @@
+{
+  "run_id": "20261127T183824.834319Z",
+  "plan": "Developer",
+  "suites": {
+    "probe": {
+      "counts": {
+        "PASS": 8,
+        "SKIP": 1
+      },
+      "flaky": [],
+      "known_cost_usd": 0.0002875,
+      "duration_s": 8.012490957975388,
+      "cases": [
+        {
+          "id": "p00",
+          "tier": "core",
+          "review_criterion": "The REST control plane lists indexes in this project.",
+          "status": "PASS",
+          "pass_rate": 1.0,
+          "duration_s": 1.79000499995891,
+          "notes": [],
+          "known_cost_usd": 0,
+          "unknown_cost_attempts": 1
+        },
+        {
+          "id": "p01",
+          "tier": "core",
+          "review_criterion": "Two identical cache-off requests are accepted and have nonzero input tokens.",
+          "status": "PASS",
+          "pass_rate": 1.0,
+          "duration_s": 1.5177831249311566,
+          "notes": [],
+          "known_cost_usd": 7.35e-05,
+          "unknown_cost_attempts": 0
+        },
+        {
+          "id": "p02",
+          "tier": "core",
+          "review_criterion": "Record temperature acceptance or its field-specific rejection.",
+          "status": "PASS",
+          "pass_rate": 1.0,
+          "duration_s": 1.1753884999779984,
+          "notes": [],
+          "known_cost_usd": 3.475e-05,
+          "unknown_cost_attempts": 0
+        },
+        {
+          "id": "p03",
+          "tier": "core",
+          "review_criterion": "Record json_object acceptance or its field-specific rejection.",
+          "status": "PASS",
+          "pass_rate": 1.0,
+          "duration_s": 0.41977695806417614,
+          "notes": [],
+          "known_cost_usd": 4.225e-05,
+          "unknown_cost_attempts": 0
+        },
+        {
+          "id": "p04",
+          "tier": "core",
+          "review_criterion": "Record json_schema acceptance or its field-specific rejection.",
+          "status": "PASS",
+          "pass_rate": 1.0,
+          "duration_s": 0.7215042080497369,
+          "notes": [],
+          "known_cost_usd": 4.225e-05,
+          "unknown_cost_attempts": 0
+        },
+        {
+          "id": "p05",
+          "tier": "core",
+          "review_criterion": "Record previous_response_id acceptance or its field-specific rejection.",
+          "status": "PASS",
+          "pass_rate": 1.0,
+          "duration_s": 1.1757879590149969,
+          "notes": [],
+          "known_cost_usd": 0,
+          "unknown_cost_attempts": 0
+        },
+        {
+          "id": "p06",
+          "tier": "core",
+          "review_criterion": "A complete text stream exposes its event types, terminal usage and rate headers.",
+          "status": "PASS",
+          "pass_rate": 1.0,
+          "duration_s": 0.3919569159625098,
+          "notes": [],
+          "known_cost_usd": 3.475e-05,
+          "unknown_cost_attempts": 0
+        },
+        {
+          "id": "p07",
+          "tier": "core",
+          "review_criterion": "Record the incomplete status and cap reason.",
+          "status": "PASS",
+          "pass_rate": 1.0,
+          "duration_s": 0.8202631250023842,
+          "notes": [],
+          "known_cost_usd": 6e-05,
+          "unknown_cost_attempts": 0
+        },
+        {
+          "id": "p08",
+          "tier": "core",
+          "review_criterion": "Two distinct existing QA indexes are accepted in one comma-separated header.",
+          "status": "SKIP",
+          "pass_rate": 0.0,
+          "duration_s": 2.516701351851225e-05,
+          "notes": [
+            "Missing probe indexes: qa-alt"
+          ],
+          "known_cost_usd": 0,
+          "unknown_cost_attempts": 0
+        }
+      ]
+    }
+  },
+  "plan_limits": [
+    "One project and three index slots. Sequential requests except c10's pair.",
+    "Premium models excluded. Each logical call allows at most two attempts."
+  ],
+  "duration_s": 8.037358291912824,
+  "credit_exhausted": false
+}

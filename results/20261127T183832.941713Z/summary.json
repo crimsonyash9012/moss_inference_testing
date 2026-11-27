@@ -1,0 +1,175 @@
+{
+  "run_id": "20261127T183832.941713Z",
+  "plan": "Developer",
+  "suites": {
+    "contract": {
+      "counts": {
+        "PASS": 10,
+        "WARN": 3
+      },
+      "flaky": [],
+      "known_cost_usd": 0.00199025,
+      "duration_s": 56.14653049991466,
+      "cases": [
+        {
+          "id": "c01",
+          "tier": "core",
+          "review_criterion": "HTTP 200, exact PONG, id, requested model, unique request header id and valid usage.",
+          "status": "PASS",
+          "pass_rate": 1.0,
+          "duration_s": 2.3541742500383407,
+          "notes": [],
+          "known_cost_usd": 0.00010424999999999999,
+          "unknown_cost_attempts": 0
+        },
+        {
+          "id": "c02",
+          "tier": "core",
+          "review_criterion": "Five sequential calls have five distinct response ids.",
+          "status": "PASS",
+          "pass_rate": 1.0,
+          "duration_s": 4.115962083917111,
+          "notes": [],
+          "known_cost_usd": 0.00017375,
+          "unknown_cost_attempts": 0
+        },
+        {
+          "id": "c03",
+          "tier": "core",
+          "review_criterion": "400 versus 20 filler tokens adds at least 100 metered input tokens.",
+          "status": "PASS",
+          "pass_rate": 1.0,
+          "duration_s": 1.194630500045605,
+          "notes": [],
+          "known_cost_usd": 0.000174,
+          "unknown_cost_attempts": 0
+        },
+        {
+          "id": "c04",
+          "tier": "core",
+          "review_criterion": "A 16-token cap produces an incomplete response and output_tokens <= 16.",
+          "status": "PASS",
+          "pass_rate": 1.0,
+          "duration_s": 3.272178875049576,
+          "notes": [],
+          "known_cost_usd": 0.00018,
+          "unknown_cost_attempts": 0
+        },
+        {
+          "id": "c05",
+          "tier": "core",
+          "review_criterion": "SSE starts with created, includes a text delta and ends once in completed.",
+          "status": "PASS",
+          "pass_rate": 1.0,
+          "duration_s": 2.7219135420164093,
+          "notes": [],
+          "known_cost_usd": 0.00010424999999999999,
+          "unknown_cost_attempts": 0
+        },
+        {
+          "id": "c06",
+          "tier": "core",
+          "review_criterion": "Identical prompts return identical stream text and final usage.",
+          "status": "PASS",
+          "pass_rate": 1.0,
+          "duration_s": 3.9027486669365317,
+          "notes": [],
+          "known_cost_usd": 0.00020849999999999997,
+          "unknown_cost_attempts": 0
+        },
+        {
+          "id": "c07",
+          "tier": "core",
+          "review_criterion": "Documented status, type, code, common JSON error keys, unique request IDs and no echo. Record undocumented variants.",
+          "status": "WARN",
+          "pass_rate": 0.0,
+          "duration_s": 11.523118040990084,
+          "notes": [
+            "Undocumented outcomes: wrong_case HTTP 400, no_prefix HTTP 400, empty_model HTTP 200, get_method HTTP 404 without request id, wrong_media HTTP 200, six_mib no HTTP response (SSLError: [SYS] unknown error (_ssl.c:2406)), 33_distinct_indexes HTTP 403 permission_error (ownership checked before count; limit untested without 33 real indexes), nonexistent_index HTTP 403"
+          ],
+          "known_cost_usd": 6.95e-05,
+          "unknown_cost_attempts": 2
+        },
+        {
+          "id": "c08",
+          "tier": "core",
+          "review_criterion": "Missing and wrong keys give 401 authentication_error; whitespace gives 401/403. Error keys match and request ids are unique.",
+          "status": "WARN",
+          "pass_rate": 0.0,
+          "duration_s": 1.9376674169907346,
+          "notes": [
+            "Trailing-whitespace credential accepted (HTTP 200); recorded, not attributed."
+          ],
+          "known_cost_usd": 3.475e-05,
+          "unknown_cost_attempts": 0
+        },
+        {
+          "id": "c09",
+          "tier": "core",
+          "review_criterion": "Both stateful fields are explicitly rejected; only replaying the history recalls KIWI-5521.",
+          "status": "PASS",
+          "pass_rate": 1.0,
+          "duration_s": 10.44765941600781,
+          "notes": [],
+          "known_cost_usd": 0.000282,
+          "unknown_cost_attempts": 0
+        },
+        {
+          "id": "c10",
+          "tier": "core",
+          "review_criterion": "Two isolated responses, or one correct response and one clean throttle, within 60 seconds.",
+          "status": "PASS",
+          "pass_rate": 1.0,
+          "duration_s": 4.1050704579101875,
+          "notes": [
+            "The two paced initial calls completed without measured overlap.",
+            "The two paced initial calls completed without measured overlap."
+          ],
+          "known_cost_usd": 0.00026849999999999997,
+          "unknown_cost_attempts": 0
+        },
+        {
+          "id": "c11",
+          "tier": "core",
+          "review_criterion": "Check unknown, null, invalid and ignored fields and canonical omitted/alias model echoes.",
+          "status": "PASS",
+          "pass_rate": 1.0,
+          "duration_s": 6.488273874972947,
+          "notes": [],
+          "known_cost_usd": 0.00017375,
+          "unknown_cost_attempts": 0
+        },
+        {
+          "id": "c12",
+          "tier": "core",
+          "review_criterion": "Truncated stream ends in response.incomplete, cap reason and valid terminal usage.",
+          "status": "PASS",
+          "pass_rate": 1.0,
+          "duration_s": 2.9989447080297396,
+          "notes": [],
+          "known_cost_usd": 0.00018,
+          "unknown_cost_attempts": 0
+        },
+        {
+          "id": "c13",
+          "tier": "core",
+          "review_criterion": "Observe two identical requests with default reply caching; save both usage objects.",
+          "status": "WARN",
+          "pass_rate": 0.0,
+          "duration_s": 1.0841886670095846,
+          "notes": [
+            "Reply cache observation only; input tokens 127 and 0."
+          ],
+          "known_cost_usd": 3.7e-05,
+          "unknown_cost_attempts": 0
+        }
+      ]
+    }
+  },
+  "plan_limits": [
+    "One project and three index slots. Sequential requests except c10's pair.",
+    "Premium models excluded. Each logical call allows at most two attempts."
+  ],
+  "duration_s": 56.231659417040646,
+  "credit_exhausted": false
+}

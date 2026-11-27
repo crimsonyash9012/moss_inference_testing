@@ -1,0 +1,739 @@
+{
+  "id": "c12",
+  "tier": "core",
+  "review_criterion": "Truncated stream ends in response.incomplete, cap reason and valid terminal usage.",
+  "status": "PASS",
+  "pass_rate": 1.0,
+  "duration_s": 3.120181459002197,
+  "runs": [
+    {
+      "status": "PASS",
+      "notes": [],
+      "attempts": [
+        {
+          "http_status": 200,
+          "headers": {
+            "content-type": "text/event-stream; charset=utf-8",
+            "date": "Fri, 27 Nov 2026 18:41:06 GMT",
+            "server": "uvicorn",
+            "vary": "Origin",
+            "via": "1.1 Caddy, 1.1 google",
+            "x-moss-request-id": "eb0764205148474f84a4f623980c1232",
+            "x-moss-retrieve-ms": "0.0",
+            "x-ratelimit-limit-requests": "300",
+            "x-ratelimit-limit-tokens": "1000000",
+            "x-ratelimit-remaining-requests": "49",
+            "x-ratelimit-remaining-tokens": "999964",
+            "x-ratelimit-reset-requests": "1s",
+            "x-ratelimit-reset-tokens": "1s",
+            "alt-svc": "clear",
+            "transfer-encoding": "chunked"
+          },
+          "response": {
+            "id": "resp_eb0764205148474f84a4f623980c1232",
+            "object": "response",
+            "created_at": 1795804868,
+            "status": "incomplete",
+            "error": null,
+            "incomplete_details": {
+              "reason": "max_output_tokens"
+            },
+            "model": "minimax/minimax-m3.1-flash",
+            "instructions": "Count from 1 to 200. Print every integer.",
+            "max_output_tokens": 16,
+            "metadata": {},
+            "parallel_tool_calls": true,
+            "previous_response_id": null,
+            "reasoning": {
+              "effort": null,
+              "summary": null
+            },
+            "store": false,
+            "temperature": null,
+            "text": {
+              "format": {
+                "type": "text"
+              }
+            },
+            "tool_choice": "auto",
+            "tools": [],
+            "top_p": null,
+            "truncation": "disabled",
+            "user": null,
+            "output": [],
+            "usage": {
+              "total_tokens": 225,
+              "input_tokens": 209,
+              "input_tokens_details": {
+                "cached_tokens": 0
+              },
+              "output_tokens": 16,
+              "output_tokens_details": {
+                "reasoning_tokens": 15
+              }
+            }
+          },
+          "start": 750545.061741458,
+          "started_utc": "2026-11-27T18:41:06.597529+00:00",
+          "ttft_ms": null,
+          "connection_ms": 50.659499946050346,
+          "response_sse": "event: response.created\ndata: {\"type\": \"response.created\", \"sequence_number\": 0, \"response\": {\"id\": \"resp_eb0764205148474f84a4f623980c1232\", \"object\": \"response\", \"created_at\": 1795804868, \"status\": \"in_progress\", \"error\": null, \"incomplete_details\": null, \"model\": \"minimax/minimax-m3.1-flash\", \"instructions\": \"Count from 1 to 200. Print every integer.\", \"max_output_tokens\": 16, \"metadata\": {}, \"parallel_tool_calls\": true, \"previous_response_id\": null, \"reasoning\": {\"effort\": null, \"summary\": null}, \"store\": false, \"temperature\": null, \"text\": {\"format\": {\"type\": \"text\"}}, \"tool_choice\": \"auto\", \"tools\": [], \"top_p\": null, \"truncation\": \"disabled\", \"user\": null, \"output\": [], \"usage\": null}}\n\nevent: response.in_progress\ndata: {\"type\": \"response.in_progress\", \"sequence_number\": 1, \"response\": {\"id\": \"resp_eb0764205148474f84a4f623980c1232\", \"object\": \"response\", \"created_at\": 1795804868, \"status\": \"in_progress\", \"error\": null, \"incomplete_details\": null, \"model\": \"minimax/minimax-m3.1-flash\", \"instructions\": \"Count from 1 to 200. Print every integer.\", \"max_output_tokens\": 16, \"metadata\": {}, \"parallel_tool_calls\": true, \"previous_response_id\": null, \"reasoning\": {\"effort\": null, \"summary\": null}, \"store\": false, \"temperature\": null, \"text\": {\"format\": {\"type\": \"text\"}}, \"tool_choice\": \"auto\", \"tools\": [], \"top_p\": null, \"truncation\": \"disabled\", \"user\": null, \"output\": [], \"usage\": null}}\n\nevent: response.incomplete\ndata: {\"type\": \"response.incomplete\", \"sequence_number\": 2, \"response\": {\"id\": \"resp_eb0764205148474f84a4f623980c1232\", \"object\": \"response\", \"created_at\": 1795804868, \"status\": \"incomplete\", \"error\": null, \"incomplete_details\": {\"reason\": \"max_output_tokens\"}, \"model\": \"minimax/minimax-m3.1-flash\", \"instructions\": \"Count from 1 to 200. Print every integer.\", \"max_output_tokens\": 16, \"metadata\": {}, \"parallel_tool_calls\": true, \"previous_response_id\": null, \"reasoning\": {\"effort\": null, \"summary\": null}, \"store\": false, \"temperature\": null, \"text\": {\"format\": {\"type\": \"text\"}}, \"tool_choice\": \"auto\", \"tools\": [], \"top_p\": null, \"truncation\": \"disabled\", \"user\": null, \"output\": [], \"usage\": {\"total_tokens\": 225, \"input_tokens\": 209, \"input_tokens_details\": {\"cached_tokens\": 0}, \"output_tokens\": 16, \"output_tokens_details\": {\"reasoning_tokens\": 15}}}}\n",
+          "events": [
+            {
+              "type": "response.created",
+              "sequence_number": 0,
+              "response": {
+                "id": "resp_eb0764205148474f84a4f623980c1232",
+                "object": "response",
+                "created_at": 1795804868,
+                "status": "in_progress",
+                "error": null,
+                "incomplete_details": null,
+                "model": "minimax/minimax-m3.1-flash",
+                "instructions": "Count from 1 to 200. Print every integer.",
+                "max_output_tokens": 16,
+                "metadata": {},
+                "parallel_tool_calls": true,
+                "previous_response_id": null,
+                "reasoning": {
+                  "effort": null,
+                  "summary": null
+                },
+                "store": false,
+                "temperature": null,
+                "text": {
+                  "format": {
+                    "type": "text"
+                  }
+                },
+                "tool_choice": "auto",
+                "tools": [],
+                "top_p": null,
+                "truncation": "disabled",
+                "user": null,
+                "output": [],
+                "usage": null
+              }
+            },
+            {
+              "type": "response.in_progress",
+              "sequence_number": 1,
+              "response": {
+                "id": "resp_eb0764205148474f84a4f623980c1232",
+                "object": "response",
+                "created_at": 1795804868,
+                "status": "in_progress",
+                "error": null,
+                "incomplete_details": null,
+                "model": "minimax/minimax-m3.1-flash",
+                "instructions": "Count from 1 to 200. Print every integer.",
+                "max_output_tokens": 16,
+                "metadata": {},
+                "parallel_tool_calls": true,
+                "previous_response_id": null,
+                "reasoning": {
+                  "effort": null,
+                  "summary": null
+                },
+                "store": false,
+                "temperature": null,
+                "text": {
+                  "format": {
+                    "type": "text"
+                  }
+                },
+                "tool_choice": "auto",
+                "tools": [],
+                "top_p": null,
+                "truncation": "disabled",
+                "user": null,
+                "output": [],
+                "usage": null
+              }
+            },
+            {
+              "type": "response.incomplete",
+              "sequence_number": 2,
+              "response": {
+                "id": "resp_eb0764205148474f84a4f623980c1232",
+                "object": "response",
+                "created_at": 1795804868,
+                "status": "incomplete",
+                "error": null,
+                "incomplete_details": {
+                  "reason": "max_output_tokens"
+                },
+                "model": "minimax/minimax-m3.1-flash",
+                "instructions": "Count from 1 to 200. Print every integer.",
+                "max_output_tokens": 16,
+                "metadata": {},
+                "parallel_tool_calls": true,
+                "previous_response_id": null,
+                "reasoning": {
+                  "effort": null,
+                  "summary": null
+                },
+                "store": false,
+                "temperature": null,
+                "text": {
+                  "format": {
+                    "type": "text"
+                  }
+                },
+                "tool_choice": "auto",
+                "tools": [],
+                "top_p": null,
+                "truncation": "disabled",
+                "user": null,
+                "output": [],
+                "usage": {
+                  "total_tokens": 225,
+                  "input_tokens": 209,
+                  "input_tokens_details": {
+                    "cached_tokens": 0
+                  },
+                  "output_tokens": 16,
+                  "output_tokens_details": {
+                    "reasoning_tokens": 15
+                  }
+                }
+              }
+            }
+          ],
+          "sse_errors": [],
+          "delta_text": "",
+          "end": 750546.380541833,
+          "elapsed_ms": 1318.8003749819472,
+          "name": "stream_incomplete",
+          "attempt_reason": "initial",
+          "model": "minimax/minimax-m3.1-flash",
+          "request": {
+            "method": "POST",
+            "headers": {
+              "Content-Type": "application/json",
+              "X-Moss-System-Prompt": "off",
+              "X-Moss-Retrieve": "off",
+              "X-Moss-Cache": "off",
+              "Authorization": "[REDACTED]"
+            },
+            "body": {
+              "model": "minimax/minimax-m3.1-flash",
+              "instructions": "Count from 1 to 200. Print every integer.",
+              "input": "Start now.",
+              "max_output_tokens": 16,
+              "stream": true
+            },
+            "wire": "json",
+            "path": "/v1/responses"
+          },
+          "credential_echo": "[REDACTED]",
+          "usage": {
+            "total_tokens": 225,
+            "input_tokens": 209,
+            "input_tokens_details": {
+              "cached_tokens": 0
+            },
+            "output_tokens": 16,
+            "output_tokens_details": {
+              "reasoning_tokens": 15
+            }
+          },
+          "raw_text": "",
+          "reply_cache_hit": false,
+          "retrievals": 0,
+          "retrieval_cost_usd": 0.0,
+          "computed_cost_usd": 4.914e-05,
+          "request_id_ok": true,
+          "overlap_error": false
+        }
+      ]
+    },
+    {
+      "status": "PASS",
+      "notes": [],
+      "attempts": [
+        {
+          "http_status": 200,
+          "headers": {
+            "content-type": "text/event-stream; charset=utf-8",
+            "date": "Fri, 27 Nov 2026 18:41:07 GMT",
+            "server": "uvicorn",
+            "vary": "Origin",
+            "via": "1.1 Caddy, 1.1 google",
+            "x-moss-request-id": "d24b8f2b12df45c7835eacca194ced15",
+            "x-moss-retrieve-ms": "0.0",
+            "x-ratelimit-limit-requests": "300",
+            "x-ratelimit-limit-tokens": "1000000",
+            "x-ratelimit-remaining-requests": "49",
+            "x-ratelimit-remaining-tokens": "999964",
+            "x-ratelimit-reset-requests": "1s",
+            "x-ratelimit-reset-tokens": "1s",
+            "alt-svc": "clear",
+            "transfer-encoding": "chunked"
+          },
+          "response": {
+            "id": "resp_d24b8f2b12df45c7835eacca194ced15",
+            "object": "response",
+            "created_at": 1795804868,
+            "status": "incomplete",
+            "error": null,
+            "incomplete_details": {
+              "reason": "max_output_tokens"
+            },
+            "model": "minimax/minimax-m3.1-flash",
+            "instructions": "Count from 1 to 200. Print every integer.",
+            "max_output_tokens": 16,
+            "metadata": {},
+            "parallel_tool_calls": true,
+            "previous_response_id": null,
+            "reasoning": {
+              "effort": null,
+              "summary": null
+            },
+            "store": false,
+            "temperature": null,
+            "text": {
+              "format": {
+                "type": "text"
+              }
+            },
+            "tool_choice": "auto",
+            "tools": [],
+            "top_p": null,
+            "truncation": "disabled",
+            "user": null,
+            "output": [],
+            "usage": {
+              "total_tokens": 225,
+              "input_tokens": 209,
+              "input_tokens_details": {
+                "cached_tokens": 0
+              },
+              "output_tokens": 16,
+              "output_tokens_details": {
+                "reasoning_tokens": 15
+              }
+            }
+          },
+          "start": 750546.413679416,
+          "started_utc": "2026-11-27T18:41:07.949607+00:00",
+          "ttft_ms": null,
+          "connection_ms": 36.20979201514274,
+          "response_sse": "event: response.created\ndata: {\"type\": \"response.created\", \"sequence_number\": 0, \"response\": {\"id\": \"resp_d24b8f2b12df45c7835eacca194ced15\", \"object\": \"response\", \"created_at\": 1795804868, \"status\": \"in_progress\", \"error\": null, \"incomplete_details\": null, \"model\": \"minimax/minimax-m3.1-flash\", \"instructions\": \"Count from 1 to 200. Print every integer.\", \"max_output_tokens\": 16, \"metadata\": {}, \"parallel_tool_calls\": true, \"previous_response_id\": null, \"reasoning\": {\"effort\": null, \"summary\": null}, \"store\": false, \"temperature\": null, \"text\": {\"format\": {\"type\": \"text\"}}, \"tool_choice\": \"auto\", \"tools\": [], \"top_p\": null, \"truncation\": \"disabled\", \"user\": null, \"output\": [], \"usage\": null}}\n\nevent: response.in_progress\ndata: {\"type\": \"response.in_progress\", \"sequence_number\": 1, \"response\": {\"id\": \"resp_d24b8f2b12df45c7835eacca194ced15\", \"object\": \"response\", \"created_at\": 1795804868, \"status\": \"in_progress\", \"error\": null, \"incomplete_details\": null, \"model\": \"minimax/minimax-m3.1-flash\", \"instructions\": \"Count from 1 to 200. Print every integer.\", \"max_output_tokens\": 16, \"metadata\": {}, \"parallel_tool_calls\": true, \"previous_response_id\": null, \"reasoning\": {\"effort\": null, \"summary\": null}, \"store\": false, \"temperature\": null, \"text\": {\"format\": {\"type\": \"text\"}}, \"tool_choice\": \"auto\", \"tools\": [], \"top_p\": null, \"truncation\": \"disabled\", \"user\": null, \"output\": [], \"usage\": null}}\n\nevent: response.incomplete\ndata: {\"type\": \"response.incomplete\", \"sequence_number\": 2, \"response\": {\"id\": \"resp_d24b8f2b12df45c7835eacca194ced15\", \"object\": \"response\", \"created_at\": 1795804868, \"status\": \"incomplete\", \"error\": null, \"incomplete_details\": {\"reason\": \"max_output_tokens\"}, \"model\": \"minimax/minimax-m3.1-flash\", \"instructions\": \"Count from 1 to 200. Print every integer.\", \"max_output_tokens\": 16, \"metadata\": {}, \"parallel_tool_calls\": true, \"previous_response_id\": null, \"reasoning\": {\"effort\": null, \"summary\": null}, \"store\": false, \"temperature\": null, \"text\": {\"format\": {\"type\": \"text\"}}, \"tool_choice\": \"auto\", \"tools\": [], \"top_p\": null, \"truncation\": \"disabled\", \"user\": null, \"output\": [], \"usage\": {\"total_tokens\": 225, \"input_tokens\": 209, \"input_tokens_details\": {\"cached_tokens\": 0}, \"output_tokens\": 16, \"output_tokens_details\": {\"reasoning_tokens\": 15}}}}\n",
+          "events": [
+            {
+              "type": "response.created",
+              "sequence_number": 0,
+              "response": {
+                "id": "resp_d24b8f2b12df45c7835eacca194ced15",
+                "object": "response",
+                "created_at": 1795804868,
+                "status": "in_progress",
+                "error": null,
+                "incomplete_details": null,
+                "model": "minimax/minimax-m3.1-flash",
+                "instructions": "Count from 1 to 200. Print every integer.",
+                "max_output_tokens": 16,
+                "metadata": {},
+                "parallel_tool_calls": true,
+                "previous_response_id": null,
+                "reasoning": {
+                  "effort": null,
+                  "summary": null
+                },
+                "store": false,
+                "temperature": null,
+                "text": {
+                  "format": {
+                    "type": "text"
+                  }
+                },
+                "tool_choice": "auto",
+                "tools": [],
+                "top_p": null,
+                "truncation": "disabled",
+                "user": null,
+                "output": [],
+                "usage": null
+              }
+            },
+            {
+              "type": "response.in_progress",
+              "sequence_number": 1,
+              "response": {
+                "id": "resp_d24b8f2b12df45c7835eacca194ced15",
+                "object": "response",
+                "created_at": 1795804868,
+                "status": "in_progress",
+                "error": null,
+                "incomplete_details": null,
+                "model": "minimax/minimax-m3.1-flash",
+                "instructions": "Count from 1 to 200. Print every integer.",
+                "max_output_tokens": 16,
+                "metadata": {},
+                "parallel_tool_calls": true,
+                "previous_response_id": null,
+                "reasoning": {
+                  "effort": null,
+                  "summary": null
+                },
+                "store": false,
+                "temperature": null,
+                "text": {
+                  "format": {
+                    "type": "text"
+                  }
+                },
+                "tool_choice": "auto",
+                "tools": [],
+                "top_p": null,
+                "truncation": "disabled",
+                "user": null,
+                "output": [],
+                "usage": null
+              }
+            },
+            {
+              "type": "response.incomplete",
+              "sequence_number": 2,
+              "response": {
+                "id": "resp_d24b8f2b12df45c7835eacca194ced15",
+                "object": "response",
+                "created_at": 1795804868,
+                "status": "incomplete",
+                "error": null,
+                "incomplete_details": {
+                  "reason": "max_output_tokens"
+                },
+                "model": "minimax/minimax-m3.1-flash",
+                "instructions": "Count from 1 to 200. Print every integer.",
+                "max_output_tokens": 16,
+                "metadata": {},
+                "parallel_tool_calls": true,
+                "previous_response_id": null,
+                "reasoning": {
+                  "effort": null,
+                  "summary": null
+                },
+                "store": false,
+                "temperature": null,
+                "text": {
+                  "format": {
+                    "type": "text"
+                  }
+                },
+                "tool_choice": "auto",
+                "tools": [],
+                "top_p": null,
+                "truncation": "disabled",
+                "user": null,
+                "output": [],
+                "usage": {
+                  "total_tokens": 225,
+                  "input_tokens": 209,
+                  "input_tokens_details": {
+                    "cached_tokens": 0
+                  },
+                  "output_tokens": 16,
+                  "output_tokens_details": {
+                    "reasoning_tokens": 15
+                  }
+                }
+              }
+            }
+          ],
+          "sse_errors": [],
+          "delta_text": "",
+          "end": 750547.099712458,
+          "elapsed_ms": 686.0330420313403,
+          "name": "stream_incomplete",
+          "attempt_reason": "initial",
+          "model": "minimax/minimax-m3.1-flash",
+          "request": {
+            "method": "POST",
+            "headers": {
+              "Content-Type": "application/json",
+              "X-Moss-System-Prompt": "off",
+              "X-Moss-Retrieve": "off",
+              "X-Moss-Cache": "off",
+              "Authorization": "[REDACTED]"
+            },
+            "body": {
+              "model": "minimax/minimax-m3.1-flash",
+              "instructions": "Count from 1 to 200. Print every integer.",
+              "input": "Start now.",
+              "max_output_tokens": 16,
+              "stream": true
+            },
+            "wire": "json",
+            "path": "/v1/responses"
+          },
+          "credential_echo": "[REDACTED]",
+          "usage": {
+            "total_tokens": 225,
+            "input_tokens": 209,
+            "input_tokens_details": {
+              "cached_tokens": 0
+            },
+            "output_tokens": 16,
+            "output_tokens_details": {
+              "reasoning_tokens": 15
+            }
+          },
+          "raw_text": "",
+          "reply_cache_hit": false,
+          "retrievals": 0,
+          "retrieval_cost_usd": 0.0,
+          "computed_cost_usd": 4.914e-05,
+          "request_id_ok": true,
+          "overlap_error": false
+        }
+      ]
+    },
+    {
+      "status": "PASS",
+      "notes": [],
+      "attempts": [
+        {
+          "http_status": 200,
+          "headers": {
+            "content-type": "text/event-stream; charset=utf-8",
+            "date": "Fri, 27 Nov 2026 18:41:08 GMT",
+            "server": "uvicorn",
+            "vary": "Origin",
+            "via": "1.1 Caddy, 1.1 google",
+            "x-moss-request-id": "d679ce1632d14b4291ba7434a3c605cc",
+            "x-moss-retrieve-ms": "0.0",
+            "x-ratelimit-limit-requests": "300",
+            "x-ratelimit-limit-tokens": "1000000",
+            "x-ratelimit-remaining-requests": "49",
+            "x-ratelimit-remaining-tokens": "999964",
+            "x-ratelimit-reset-requests": "1s",
+            "x-ratelimit-reset-tokens": "1s",
+            "alt-svc": "clear",
+            "transfer-encoding": "chunked"
+          },
+          "response": {
+            "id": "resp_d679ce1632d14b4291ba7434a3c605cc",
+            "object": "response",
+            "created_at": 1795804869,
+            "status": "incomplete",
+            "error": null,
+            "incomplete_details": {
+              "reason": "max_output_tokens"
+            },
+            "model": "minimax/minimax-m3.1-flash",
+            "instructions": "Count from 1 to 200. Print every integer.",
+            "max_output_tokens": 16,
+            "metadata": {},
+            "parallel_tool_calls": true,
+            "previous_response_id": null,
+            "reasoning": {
+              "effort": null,
+              "summary": null
+            },
+            "store": false,
+            "temperature": null,
+            "text": {
+              "format": {
+                "type": "text"
+              }
+            },
+            "tool_choice": "auto",
+            "tools": [],
+            "top_p": null,
+            "truncation": "disabled",
+            "user": null,
+            "output": [],
+            "usage": {
+              "total_tokens": 225,
+              "input_tokens": 209,
+              "input_tokens_details": {
+                "cached_tokens": 0
+              },
+              "output_tokens": 16,
+              "output_tokens_details": {
+                "reasoning_tokens": 15
+              }
+            }
+          },
+          "start": 750547.138015291,
+          "started_utc": "2026-11-27T18:41:08.674014+00:00",
+          "ttft_ms": null,
+          "connection_ms": 41.14924999885261,
+          "response_sse": "event: response.created\ndata: {\"type\": \"response.created\", \"sequence_number\": 0, \"response\": {\"id\": \"resp_d679ce1632d14b4291ba7434a3c605cc\", \"object\": \"response\", \"created_at\": 1795804869, \"status\": \"in_progress\", \"error\": null, \"incomplete_details\": null, \"model\": \"minimax/minimax-m3.1-flash\", \"instructions\": \"Count from 1 to 200. Print every integer.\", \"max_output_tokens\": 16, \"metadata\": {}, \"parallel_tool_calls\": true, \"previous_response_id\": null, \"reasoning\": {\"effort\": null, \"summary\": null}, \"store\": false, \"temperature\": null, \"text\": {\"format\": {\"type\": \"text\"}}, \"tool_choice\": \"auto\", \"tools\": [], \"top_p\": null, \"truncation\": \"disabled\", \"user\": null, \"output\": [], \"usage\": null}}\n\nevent: response.in_progress\ndata: {\"type\": \"response.in_progress\", \"sequence_number\": 1, \"response\": {\"id\": \"resp_d679ce1632d14b4291ba7434a3c605cc\", \"object\": \"response\", \"created_at\": 1795804869, \"status\": \"in_progress\", \"error\": null, \"incomplete_details\": null, \"model\": \"minimax/minimax-m3.1-flash\", \"instructions\": \"Count from 1 to 200. Print every integer.\", \"max_output_tokens\": 16, \"metadata\": {}, \"parallel_tool_calls\": true, \"previous_response_id\": null, \"reasoning\": {\"effort\": null, \"summary\": null}, \"store\": false, \"temperature\": null, \"text\": {\"format\": {\"type\": \"text\"}}, \"tool_choice\": \"auto\", \"tools\": [], \"top_p\": null, \"truncation\": \"disabled\", \"user\": null, \"output\": [], \"usage\": null}}\n\nevent: response.incomplete\ndata: {\"type\": \"response.incomplete\", \"sequence_number\": 2, \"response\": {\"id\": \"resp_d679ce1632d14b4291ba7434a3c605cc\", \"object\": \"response\", \"created_at\": 1795804869, \"status\": \"incomplete\", \"error\": null, \"incomplete_details\": {\"reason\": \"max_output_tokens\"}, \"model\": \"minimax/minimax-m3.1-flash\", \"instructions\": \"Count from 1 to 200. Print every integer.\", \"max_output_tokens\": 16, \"metadata\": {}, \"parallel_tool_calls\": true, \"previous_response_id\": null, \"reasoning\": {\"effort\": null, \"summary\": null}, \"store\": false, \"temperature\": null, \"text\": {\"format\": {\"type\": \"text\"}}, \"tool_choice\": \"auto\", \"tools\": [], \"top_p\": null, \"truncation\": \"disabled\", \"user\": null, \"output\": [], \"usage\": {\"total_tokens\": 225, \"input_tokens\": 209, \"input_tokens_details\": {\"cached_tokens\": 0}, \"output_tokens\": 16, \"output_tokens_details\": {\"reasoning_tokens\": 15}}}}\n",
+          "events": [
+            {
+              "type": "response.created",
+              "sequence_number": 0,
+              "response": {
+                "id": "resp_d679ce1632d14b4291ba7434a3c605cc",
+                "object": "response",
+                "created_at": 1795804869,
+                "status": "in_progress",
+                "error": null,
+                "incomplete_details": null,
+                "model": "minimax/minimax-m3.1-flash",
+                "instructions": "Count from 1 to 200. Print every integer.",
+                "max_output_tokens": 16,
+                "metadata": {},
+                "parallel_tool_calls": true,
+                "previous_response_id": null,
+                "reasoning": {
+                  "effort": null,
+                  "summary": null
+                },
+                "store": false,
+                "temperature": null,
+                "text": {
+                  "format": {
+                    "type": "text"
+                  }
+                },
+                "tool_choice": "auto",
+                "tools": [],
+                "top_p": null,
+                "truncation": "disabled",
+                "user": null,
+                "output": [],
+                "usage": null
+              }
+            },
+            {
+              "type": "response.in_progress",
+              "sequence_number": 1,
+              "response": {
+                "id": "resp_d679ce1632d14b4291ba7434a3c605cc",
+                "object": "response",
+                "created_at": 1795804869,
+                "status": "in_progress",
+                "error": null,
+                "incomplete_details": null,
+                "model": "minimax/minimax-m3.1-flash",
+                "instructions": "Count from 1 to 200. Print every integer.",
+                "max_output_tokens": 16,
+                "metadata": {},
+                "parallel_tool_calls": true,
+                "previous_response_id": null,
+                "reasoning": {
+                  "effort": null,
+                  "summary": null
+                },
+                "store": false,
+                "temperature": null,
+                "text": {
+                  "format": {
+                    "type": "text"
+                  }
+                },
+                "tool_choice": "auto",
+                "tools": [],
+                "top_p": null,
+                "truncation": "disabled",
+                "user": null,
+                "output": [],
+                "usage": null
+              }
+            },
+            {
+              "type": "response.incomplete",
+              "sequence_number": 2,
+              "response": {
+                "id": "resp_d679ce1632d14b4291ba7434a3c605cc",
+                "object": "response",
+                "created_at": 1795804869,
+                "status": "incomplete",
+                "error": null,
+                "incomplete_details": {
+                  "reason": "max_output_tokens"
+                },
+                "model": "minimax/minimax-m3.1-flash",
+                "instructions": "Count from 1 to 200. Print every integer.",
+                "max_output_tokens": 16,
+                "metadata": {},
+                "parallel_tool_calls": true,
+                "previous_response_id": null,
+                "reasoning": {
+                  "effort": null,
+                  "summary": null
+                },
+                "store": false,
+                "temperature": null,
+                "text": {
+                  "format": {
+                    "type": "text"
+                  }
+                },
+                "tool_choice": "auto",
+                "tools": [],
+                "top_p": null,
+                "truncation": "disabled",
+                "user": null,
+                "output": [],
+                "usage": {
+                  "total_tokens": 225,
+                  "input_tokens": 209,
+                  "input_tokens_details": {
+                    "cached_tokens": 0
+                  },
+                  "output_tokens": 16,
+                  "output_tokens_details": {
+                    "reasoning_tokens": 15
+                  }
+                }
+              }
+            }
+          ],
+          "sse_errors": [],
+          "delta_text": "",
+          "end": 750548.14895625,
+          "elapsed_ms": 1010.9409590950236,
+          "name": "stream_incomplete",
+          "attempt_reason": "initial",
+          "model": "minimax/minimax-m3.1-flash",
+          "request": {
+            "method": "POST",
+            "headers": {
+              "Content-Type": "application/json",
+              "X-Moss-System-Prompt": "off",
+              "X-Moss-Retrieve": "off",
+              "X-Moss-Cache": "off",
+              "Authorization": "[REDACTED]"
+            },
+            "body": {
+              "model": "minimax/minimax-m3.1-flash",
+              "instructions": "Count from 1 to 200. Print every integer.",
+              "input": "Start now.",
+              "max_output_tokens": 16,
+              "stream": true
+            },
+            "wire": "json",
+            "path": "/v1/responses"
+          },
+          "credential_echo": "[REDACTED]",
+          "usage": {
+            "total_tokens": 225,
+            "input_tokens": 209,
+            "input_tokens_details": {
+              "cached_tokens": 0
+            },
+            "output_tokens": 16,
+            "output_tokens_details": {
+              "reasoning_tokens": 15
+            }
+          },
+          "raw_text": "",
+          "reply_cache_hit": false,
+          "retrievals": 0,
+          "retrieval_cost_usd": 0.0,
+          "computed_cost_usd": 4.914e-05,
+          "request_id_ok": true,
+          "overlap_error": false
+        }
+      ]
+    }
+  ],
+  "notes": [],
+  "known_cost_usd": 0.00014742,
+  "unknown_cost_attempts": 0
+}

@@ -1,0 +1,13 @@
+﻿{
+    "case":  "unknown_model",
+    "utc":  "2026-11-25T18:57:07.6961814Z",
+    "request":  {
+                    "instructions":  "You are the support agent for Acme.",
+                    "input":  "Hello",
+                    "model":  "work-sample/nonexistent-model"
+                },
+    "index":  null,
+    "status":  400,
+    "response":  "",
+    "elapsed_ms":  4181.41
+}

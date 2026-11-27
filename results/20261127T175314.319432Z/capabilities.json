@@ -1,0 +1,118 @@
+{
+  "model": "moss/fastlane-1",
+  "run_id": "20261127T175314.319432Z",
+  "features": {
+    "index_management": {
+      "state": "supported",
+      "transport": "REST",
+      "observed_action": "listIndexes",
+      "documented_actions": [
+        "getDocs",
+        "addDocs",
+        "deleteDocs",
+        "deleteIndex"
+      ],
+      "creation": "Optional SDK or portal supplies the initial index",
+      "indexes": [
+        "faq",
+        "product-search-context"
+      ]
+    },
+    "cache_off": {
+      "state": "supported",
+      "input_tokens": [
+        126,
+        126
+      ],
+      "reason": "Both identical requests accepted with nonzero input tokens"
+    },
+    "temperature": {
+      "state": "supported",
+      "http_status": 200,
+      "request_id": "b7ab5585dfc8493fbe9f870a6675f6d8"
+    },
+    "json_object": {
+      "state": "supported",
+      "http_status": 200,
+      "request_id": "7a0bf8dc2d2945839fba8aef61531070"
+    },
+    "json_schema": {
+      "state": "supported",
+      "http_status": 200,
+      "request_id": "f80c7b0114e343bdaf6b6d3822818e39"
+    },
+    "previous_response_id": {
+      "state": "unsupported",
+      "response": {
+        "error": {
+          "message": "previous_response_id is not supported. Send the whole conversation in input.",
+          "type": "invalid_request_error",
+          "code": "unsupported_parameter",
+          "request_id": "c28e7cb48f964981be193694f8a1b8fb"
+        }
+      },
+      "http_status": 400,
+      "request_id": "c28e7cb48f964981be193694f8a1b8fb"
+    },
+    "sse": {
+      "state": "supported",
+      "types": [
+        "response.created",
+        "response.in_progress",
+        "response.output_item.added",
+        "response.content_part.added",
+        "response.output_text.delta",
+        "response.output_text.delta",
+        "response.output_text.done",
+        "response.content_part.done",
+        "response.output_item.done",
+        "response.completed"
+      ]
+    },
+    "usage": {
+      "state": "supported",
+      "fields": [
+        "usage.input_tokens",
+        "usage.input_tokens_details",
+        "usage.input_tokens_details.cached_tokens",
+        "usage.output_tokens",
+        "usage.output_tokens_details",
+        "usage.output_tokens_details.reasoning_tokens",
+        "usage.total_tokens"
+      ],
+      "observed": {
+        "total_tokens": 121,
+        "input_tokens": 118,
+        "input_tokens_details": {
+          "cached_tokens": 0
+        },
+        "output_tokens": 3,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      }
+    },
+    "rate_limit_headers": {
+      "state": "observed",
+      "headers": {
+        "x-ratelimit-limit-requests": "120",
+        "x-ratelimit-limit-tokens": "600000",
+        "x-ratelimit-remaining-requests": "9",
+        "x-ratelimit-remaining-tokens": "599888",
+        "x-ratelimit-reset-requests": "1s",
+        "x-ratelimit-reset-tokens": "1s"
+      }
+    },
+    "incomplete": {
+      "state": "supported",
+      "field": "status",
+      "value": "incomplete",
+      "reason_field": "incomplete_details.reason"
+    },
+    "multiple_indexes": {
+      "state": "untested",
+      "reason": "Missing probe indexes: qa-alt, qa-main"
+    }
+  },
+  "complete": true
+}

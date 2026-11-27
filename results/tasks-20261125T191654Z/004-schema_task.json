@@ -1,0 +1,32 @@
+﻿{
+    "case":  "schema_task",
+    "utc":  "2026-11-25T19:16:59.0412769Z",
+    "method":  "POST",
+    "route":  "/tasks",
+    "request":  {
+                    "environment":  {
+                                        "type":  "browser",
+                                        "start_url":  "https://example.com"
+                                    },
+                    "output_schema":  {
+                                          "properties":  {
+                                                             "heading":  {
+                                                                             "type":  "string"
+                                                                         }
+                                                         },
+                                          "type":  "object",
+                                          "required":  [
+                                                           "heading"
+                                                       ]
+                                      },
+                    "model":  "moss-fast",
+                    "goal":  "Read the heading on https://example.com and report it.",
+                    "limits":  {
+                                   "max_runtime_seconds":  60,
+                                   "max_cost_usd":  0.05
+                               }
+                },
+    "status":  202,
+    "response":  "{\"id\":\"task_ef20a05a52a94a1f9eb08c68352fb353\",\"object\":\"task\",\"status\":\"queued\",\"title\":null,\"goal\":\"Read the heading on https://example.com and report it.\",\"environment\":{\"type\":\"browser\",\"start_url\":\"https://example.com\"},\"output_schema\":{\"type\":\"object\",\"required\":[\"heading\"],\"properties\":{\"heading\":{\"type\":\"string\"}}},\"limits\":{\"max_cost_usd\":0.05,\"max_runtime_seconds\":60},\"model\":\"moss-fast\",\"effort\":\"medium\",\"metadata\":null,\"byok\":false,\"result\":null,\"verification\":null,\"usage\":null,\"error\":null,\"trace_available\":false,\"video_available\":false,\"video_state\":null,\"live_url\":null,\"cancel_requested\":false,\"created_at\":\"2026-11-25T19:16:59.002110+00:00\",\"started_at\":null,\"finished_at\":null,\"files_expire_at\":null,\"zero_data_retention\":false,\"content_expires_at\":null,\"content_deleted_at\":null,\"webhook\":null}",
+    "elapsed_ms":  764.75
+}

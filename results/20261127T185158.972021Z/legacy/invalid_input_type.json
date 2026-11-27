@@ -1,0 +1,76 @@
+{
+  "id": "invalid_input_type",
+  "tier": "core",
+  "review_criterion": "HTTP 400, JSON invalid_request_error and no credential echo.",
+  "status": "PASS",
+  "pass_rate": 1.0,
+  "duration_s": 1.022809833055362,
+  "runs": [
+    {
+      "status": "PASS",
+      "notes": [],
+      "attempts": [
+        {
+          "http_status": 400,
+          "headers": {
+            "content-length": "175",
+            "content-type": "application/json",
+            "date": "Fri, 27 Nov 2026 18:52:05 GMT",
+            "server": "uvicorn",
+            "vary": "Origin",
+            "via": "1.1 Caddy, 1.1 google",
+            "x-moss-request-id": "05c8cacd7e4342c5b02e578189b97b09",
+            "alt-svc": "clear"
+          },
+          "response": {
+            "error": {
+              "message": "input must be a string or a list of items",
+              "type": "invalid_request_error",
+              "code": "invalid_request_error",
+              "request_id": "05c8cacd7e4342c5b02e578189b97b09"
+            }
+          },
+          "start": 751204.154922833,
+          "started_utc": "2026-11-27T18:52:05.685589+00:00",
+          "ttft_ms": null,
+          "connection_ms": 355.7832919759676,
+          "end": 751204.576095208,
+          "elapsed_ms": 421.17237497586757,
+          "name": "invalid_input_type",
+          "attempt_reason": "initial",
+          "model": "openai/gpt-6-luna",
+          "request": {
+            "method": "POST",
+            "headers": {
+              "Content-Type": "application/json",
+              "X-Moss-System-Prompt": "off",
+              "X-Moss-Retrieve": "off",
+              "X-Moss-Cache": "off",
+              "Authorization": "[REDACTED]"
+            },
+            "body": {
+              "model": "openai/gpt-6-luna",
+              "instructions": "Reply with exactly: PONG",
+              "input": 42,
+              "max_output_tokens": 256
+            },
+            "wire": "json",
+            "path": "/v1/responses"
+          },
+          "credential_echo": "[REDACTED]",
+          "usage": null,
+          "raw_text": "",
+          "reply_cache_hit": false,
+          "retrievals": 0,
+          "retrieval_cost_usd": 0.0,
+          "computed_cost_usd": 0.0,
+          "request_id_ok": true,
+          "overlap_error": false
+        }
+      ]
+    }
+  ],
+  "notes": [],
+  "known_cost_usd": 0,
+  "unknown_cost_attempts": 0
+}

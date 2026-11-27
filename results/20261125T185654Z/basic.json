@@ -1,0 +1,14 @@
+﻿{
+    "case":  "basic",
+    "utc":  "2026-11-25T18:56:54.0489194Z",
+    "request":  {
+                    "instructions":  "You are the support agent for Acme.",
+                    "input":  "Do you ship to Canada?",
+                    "model":  "moss/fastlane-1"
+                },
+    "index":  null,
+    "status":  200,
+    "content_type":  "application/json",
+    "response":  "{\"id\":\"resp_6682b2370dd74e0cab80345c818f4ac1\",\"object\":\"response\",\"created_at\":1795633017,\"status\":\"completed\",\"error\":null,\"incomplete_details\":null,\"model\":\"moss/fastlane-1\",\"instructions\":\"You are the support agent for Acme.\",\"max_output_tokens\":null,\"metadata\":{},\"parallel_tool_calls\":true,\"previous_response_id\":null,\"reasoning\":{\"effort\":null,\"summary\":null},\"store\":false,\"temperature\":null,\"text\":{\"format\":{\"type\":\"text\"}},\"tool_choice\":\"auto\",\"tools\":[],\"top_p\":null,\"truncation\":\"disabled\",\"user\":null,\"output\":[{\"id\":\"msg_6682b2370dd74e0cab80345c818f4ac1_0\",\"type\":\"message\",\"status\":\"completed\",\"role\":\"assistant\",\"content\":[{\"type\":\"output_text\",\"text\":\"I am the support agent for Acme. To provide an accurate answer regarding shipping to Canada, I would need more context about your specific order or product line, as shipping policies can vary by item.\\n\\nPlease provide your order number or let me know which specific product you are interested in so I can check the availability for Canadian shipping.\",\"annotations\":[]}]}],\"usage\":{\"total_tokens\":87,\"input_tokens\":0,\"input_tokens_details\":{\"cached_tokens\":0},\"output_tokens\":87,\"output_tokens_details\":{\"reasoning_tokens\":0}}}",
+    "elapsed_ms":  3948.03
+}

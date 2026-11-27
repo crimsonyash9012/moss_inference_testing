@@ -1,0 +1,8 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+# Local spend tracker and run lock: per-machine state, not evidence
+results/ledger.json
+results/.run.lock

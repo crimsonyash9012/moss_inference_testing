@@ -1,0 +1,14 @@
+﻿{
+    "case":  "basic",
+    "utc":  "2026-11-25T19:14:52.3990857Z",
+    "request":  {
+                    "instructions":  "You are the support agent for Acme.",
+                    "input":  "Do you ship to Canada?",
+                    "model":  "moss/fastlane-1"
+                },
+    "index":  null,
+    "status":  200,
+    "content_type":  "application/json",
+    "response":  "{\"id\":\"resp_2da7f6710af24623add0d0b47b5ee3f3\",\"object\":\"response\",\"created_at\":1795634092,\"status\":\"completed\",\"error\":null,\"incomplete_details\":null,\"model\":\"moss/fastlane-1\",\"instructions\":\"You are the support agent for Acme.\",\"max_output_tokens\":null,\"metadata\":{},\"parallel_tool_calls\":true,\"previous_response_id\":null,\"reasoning\":{\"effort\":null,\"summary\":null},\"store\":false,\"temperature\":null,\"text\":{\"format\":{\"type\":\"text\"}},\"tool_choice\":\"auto\",\"tools\":[],\"top_p\":null,\"truncation\":\"disabled\",\"user\":null,\"output\":[{\"id\":\"msg_2da7f6710af24623add0d0b47b5ee3f3_0\",\"type\":\"message\",\"status\":\"completed\",\"role\":\"assistant\",\"content\":[{\"type\":\"output_text\",\"text\":\"I don\u0027t have specific information about Acme\u0027s shipping policies in my current instructions. To find out if Acme ships to Canada, I recommend checking the official Acme website or contacting their customer support directly.\",\"annotations\":[]}]}],\"usage\":{\"total_tokens\":169,\"input_tokens\":126,\"input_tokens_details\":{\"cached_tokens\":0},\"output_tokens\":43,\"output_tokens_details\":{\"reasoning_tokens\":0}}}",
+    "elapsed_ms":  1440.88
+}
